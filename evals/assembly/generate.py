@@ -17,7 +17,7 @@ NUMBERS = {"salary_eur": (38, 90, 1000), "age": (22, 58, 1), "savings_eur": (3, 
            "budget_eur": (1, 15, 1000)}
 rnd = random.Random(2027)
 # Исходный кейс заказчика: въезд по шенгену и подача на месте. Не случайный.
-BASE = {"citizenship": "RU", "filing_country": "AM", "destination": "ES", "purpose": "migration", "path": "startup", "status": "permit", "location": "home", "project": "idea", "family": "spouse", "passport": "biometric", "military": "no", "lived": "one", "age": 41, "savings_eur": 91000, "background": "degree", "money_place": "filing", "spouse_docs": "same"}
+BASE = {"citizenship": "RU", "filing_country": "AM", "destination": "ES", "purpose": "migration", "path": "startup", "status": "permit", "location": "home", "project": "idea", "family": "spouse", "passport": "biometric", "military": "no", "lived": "one", "sex": "male", "age": 41, "savings_eur": 91000, "background": "degree", "money_place": "filing", "spouse_docs": "same"}
 
 
 def random_answers():

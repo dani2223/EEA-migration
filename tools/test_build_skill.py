@@ -65,11 +65,16 @@ class Assembly(unittest.TestCase):
 
     def test_surveys_do_not_mix(self):
         asked = {p: set(load({"purpose": p})["asked"]) for p in ("tourism", "migration")}
-        self.assertFalse(asked["tourism"] & {"path", "project", "job", "savings_eur", "age", "location", "lived"})
+        self.assertFalse(asked["tourism"] & {"path", "project", "job", "savings_eur", "location", "lived"})
         self.assertFalse(asked["migration"] & {"visa", "trip_in_days", "trip_length", "occupation", "budget_eur"})
         for answers, foreign in ((TOURISM, {"path": "startup"}), (SPAIN, {"trip_length": 10})):
             with self.assertRaises(ValueError):
                 render({**answers, **foreign})
+
+    def test_sex_and_age_only_where_they_matter(self):
+        for purpose in ("tourism", "migration"):
+            self.assertLessEqual({"sex", "age"}, set(load({"purpose": purpose, "citizenship": "RU"})["asked"]))
+            self.assertFalse({"sex", "age"} & set(load({"purpose": purpose, "citizenship": "другое"})["asked"]))
 
     def test_purpose_comes_first(self):
         self.assertEqual(load({})["questions"][0]["id"], "purpose")

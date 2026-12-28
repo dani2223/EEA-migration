@@ -1,0 +1,198 @@
+{
+ "as_of": "2026-12-28",
+ "question": "Разбери мой кейс.",
+ "refused": [
+  "AM DE startup migration",
+  "AM DE tourism",
+  "AM ES tourism",
+  "RS ES blue_card migration"
+ ],
+ "cases": [
+  {
+   "id": "R0",
+   "answers": {
+    "citizenship": "RU",
+    "filing_country": "AM",
+    "destination": "ES",
+    "purpose": "migration",
+    "path": "startup",
+    "status": "permit",
+    "location": "home",
+    "project": "idea",
+    "family": "spouse",
+    "passport": "biometric",
+    "military": "no",
+    "lived": "one",
+    "age": 41,
+    "savings_eur": 91000,
+    "background": "degree",
+    "money_place": "filing",
+    "spouse_docs": "same"
+   }
+  },
+  {
+   "id": "R1",
+   "answers": {
+    "purpose": "migration",
+    "citizenship": "RU",
+    "filing_country": "RU",
+    "destination": "ES",
+    "path": "startup",
+    "location": "home_visa",
+    "days_left": 34,
+    "project": "ordinary",
+    "background": "none",
+    "age": 43,
+    "savings_eur": 91000,
+    "money_place": "filing",
+    "family": "spouse",
+    "spouse_docs": "same",
+    "passport": "old",
+    "military": "no"
+   }
+  },
+  {
+   "id": "R2",
+   "answers": {
+    "purpose": "tourism",
+    "citizenship": "RU",
+    "filing_country": "RU",
+    "destination": "ES",
+    "visa": "none",
+    "trip_in_days": 59,
+    "trip_length": 28,
+    "occupation": "employed",
+    "budget_eur": 6000,
+    "family": "spouse",
+    "spouse_docs": "same",
+    "passport": "biometric",
+    "military": "served"
+   }
+  },
+  {
+   "id": "R3",
+   "answers": {
+    "purpose": "tourism",
+    "citizenship": "RU",
+    "filing_country": "RU",
+    "destination": "DE",
+    "visa": "none",
+    "trip_in_days": 79,
+    "trip_length": 22,
+    "occupation": "employed",
+    "budget_eur": 2000,
+    "family": "spouse_child",
+    "spouse_docs": "same",
+    "passport": "biometric",
+    "military": "served"
+   }
+  },
+  {
+   "id": "R4",
+   "answers": {
+    "purpose": "migration",
+    "citizenship": "RU",
+    "filing_country": "AM",
+    "destination": "DE",
+    "status": "permit",
+    "path": "blue_card",
+    "location": "home_visa",
+    "days_left": 8,
+    "job": "none",
+    "profession": "other",
+    "degree": "none",
+    "lived": "two",
+    "age": 50,
+    "savings_eur": 6000,
+    "money_place": "filing",
+    "family": "alone",
+    "passport": "biometric",
+    "military": "served"
+   }
+  },
+  {
+   "id": "R5",
+   "answers": {
+    "purpose": "tourism",
+    "citizenship": "RU",
+    "filing_country": "RU",
+    "destination": "ES",
+    "visa": "valid",
+    "visa_issuer": "other",
+    "visa_year": 2024,
+    "visa_days": 199,
+    "trip_in_days": 128,
+    "trip_length": 9,
+    "occupation": "self",
+    "budget_eur": 5000,
+    "family": "alone",
+    "passport": "biometric",
+    "military": "served"
+   }
+  },
+  {
+   "id": "R6",
+   "answers": {
+    "purpose": "migration",
+    "citizenship": "RU",
+    "filing_country": "RU",
+    "destination": "ES",
+    "path": "startup",
+    "location": "home",
+    "project": "ordinary",
+    "background": "none",
+    "age": 55,
+    "savings_eur": 108000,
+    "money_place": "eu",
+    "family": "spouse_child",
+    "spouse_docs": "other",
+    "passport": "old",
+    "military": "no"
+   }
+  },
+  {
+   "id": "R7",
+   "answers": {
+    "purpose": "tourism",
+    "citizenship": "RU",
+    "filing_country": "RU",
+    "destination": "DE",
+    "visa": "valid",
+    "visa_issuer": "other",
+    "visa_year": 2024,
+    "visa_days": 106,
+    "trip_in_days": 108,
+    "trip_length": 20,
+    "occupation": "student",
+    "budget_eur": 6000,
+    "family": "spouse_child",
+    "spouse_docs": "other",
+    "passport": "biometric",
+    "military": "no"
+   }
+  },
+  {
+   "id": "R8",
+   "answers": {
+    "purpose": "migration",
+    "citizenship": "RU",
+    "filing_country": "RS",
+    "destination": "DE",
+    "status": "none",
+    "path": "blue_card",
+    "location": "home",
+    "job": "none",
+    "profession": "other",
+    "degree": "none",
+    "lived": "two",
+    "age": 26,
+    "savings_eur": 102000,
+    "money_place": "filing",
+    "family": "spouse_child",
+    "spouse_docs": "other",
+    "passport": "old",
+    "military": "no"
+   }
+  }
+ ]
+}
