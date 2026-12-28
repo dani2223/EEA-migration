@@ -139,6 +139,28 @@ export default function VisaMap() {
                     })
                 }
               </Geographies>
+
+              <Geographies geography="data/geo/de-facto-osm.geojson">
+                {({ geographies }) =>
+                  geographies.map((geo) => {
+                    const name = geo.properties?.name ?? "";
+                    const entry = idx.all.find((e) => e.country === name) ?? null;
+                    return (
+                      <Geography
+                        key={geo.rsmKey}
+                        geography={geo}
+                        fill={colorOf(entry)}
+                        stroke="#1f2937"
+                        strokeWidth={0.6}
+                        className="country de-facto"
+                        onClick={() => setSelected({ name: entry ? ruName(entry) : name, entry, isRussia: false })}
+                        onMouseEnter={() => setHovered(entry ? ruName(entry) : name)}
+                        onMouseLeave={() => setHovered(null)}
+                      />
+                    );
+                  })
+                }
+              </Geographies>
             </ZoomableGroup>
           </ComposableMap>
 
