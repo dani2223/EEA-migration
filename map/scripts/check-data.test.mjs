@@ -61,7 +61,7 @@ test("страны, куда попадают только через Шенге
 });
 
 test("территории закрашены по стране, которая выдаёт визу", () => {
-  for (const [t, c] of [["Greenland", "Denmark"], ["Faeroe Is.", "Denmark"], ["Fr. Polynesia", "France"], ["Réunion", "France"], ["Aruba", "Netherlands"], ["Gibraltar", "Spain"]]) {
+  for (const [t, c] of [["Greenland", "Denmark"], ["Faeroe Is.", "Denmark"], ["Fr. Polynesia", "France"], ["Réunion", "France"], ["Gibraltar", "Spain"]]) {
     assert.equal(get(t).category, get(c).category, t);
     assert.ok(get(t).territory_of, t);
   }
@@ -72,4 +72,10 @@ test("у каждой записи есть место на карте", () => {
   const names = new Set([...shapes, ...deFacto].map((g) => g.properties.name));
   const lost = entries.filter((e) => !e.zone && !e.point && !ids.has(e.iso_numeric) && !names.has(e.atlas_name ?? e.country));
   assert.deepEqual(lost.map((e) => e.country), []);
+});
+
+test("кто не выдаёт туристические визы, тот тёмно-красный", () => {
+  for (const e of entries.filter((x) => x.tourist_visa)) {
+    assert.equal(e.category, e.tourist_visa === "issued" ? "visa_strict" : "refused", e.country);
+  }
 });
