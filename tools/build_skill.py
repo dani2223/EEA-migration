@@ -82,8 +82,11 @@ def check(questions, asked, answers):
         options = known[key]["options"]
         if options is None and (isinstance(value, bool) or not isinstance(value, int)):
             raise ValueError(f"{key}: нужно целое число")
-        if options is not None and value not in options:
-            raise ValueError(f"{key}: нет варианта {value}")
+        if known[key]["multiple"] and (not isinstance(value, list) or not value or len(set(map(str, value))) != len(value)):
+            raise ValueError(f"{key}: нужен непустой список без повторов")
+        for choice in value if known[key]["multiple"] else [value]:
+            if options is not None and (not isinstance(choice, str) or choice not in options):
+                raise ValueError(f"{key}: нет варианта {choice}")
 
 
 def facts(parts, answers):
@@ -92,13 +95,18 @@ def facts(parts, answers):
         if q["id"] not in parts["asked"]:
             continue
         value = answers.get(q["id"])
-        label = "не знаю" if value is None else q["options"][value] if q["options"] else value
+        if value is None:
+            label = "не знаю"
+        elif q["multiple"]:
+            label = ", ".join(text for key, text in q["options"].items() if key in value)
+        else:
+            label = q["options"][value] if q["options"] else value
         lines.append(f"- {q['text']}: {label}")
     return "\n".join(lines)
 
 
 def summary(parts, answers):
-    labels = {q["id"]: (q["options"] or {}).get(answers.get(q["id"]), "не указано") for q in parts["questions"]}
+    labels = {q["id"]: (q["options"] or {}).get(answers.get(q["id"]), "не указано") for q in parts["questions"] if not q["multiple"]}
     goal = labels["path"] if "path" in answers else labels["purpose"]
     return f"{goal}, {labels['citizenship']} → {labels['destination']}, подача: {labels['filing_country']}"
 

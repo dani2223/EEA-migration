@@ -10,7 +10,8 @@ for n in range(1, 6):
          "status": rnd.choice(["permit", "permit", "none"]),
          "location": rnd.choice(["home", "home_visa", "destination"]),
          "project": rnd.choice(["ordinary", "idea", "prototype", "revenue"]),
-         "family": rnd.choice(["alone", "spouse", "spouse_child"]),
+         **rnd.choice([{"family": "alone"}, {"family": "family", "members": ["spouse"]},
+                       {"family": "family", "members": ["spouse", "child"]}]),
          "passport": rnd.choice(["biometric", "old"]),
          "military": rnd.choice(["no", "no", "served"]),
          "lived": rnd.choice(["one", "two"])}

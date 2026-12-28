@@ -13,7 +13,11 @@
     "status": "permit",
     "location": "home_visa",
     "project": "ordinary",
-    "family": "spouse_child",
+    "family": "family",
+    "members": [
+     "spouse",
+     "child"
+    ],
     "passport": "old",
     "military": "served",
     "lived": "two",
@@ -43,7 +47,10 @@
     "status": "permit",
     "location": "home",
     "project": "idea",
-    "family": "spouse",
+    "family": "family",
+    "members": [
+     "spouse"
+    ],
     "passport": "biometric",
     "military": "no",
     "lived": "one",
@@ -99,7 +106,11 @@
     "status": "permit",
     "location": "home",
     "project": "revenue",
-    "family": "spouse_child",
+    "family": "family",
+    "members": [
+     "spouse",
+     "child"
+    ],
     "passport": "biometric",
     "military": "no",
     "lived": "one",

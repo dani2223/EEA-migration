@@ -38,7 +38,7 @@ class Assembly(unittest.TestCase):
         self.assertNotIn("entry", topics({**SPAIN, "location": "destination"}))
         self.assertIn("stay", topics({**SPAIN, "location": "destination"}))
         self.assertNotIn("family", topics(SPAIN))
-        self.assertIn("family", topics({**SPAIN, "family": "spouse"}))
+        self.assertIn("family", topics({**SPAIN, "family": "family"}))
 
     def test_unknown_answer_keeps_topic(self):
         self.assertIn("family", topics({k: v for k, v in SPAIN.items() if k != "family"}))
@@ -75,6 +75,24 @@ class Assembly(unittest.TestCase):
         for purpose in ("tourism", "migration"):
             self.assertLessEqual({"sex", "age"}, set(load({"purpose": purpose, "citizenship": "RU"})["asked"]))
             self.assertFalse({"sex", "age"} & set(load({"purpose": purpose, "citizenship": "другое"})["asked"]))
+
+    def test_family_members(self):
+        def skill(members):
+            return render({**SPAIN, "family": "family", "members": members})["SKILL.md"]
+        self.assertIn("Кто из семьи едет с вами: Супруг или супруга, Ребёнок до 18 лет", skill(["child", "spouse"]))
+        self.assertEqual(skill(["child", "spouse"]), skill(["spouse", "child"]))
+        for bad in ("spouse", [], ["cat"], ["child", "child"], [["child"]]):
+            with self.assertRaises(ValueError):
+                skill(bad)
+        with self.assertRaises(ValueError):
+            render({**SPAIN, "members": ["spouse"]})
+
+    def test_condition_on_multiple_choice(self):
+        def fits(members):
+            query = f"""SELECT fits('{{"members": ["child", "parent"]}}', '{json.dumps({"members": members})}')"""
+            return subprocess.run(["psql", os.environ["DATABASE_URL"], "-X", "-qAtc", query],
+                                  capture_output=True, text=True, check=True).stdout.strip()
+        self.assertEqual([fits(["spouse", "child"]), fits(["spouse"]), fits(None)], ["t", "f", "f"])
 
     def test_purpose_comes_first(self):
         self.assertEqual(load({})["questions"][0]["id"], "purpose")

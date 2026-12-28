@@ -10,7 +10,8 @@ CREATE TABLE questions (
     position    int NOT NULL UNIQUE,
     text        text NOT NULL,
     options     jsonb,                      -- [["значение", "подпись"], ...] в порядке показа; NULL означает число
-    applies_to  jsonb NOT NULL DEFAULT '{}' -- когда задавать вопрос
+    applies_to  jsonb NOT NULL DEFAULT '{}', -- когда задавать вопрос
+    multiple    boolean NOT NULL DEFAULT false -- можно выбрать несколько вариантов, ответ списком
 );
 
 -- Темы, которые ИИ должен разобрать. Общие для всех стран.
@@ -62,7 +63,10 @@ CREATE TABLE sections (
 CREATE FUNCTION fits(applies_to jsonb, answers jsonb) RETURNS boolean LANGUAGE sql IMMUTABLE AS $$
     SELECT NOT EXISTS (
         SELECT 1 FROM jsonb_each(applies_to) c
-        WHERE answers ? c.key AND NOT coalesce(c.value ? (answers ->> c.key), false)
+        WHERE answers ? c.key AND NOT CASE jsonb_typeof(answers -> c.key)
+            WHEN 'null' THEN false
+            WHEN 'array' THEN c.value ?| ARRAY(SELECT jsonb_array_elements_text(answers -> c.key))
+            ELSE c.value ? (answers ->> c.key) END
     )
 $$;
 

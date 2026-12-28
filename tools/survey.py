@@ -21,14 +21,18 @@ def next_question(answers, skipped=()):
 def ask(q):
     """Ответ пользователя или None, если он не знает."""
     options = list((q["options"] or {}).items())
-    print(f"\n{q['text']}")
+    print(f"\n{q['text']}" + (" (можно несколько, через запятую)" if q["multiple"] else ""))
     for n, (_, label) in enumerate(options, 1):
         print(f"  {n}. {label}")
     while True:
         raw = input("> ").strip()
         if not raw and q["id"] != "purpose":
             return None
-        if raw.isdecimal() and (not options or 1 <= int(raw) <= len(options)):
+        if q["multiple"]:
+            picked = {n.strip() for n in raw.split(",")}
+            if picked <= {str(n) for n in range(1, len(options) + 1)}:
+                return [key for n, (key, _) in enumerate(options, 1) if str(n) in picked]
+        elif raw.isdecimal() and (not options or 1 <= int(raw) <= len(options)):
             return options[int(raw) - 1][0] if options else int(raw)
         print("Введите номер варианта." if options else "Введите целое число.")
 
@@ -53,6 +57,7 @@ def show(purpose):
     for q in parts["questions"]:
         if q["id"] in parts["asked"]:
             note = " (по ситуации)" if set(q["applies_to"]) - {"purpose"} else ""
+            note += " (можно несколько)" if q["multiple"] else ""
             print(f"- {q['text']}{note}: {' / '.join(q['options'].values()) if q['options'] else 'число'}")
 
 
