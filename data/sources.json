@@ -1,0 +1,419 @@
+{
+  "checked_at": "2026-12-28",
+  "sources": [
+    {
+      "id": "eu-visa-code",
+      "title": "Визовый кодекс, Регламент 810/2009",
+      "url": "https://eur-lex.europa.eu/eli/reg/2009/810/oj",
+      "level": "law",
+      "topics": [
+        "tourism"
+      ],
+      "language": "en",
+      "access_mode": "manual",
+      "citizenship": null,
+      "destination": null,
+      "filing_country": null,
+      "edition": null,
+      "note": "Ст. 5: компетентная страна. Ст. 6: консульство по месту законного проживания. Ссылка ведёт на первую редакцию, смотреть консолидированную."
+    },
+    {
+      "id": "eu-stay-calculator",
+      "title": "Калькулятор 90/180 Еврокомиссии",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/short-stay-calculator_en",
+      "level": "authority",
+      "topics": [
+        "tourism",
+        "90-180"
+      ],
+      "language": "en",
+      "access_mode": "auto",
+      "citizenship": null,
+      "destination": null,
+      "filing_country": null,
+      "edition": null,
+      "note": "Дни по ВНЖ и визе D не считаются."
+    },
+    {
+      "id": "eu-apply",
+      "title": "Как подать на шенгенскую визу",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+      "level": "authority",
+      "topics": [
+        "tourism"
+      ],
+      "language": "en",
+      "access_mode": "auto",
+      "citizenship": null,
+      "destination": null,
+      "filing_country": null,
+      "edition": null,
+      "note": "Однократная виза даёт один въезд. Срок действия паспорта, сроки подачи."
+    },
+    {
+      "id": "eu-area",
+      "title": "Состав Шенгенской зоны",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en",
+      "level": "authority",
+      "topics": [
+        "tourism",
+        "route"
+      ],
+      "language": "en",
+      "access_mode": "auto",
+      "citizenship": null,
+      "destination": null,
+      "filing_country": null,
+      "edition": null,
+      "note": "Статус Кипра и Ирландии."
+    },
+    {
+      "id": "eu-ru-ban",
+      "title": "Решение Совета (CFSP) 2026/2848: запрет виз служившим",
+      "url": "https://eur-lex.europa.eu/eli/dec/2026/2848/oj",
+      "level": "law",
+      "topics": [
+        "tourism",
+        "military"
+      ],
+      "language": "en",
+      "access_mode": "manual",
+      "citizenship": "RU",
+      "destination": null,
+      "filing_country": null,
+      "edition": "2026-12-17",
+      "note": "Применяется с 18.12.2026. Не зависит от страны подачи. Открывается через раз: 28.12.2026 текст прочитан, повторный запрос не прошёл."
+    },
+    {
+      "id": "eu-ru-guidelines",
+      "title": "Рекомендации Еврокомиссии по визам россиянам",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-17507-2026-INIT/en/pdf",
+      "level": "authority",
+      "topics": [
+        "tourism",
+        "military",
+        "filing"
+      ],
+      "language": "en",
+      "access_mode": "auto",
+      "citizenship": "RU",
+      "destination": null,
+      "filing_country": null,
+      "edition": "2026-12-21",
+      "note": "П. 16: место подачи. П. 26: российская страховка. П. 31: подача вне России. П. 45: действуют независимо от места проживания."
+    },
+    {
+      "id": "eu-ru-list",
+      "title": "Список документов для подачи в России, C(2026) 9100",
+      "url": "https://home-affairs.ec.europa.eu/document/list-supporting-documents-be-submitted-applicants-russian-federation-short-stay-visas_en",
+      "level": "law",
+      "topics": [
+        "tourism",
+        "documents",
+        "military"
+      ],
+      "language": "en",
+      "access_mode": "auto",
+      "citizenship": null,
+      "destination": null,
+      "filing_country": "RU",
+      "edition": "2026-11-23",
+      "note": "Текст в приложении (PDF на странице). Общие документы, п. 5.6: декларация и анкета."
+    },
+    {
+      "id": "eu-ru-multi",
+      "title": "Решение C(2025) 7552: многократные визы россиянам",
+      "url": "https://home-affairs.ec.europa.eu/commission-implementing-decision-establishing-rules-issuing-multiple-entry-visas-russian-nationals_en",
+      "level": "law",
+      "topics": [
+        "tourism",
+        "entries"
+      ],
+      "language": "en",
+      "access_mode": "auto",
+      "citizenship": "RU",
+      "destination": null,
+      "filing_country": "RU",
+      "edition": "2025-11-06",
+      "note": "Для россиян, живущих и подающих в России."
+    },
+    {
+      "id": "eu-rs-list",
+      "title": "Список документов для подачи в Сербии, C(2026) 1620",
+      "url": "https://belgrade.mfa.gov.hu/storage/9bd1c386-6dd9-4068-b619-c7f453e36e33/attachments/CBp8JCvixrIq1DxGTRPxpmoHxjdAfIsIzxEyKzJY.pdf",
+      "level": "law",
+      "topics": [
+        "tourism",
+        "documents"
+      ],
+      "language": "en",
+      "access_mode": "auto",
+      "citizenship": null,
+      "destination": null,
+      "filing_country": "RS",
+      "edition": "2026-04-01",
+      "note": "Копия на сайте посольства Венгрии. Декларации о службе в списке нет."
+    },
+    {
+      "id": "de-ru-schengen",
+      "title": "VisaMetric: шенгенская виза",
+      "url": "https://www.visametric.com/Russia/Germany/ru/p/shengenskaya-viza",
+      "level": "consulate",
+      "topics": [
+        "tourism"
+      ],
+      "language": "ru",
+      "access_mode": "auto",
+      "citizenship": null,
+      "destination": "DE",
+      "filing_country": "RU",
+      "edition": null,
+      "note": "Визовый центр, уполномоченный посольством Германии."
+    },
+    {
+      "id": "de-ru-tourist",
+      "title": "VisaMetric: памятка по туристической визе",
+      "url": "https://www.visametric.com/storage/images/pages/files2/646e255b5ef10-4-TOURIST--RUS.pdf",
+      "level": "consulate",
+      "topics": [
+        "tourism",
+        "documents"
+      ],
+      "language": "ru",
+      "access_mode": "auto",
+      "citizenship": null,
+      "destination": "DE",
+      "filing_country": "RU",
+      "edition": "2023-02",
+      "note": "УСТАРЕЛА В ЧАСТИ: февраль 2023, декларации о службе ещё нет. Требования строже общего списка: страховка из ЕС, выписка из банка в ЕС."
+    },
+    {
+      "id": "de-ru-passport",
+      "title": "VisaMetric: только биометрический паспорт",
+      "url": "https://www.visametric.com/Russia/Germany/ru/news/news_details/s-01-01-2026-dlya-vezda-grazhdanam-rf-potrebuetsya-biometricheskiy-zagranichnyy-passport/240",
+      "level": "consulate",
+      "topics": [
+        "tourism",
+        "work",
+        "passport"
+      ],
+      "language": "ru",
+      "access_mode": "auto",
+      "citizenship": "RU",
+      "destination": "DE",
+      "filing_country": null,
+      "edition": "2025-11",
+      "note": "С 01.01.2026. Исключения для ранее выданных виз."
+    },
+    {
+      "id": "de-ru-fees",
+      "title": "VisaMetric: сборы",
+      "url": "https://www.visametric.com/Russia/Germany/ru/p/sbory",
+      "level": "consulate",
+      "topics": [
+        "tourism",
+        "work",
+        "fees"
+      ],
+      "language": "ru",
+      "access_mode": "auto",
+      "citizenship": null,
+      "destination": "DE",
+      "filing_country": "RU",
+      "edition": null,
+      "note": "Рублёвые суммы меняются с курсом."
+    },
+    {
+      "id": "de-ru-times",
+      "title": "VisaMetric: сроки рассмотрения",
+      "url": "https://www.visametric.com/Russia/Germany/ru/p/sroki-rassmotrenia",
+      "level": "consulate",
+      "topics": [
+        "tourism",
+        "work",
+        "timing"
+      ],
+      "language": "ru",
+      "access_mode": "auto",
+      "citizenship": null,
+      "destination": "DE",
+      "filing_country": "RU",
+      "edition": null,
+      "note": "Когда можно подавать и сколько ждать."
+    },
+    {
+      "id": "de-ru-news",
+      "title": "VisaMetric: новости",
+      "url": "https://www.visametric.com/Russia/Germany/ru/p/novosti",
+      "level": "consulate",
+      "topics": [
+        "tourism",
+        "work"
+      ],
+      "language": "ru",
+      "access_mode": "auto",
+      "citizenship": null,
+      "destination": "DE",
+      "filing_country": "RU",
+      "edition": null,
+      "note": "Смотреть первым: изменения появляются здесь раньше памяток."
+    },
+    {
+      "id": "de-ru-embassy",
+      "title": "Посольство Германии в Москве",
+      "url": "https://germania.diplo.de/ru-ru",
+      "level": "consulate",
+      "topics": [
+        "tourism",
+        "work"
+      ],
+      "language": "ru",
+      "access_mode": "manual",
+      "citizenship": null,
+      "destination": "DE",
+      "filing_country": "RU",
+      "edition": null,
+      "note": "Не пропускает автоматические запросы."
+    },
+    {
+      "id": "de-rs-embassy",
+      "title": "Посольство Германии в Белграде",
+      "url": "https://belgrad.diplo.de/rs-de",
+      "level": "consulate",
+      "topics": [
+        "tourism",
+        "work"
+      ],
+      "language": "de",
+      "access_mode": "manual",
+      "citizenship": null,
+      "destination": "DE",
+      "filing_country": "RS",
+      "edition": null,
+      "note": "Не пропускает автоматические запросы."
+    },
+    {
+      "id": "de-bluecard-law",
+      "title": "§ 18g AufenthG: Голубая карта",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html",
+      "level": "law",
+      "topics": [
+        "work",
+        "blue-card"
+      ],
+      "language": "de",
+      "access_mode": "manual",
+      "citizenship": null,
+      "destination": "DE",
+      "filing_country": null,
+      "edition": null,
+      "note": "Абз. 1: пороги 50 % и 45,3 %. Абз. 2: ИТ без диплома. Абз. 3: шесть месяцев. Абз. 7: публикация порогов. Открывается через раз: 28.12.2026 текст прочитан, повторный запрос не прошёл."
+    },
+    {
+      "id": "de-bbg-2027",
+      "title": "Правительство Германии: предел взносов на 2027 год",
+      "url": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/newsletter-verbraucherschutz/beitragsbemessungsgrenzen-2027-2454638",
+      "level": "authority",
+      "topics": [
+        "work",
+        "blue-card",
+        "salary"
+      ],
+      "language": "de",
+      "access_mode": "auto",
+      "citizenship": null,
+      "destination": "DE",
+      "filing_country": null,
+      "edition": null,
+      "note": "База для порога Голубой карты: 101 400 евро в 2026, 106 200 в 2027."
+    },
+    {
+      "id": "de-ru-bluecard",
+      "title": "VisaMetric: памятка по Голубой карте",
+      "url": "https://visametric.com/storage/images/pages/files2/697a05da9f2f9-Blaue-Karte-EU-(rus).pdf",
+      "level": "consulate",
+      "topics": [
+        "work",
+        "blue-card",
+        "documents"
+      ],
+      "language": "ru",
+      "access_mode": "auto",
+      "citizenship": null,
+      "destination": "DE",
+      "filing_country": "RU",
+      "edition": "2026-01",
+      "note": "Пороги 2026 года. Опыт вместо диплома не принимается, хотя закон его допускает."
+    },
+    {
+      "id": "de-ba-form",
+      "title": "Форма «Заявление о трудовых отношениях»",
+      "url": "https://www.arbeitsagentur.de/datei/erklaerung-zum-beschaeftigungsverhaeltnis_ba047549.pdf",
+      "level": "authority",
+      "topics": [
+        "work",
+        "blue-card",
+        "documents"
+      ],
+      "language": "de",
+      "access_mode": "auto",
+      "citizenship": null,
+      "destination": "DE",
+      "filing_country": null,
+      "edition": null,
+      "note": "Заполняет работодатель."
+    },
+    {
+      "id": "de-anabin",
+      "title": "ANABIN: признание дипломов",
+      "url": "https://anabin.kmk.org/cms/public/startseite",
+      "level": "authority",
+      "topics": [
+        "work",
+        "blue-card",
+        "diploma"
+      ],
+      "language": "de",
+      "access_mode": "manual",
+      "citizenship": null,
+      "destination": "DE",
+      "filing_country": null,
+      "edition": null,
+      "note": "Поиск вуза и диплома вручную."
+    },
+    {
+      "id": "de-miig",
+      "title": "Make it in Germany: Голубая карта",
+      "url": "https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card",
+      "level": "authority",
+      "topics": [
+        "work",
+        "blue-card"
+      ],
+      "language": "en",
+      "access_mode": "manual",
+      "citizenship": null,
+      "destination": "DE",
+      "filing_country": null,
+      "edition": null,
+      "note": "Не пропускает автоматические запросы."
+    },
+    {
+      "id": "ie-moscow",
+      "title": "Посольство Ирландии в Москве: визы",
+      "url": "https://www.dfa.ie/irish-embassy/russia/visas/visas-for-ireland/",
+      "level": "consulate",
+      "topics": [
+        "tourism",
+        "route"
+      ],
+      "language": "en",
+      "access_mode": "manual",
+      "citizenship": "RU",
+      "destination": "IE",
+      "filing_country": "RU",
+      "edition": null,
+      "note": "Ирландия вне Шенгена, россиянам нужна ирландская виза."
+    }
+  ]
+}
