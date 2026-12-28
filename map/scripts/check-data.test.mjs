@@ -1,0 +1,46 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { test } from "node:test";
+
+const read = (p) => JSON.parse(readFileSync(new URL("../../data/" + p, import.meta.url), "utf8"));
+const { _meta, entries } = read("visa/ru-tourist.json");
+const shapes = read("geo/countries-50m.json").objects.countries.geometries;
+const deFacto = read("geo/de-facto-osm.geojson").features;
+const get = (country) => entries.find((e) => e.country === country);
+
+test("у каждой записи есть русское имя, режим, категория и источник", () => {
+  for (const e of entries) {
+    assert.match(e.name, /[А-Яа-яЁё]/, e.country);
+    assert.match(e.requirement, /[А-Яа-яЁё]/, e.country);
+    assert.ok(_meta.categories[e.category], `${e.country}: ${e.category}`);
+    assert.ok(e.sources.length > 0 && e.sources.every((s) => s.url.startsWith("https://")), e.country);
+    assert.equal(new Set(e.sources.map((x) => x.url)).size, e.sources.length, e.country);
+    assert.match(e.checked, /^\d{4}-\d\d-\d\d$/, e.country);
+  }
+});
+
+test("коды и имена не повторяются", () => {
+  const codes = entries.map((e) => e.iso_numeric).filter(Boolean);
+  assert.equal(new Set(codes).size, codes.length);
+  assert.equal(new Set(entries.map((e) => e.name)).size, entries.length);
+});
+
+test("у каждого контура, кроме России и Антарктиды, есть запись", () => {
+  const codes = new Set(entries.map((e) => e.iso_numeric));
+  const atlas = new Set(entries.map((e) => e.atlas_name));
+  const lost = shapes.filter((g) => !["643", "010"].includes(g.id) && !codes.has(g.id) && !atlas.has(g.properties.name));
+  assert.deepEqual(lost.map((g) => g.properties.name), []);
+  for (const f of deFacto) assert.ok(get(f.properties.name), f.properties.name);
+});
+
+test("красный и тёмно-красный всегда объяснены", () => {
+  for (const e of entries.filter((x) => ["visa_strict", "refused"].includes(x.category))) {
+    assert.ok(e.explanation, e.country);
+  }
+});
+
+test("страны, куда попадают только через Шенген, не мягче Шенгена", () => {
+  for (const c of ["Andorra", "Monaco", "San Marino", "Vatican City"]) {
+    assert.equal(get(c).category, get("France").category, c);
+  }
+});

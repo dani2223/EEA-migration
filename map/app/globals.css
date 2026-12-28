@@ -28,7 +28,10 @@ h1 { margin: 0; font-size: 1.4rem; }
   border: 0; background: none; text-align: left; font: inherit; cursor: pointer; border-radius: 6px;
 }
 .results button:hover, .results button:focus-visible { background: #f3f4f6; outline: none; }
-.dot, .swatch { display: inline-block; width: 12px; height: 12px; border-radius: 3px; flex: none; }
+.swatch { display: inline-block; width: 12px; height: 12px; border-radius: 3px; flex: none; }
+
+.empty { padding: 0.45rem 0.5rem; color: #6b7280; }
+.warn { margin: 0; padding: 0.5rem 1.25rem; background: #fef3c7; color: #78350f; font-size: 0.85rem; }
 
 .layout {
   flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 1rem; padding: 1rem; align-items: start;
@@ -38,16 +41,24 @@ h1 { margin: 0; font-size: 1.4rem; }
   display: flex; flex-direction: column;
 }
 .map { width: 100%; height: auto; display: block; touch-action: none; }
-.country { stroke: #ffffff; stroke-width: 0.35; outline: none; cursor: pointer; transition: opacity 0.12s; }
-.country:hover, .country:focus-visible { opacity: 0.8; stroke: #111827; stroke-width: 0.6; }
+.canvas { position: relative; }
+.country { stroke: #ffffff; stroke-width: 0.5; vector-effect: non-scaling-stroke; outline: none; cursor: pointer; transition: opacity 0.12s; }
+.country:hover, .country:focus-visible { opacity: 0.8; stroke: #111827; stroke-width: 1.2; }
+.country.active { stroke: #111827; stroke-width: 2; }
+.pin { fill: none; stroke: #111827; stroke-width: 2; vector-effect: non-scaling-stroke; pointer-events: none; }
+.zoom { position: absolute; right: 0.6rem; bottom: 0.6rem; display: grid; gap: 0.3rem; }
+.zoom button {
+  width: 40px; height: 40px; font-size: 1.2rem; line-height: 1; cursor: pointer;
+  background: #fff; color: #111827; border: 1px solid #cbd5e1; border-radius: 8px;
+}
 
 .hover {
   position: absolute; top: 0.6rem; left: 0.6rem; padding: 0.3rem 0.55rem;
   background: rgba(255,255,255,0.92); border-radius: 6px; font-size: 0.9rem; pointer-events: none;
 }
 .legend {
-  position: absolute; left: 0.6rem; bottom: 2.2rem; margin: 0; padding: 0.5rem 0.7rem;
-  list-style: none; background: rgba(255,255,255,0.94); border-radius: 8px; font-size: 0.8rem; display: grid; gap: 0.2rem;
+  margin: 0; padding: 0.7rem; list-style: none; background: #fff; font-size: 0.8rem;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 0.35rem 1rem;
 }
 .legend li { display: flex; align-items: center; gap: 0.4rem; }
 .caption { margin: 0; padding: 0.4rem 0.7rem; font-size: 0.8rem; color: #374151; background: #fff; }
@@ -56,8 +67,12 @@ h1 { margin: 0; font-size: 1.4rem; }
   background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 1rem 1.1rem;
   position: sticky; top: 1rem;
 }
-.card h2 { margin: 0 0 0.5rem; font-size: 1.25rem; }
+.card h2 { margin: 0 2rem 0.5rem 0; font-size: 1.25rem; }
 .card h3 { margin: 0.8rem 0 0.3rem; font-size: 0.95rem; }
+.close {
+  position: absolute; top: 0.5rem; right: 0.5rem; width: 36px; height: 36px; font-size: 1.4rem; line-height: 1;
+  border: 0; background: none; color: #4b5563; cursor: pointer;
+}
 .badge { display: inline-block; padding: 0.25rem 0.55rem; border-radius: 6px; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.75rem; }
 dl { margin: 0.5rem 0; }
 dt { font-size: 0.8rem; color: #6b7280; margin-top: 0.6rem; }
@@ -75,7 +90,15 @@ a { color: #1d4ed8; }
 
 @media (max-width: 800px) {
   .layout { grid-template-columns: 1fr; padding: 0.6rem; }
-  .card { position: static; }
-  .legend { position: static; margin: 0; border-radius: 0; background: #fff; grid-template-columns: 1fr 1fr; font-size: 0.75rem; padding: 0.6rem 0.7rem; }
-  .hover { top: 0.4rem; left: 0.4rem; }
+  .search { width: 100%; }
+  .hover { display: none; }
+  .legend { grid-template-columns: 1fr; }
+  .zoom { bottom: 0.4rem; right: 0.4rem; grid-auto-flow: column; }
+  .zoom button { width: 36px; height: 36px; }
+  .card { display: none; }
+  /* Карточка поверх страницы снизу, чтобы её было видно сразу после нажатия */
+  .card.open {
+    display: block; position: fixed; top: auto; left: 0; right: 0; bottom: 0; z-index: 20;
+    max-height: 50vh; overflow-y: auto; border-radius: 16px 16px 0 0; box-shadow: 0 -8px 24px rgba(0,0,0,0.18);
+  }
 }

@@ -1,17 +1,16 @@
 {
   "_meta": {
     "description": "Журнал изменений визовых данных: было, стало, дата, источник. Пункт заносится при каждом изменении категории или текста.",
-    "format": ["date", "country", "field", "was", "now", "source"]
+    "format": [
+      "date",
+      "country",
+      "field",
+      "was",
+      "now",
+      "source"
+    ]
   },
   "entries": [
-    {
-      "date": "2026-12-28",
-      "country": "Montenegro",
-      "field": "category",
-      "was": "visa_free (по таблицам TravelRequirements.info и DataHub)",
-      "now": "не применено: по Википедии визы с 01.11.2026, ждёт утверждения",
-      "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
-    },
     {
       "date": "2026-12-28",
       "country": "Russia (сверка)",
@@ -19,6 +18,46 @@
       "was": "совпали 172 страны из 193",
       "now": "расхождение 21 страна, ждёт проверки человеком",
       "source": "сверка Википедии с TravelRequirements.info и DataHub"
+    },
+    {
+      "date": "2026-12-28",
+      "country": "Montenegro",
+      "field": "category",
+      "was": "visa_consulate",
+      "now": "visa_strict: безвиз отменён с 01.11.2026",
+      "source": "https://www.gov.me/en/article/montenegro-fully-aligns-its-visa-policy-with-the-european-union-citizens-of-numerous-countries-can-now-apply-for-a-montenegrin-visa"
+    },
+    {
+      "date": "2026-12-28",
+      "country": "Monaco, San Marino, Vatican City",
+      "field": "category",
+      "was": "visa_consulate",
+      "now": "visa_strict: попасть можно только через Шенген",
+      "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+      "date": "2026-12-28",
+      "country": "Andorra",
+      "field": "category",
+      "was": "visa_free",
+      "now": "visa_strict: попасть можно только через Шенген",
+      "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+      "date": "2026-12-28",
+      "country": "North Korea",
+      "field": "category",
+      "was": "visa_consulate",
+      "now": "refused: только в составе организованного тура",
+      "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+      "date": "2026-12-28",
+      "country": "Georgia, Uzbekistan, Tajikistan, South Ossetia",
+      "field": "category",
+      "was": "visa_free",
+      "now": "free_movement: срок от года или без ограничения",
+      "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
     }
   ]
 }

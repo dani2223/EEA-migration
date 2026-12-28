@@ -1,48 +1,58 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
-import { ComposableMap, Geographies, Geography, ZoomableGroup } from "react-simple-maps";
+import { geoArea, geoBounds, geoCentroid } from "d3-geo";
+import type { Feature, Geometry, Polygon } from "geojson";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { ComposableMap, Geographies, Geography, Marker, ZoomableGroup } from "react-simple-maps";
 import {
   ANTARCTICA_ID,
-  NONE_COLOR,
   RUSSIA_COLOR,
   RUSSIA_ID,
-  buildIndex,
-  entryForGeo,
-  ruName,
-  type Index,
+  buildLookup,
+  ruDate,
+  search,
+  type Category,
   type VisaData,
   type VisaEntry,
 } from "@/lib/data";
 
-const LEGEND: { color: string; label: string }[] = [
-  { color: "#22c55e", label: "Безвиз, электронная виза или виза по прибытии" },
-  { color: "#15803d", label: "Особые льготы на пребывание" },
-  { color: "#facc15", label: "Виза через посольство, особых ограничений нет" },
-  { color: "#ef4444", label: "Виза нужна, есть ужесточения (в том числе Шенген)" },
-  { color: "#991b1b", label: "Въезд запрещён или виза недоступна" },
-  { color: NONE_COLOR, label: "Нет надёжных данных" },
-  { color: RUSSIA_COLOR, label: "Гражданство" },
-];
-
+const LEGEND: Category[] = ["free_movement", "visa_free", "visa_consulate", "visa_strict", "refused", "none"];
 const CAPTION = "Карта показывает визовые правила, а не позицию по границам.";
+const HOME: View = { center: [10, 12], zoom: 1 };
+const MAX_ZOOM = 40;
+// Контура Тувалу в world-atlas нет
+const NO_SHAPE: Record<string, [number, number]> = { "798": [179.2, -8.52] };
 
-interface Selected {
-  name: string;
-  entry: VisaEntry | null;
-  isRussia: boolean;
+interface View {
+  center: [number, number];
+  zoom: number;
 }
+type Selected = VisaEntry | "russia" | null;
 
-function colorOf(entry: VisaEntry | null): string {
-  return entry ? entry.color : NONE_COLOR;
+// Крупнейший полигон, чтобы Франция не центрировалась по Гвиане
+function viewOf(geo: Feature<Geometry>): View {
+  let shape: Feature<Geometry> = geo;
+  if (geo.geometry.type === "MultiPolygon") {
+    const parts = geo.geometry.coordinates.map(
+      (coordinates): Feature<Polygon> => ({ type: "Feature", properties: {}, geometry: { type: "Polygon", coordinates } }),
+    );
+    shape = parts.reduce((a, b) => (geoArea(b) > geoArea(a) ? b : a));
+  }
+  const [[w, s], [e, n]] = geoBounds(shape);
+  const width = e >= w ? e - w : e + 360 - w;
+  const span = Math.max(width / 2, n - s, 0.5);
+  return { center: geoCentroid(shape) as [number, number], zoom: Math.min(MAX_ZOOM / 2, Math.max(1.5, 50 / span)) };
 }
 
 export default function VisaMap() {
   const [data, setData] = useState<VisaData | null>(null);
-  const [error, setError] = useState<string | null>(null);
-  const [selected, setSelected] = useState<Selected | null>(null);
+  const [failed, setFailed] = useState(false);
+  const [selected, setSelected] = useState<Selected>(null);
+  const [pin, setPin] = useState<[number, number] | null>(null);
   const [hovered, setHovered] = useState<string | null>(null);
   const [query, setQuery] = useState("");
+  const [view, setView] = useState<View>(HOME);
+  const shapes = useRef(new Map<VisaEntry, Feature<Geometry>>());
 
   useEffect(() => {
     fetch("data/visa.json")
@@ -51,38 +61,96 @@ export default function VisaMap() {
         return r.json() as Promise<VisaData>;
       })
       .then(setData)
-      .catch(() => setError("Не удалось загрузить данные о визах"));
+      .catch(() => setFailed(true));
   }, []);
 
-  const idx: Index | null = useMemo(() => (data ? buildIndex(data) : null), [data]);
+  const lookup = useMemo(() => (data ? buildLookup(data.entries) : null), [data]);
+  const matches = useMemo(() => (data ? search(data.entries, query) : []), [data, query]);
+  const close = useCallback(() => {
+    setSelected(null);
+    setPin(null);
+  }, []);
 
-  const matches = useMemo(() => {
-    if (!idx || query.trim().length < 2) return [];
-    const q = query.trim().toLowerCase();
-    return idx.all
-      .filter((e) => e.country.toLowerCase().includes(q) || ruName(e).toLowerCase().includes(q))
-      .slice(0, 8);
-  }, [idx, query]);
+  useEffect(() => {
+    const onKey = (ev: KeyboardEvent) => ev.key === "Escape" && close();
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [close]);
 
-  if (error) return <div className="status">{error}</div>;
-  if (!idx) return <div className="status">Загрузка карты…</div>;
+  if (failed) return <div className="status">Не удалось загрузить данные о визах</div>;
+  if (!data || !lookup) return <div className="status">Загрузка карты…</div>;
 
-  const pick = (e: VisaEntry) => {
-    setSelected({ name: ruName(e), entry: e, isRussia: false });
+  const cats = data._meta.categories;
+  const select = (s: Selected) => {
+    setSelected(s);
+    setPin(null);
+  };
+  const find = (e: VisaEntry) => {
+    const shape = shapes.current.get(e);
+    const point = NO_SHAPE[e.iso_numeric ?? ""];
+    const next = shape ? viewOf(shape) : point ? { center: point, zoom: 8 } : HOME;
+    setSelected(e);
+    setView(next);
+    setPin(next.zoom >= 8 ? next.center : null);
     setQuery("");
   };
+  const zoomBy = (k: number) =>
+    setView((v) => ({ ...v, zoom: Math.min(MAX_ZOOM, Math.max(1, v.zoom * k)) }));
+
+  const shapesOf = (url: string) => (
+    <Geographies geography={url}>
+      {({ geographies }) =>
+        geographies
+          .filter((geo) => String(geo.id) !== ANTARCTICA_ID)
+          .map((geo) => {
+            const isRussia = String(geo.id) === RUSSIA_ID;
+            const entry = isRussia ? null : lookup(geo);
+            // У Австралии с одним кодом два контура, оставляем больший
+            if (entry) {
+              const known = shapes.current.get(entry);
+              if (!known || geoArea(geo) > geoArea(known)) shapes.current.set(entry, geo);
+            }
+            const target: Selected = isRussia ? "russia" : entry;
+            const name = isRussia ? "Россия" : (entry?.name ?? geo.properties?.name ?? "");
+            const active = target !== null && target === selected;
+            return (
+              <Geography
+                key={geo.rsmKey}
+                geography={geo}
+                fill={isRussia ? RUSSIA_COLOR : cats[entry?.category ?? "none"].color}
+                className={active ? "country active" : "country"}
+                role="button"
+                aria-label={name}
+                onClick={() => select(target)}
+                onKeyDown={(ev) => {
+                  if (ev.key === "Enter" || ev.key === " ") {
+                    ev.preventDefault();
+                    select(target);
+                  }
+                }}
+                onMouseEnter={() => setHovered(name)}
+                onMouseLeave={() => setHovered(null)}
+              />
+            );
+          })
+      }
+    </Geographies>
+  );
 
   return (
     <div className="app">
       <header className="top">
         <div>
           <h1>Карта виз</h1>
-          <p className="sub">
-            Гражданство: Россия · туризм, въездные визы · данные на{" "}
-            {data ? data._meta.retrieved_at.split("-").reverse().join(".") : ""}
-          </p>
+          <p className="sub">Гражданство: Россия · туризм · данные на {ruDate(data._meta.retrieved_at)}</p>
         </div>
-        <div className="search">
+        <form
+          className="search"
+          onSubmit={(ev) => {
+            ev.preventDefault();
+            if (matches[0]) find(matches[0]);
+          }}
+        >
           <input
             type="search"
             placeholder="Страна или территория"
@@ -90,157 +158,135 @@ export default function VisaMap() {
             onChange={(ev) => setQuery(ev.target.value)}
             aria-label="Поиск страны"
           />
-          {matches.length > 0 && (
+          {query.trim().length >= 2 && (
             <ul className="results">
               {matches.map((e) => (
-                <li key={`${e.country}-${e.iso_numeric}`}>
-                  <button type="button" onClick={() => pick(e)}>
-                    <span className="dot" style={{ background: e.color }} />
-                    {ruName(e)}
+                <li key={e.country}>
+                  <button type="button" onClick={() => find(e)}>
+                    <span className="swatch" style={{ background: cats[e.category].color }} />
+                    {e.name}
                   </button>
                 </li>
               ))}
+              {matches.length === 0 && (
+                <li className="empty">
+                  {"россия".startsWith(query.trim().toLowerCase()) ? "Это страна вашего гражданства" : "Ничего не найдено"}
+                </li>
+              )}
             </ul>
           )}
-        </div>
+        </form>
       </header>
+
+      <p className="warn">
+        Правила взяты из Википедии и почти не сверены с официальными сайтами. Перед поездкой уточняйте в посольстве.
+      </p>
 
       <main className="layout">
         <section className="mapWrap" aria-label="Интерактивная карта">
-          <ComposableMap projection="geoNaturalEarth1" projectionConfig={{ scale: 165 }} className="map">
-            <ZoomableGroup maxZoom={8}>
-              <Geographies geography="data/geo/countries-50m.json">
-                {({ geographies }) =>
-                  geographies
-                    .filter((geo) => String(geo.id) !== ANTARCTICA_ID)
-                    .map((geo) => {
-                      const id = geo.id != null ? String(geo.id) : null;
-                      const name = geo.properties?.name ?? "";
-                      const isRussia = id === RUSSIA_ID;
-                      const entry = isRussia ? null : entryForGeo(geo, idx);
-                      const fill = isRussia ? RUSSIA_COLOR : colorOf(entry);
-                      return (
-                        <Geography
-                          key={geo.rsmKey}
-                          geography={geo}
-                          fill={fill}
-                          className="country"
-                          onClick={() =>
-                            setSelected({
-                              name: entry ? ruName(entry) : name,
-                              entry,
-                              isRussia,
-                            })
-                          }
-                          onMouseEnter={() => setHovered(entry ? ruName(entry) : name)}
-                          onMouseLeave={() => setHovered(null)}
-                        />
-                      );
-                    })
-                }
-              </Geographies>
-
-              <Geographies geography="data/geo/de-facto-osm.geojson">
-                {({ geographies }) =>
-                  geographies.map((geo) => {
-                    const name = geo.properties?.name ?? "";
-                    const entry = idx.all.find((e) => e.country === name) ?? null;
-                    return (
-                      <Geography
-                        key={geo.rsmKey}
-                        geography={geo}
-                        fill={colorOf(entry)}
-                        stroke="#1f2937"
-                        strokeWidth={0.6}
-                        className="country de-facto"
-                        onClick={() => setSelected({ name: entry ? ruName(entry) : name, entry, isRussia: false })}
-                        onMouseEnter={() => setHovered(entry ? ruName(entry) : name)}
-                        onMouseLeave={() => setHovered(null)}
-                      />
-                    );
-                  })
-                }
-              </Geographies>
-            </ZoomableGroup>
-          </ComposableMap>
-
-          <div className="hover" aria-live="polite">
-            {hovered ?? "Нажмите на страну"}
+          <div className="canvas">
+            <ComposableMap
+              projection="geoNaturalEarth1"
+              projectionConfig={{ scale: 145, center: [0, 12] }}
+              width={800}
+              height={400}
+              className="map"
+            >
+              <ZoomableGroup
+                center={view.center}
+                zoom={view.zoom}
+                minZoom={1}
+                maxZoom={MAX_ZOOM}
+                translateExtent={[
+                  [0, 0],
+                  [800, 400],
+                ]}
+                onMoveEnd={(p) => p.coordinates && p.zoom && setView({ center: p.coordinates, zoom: p.zoom })}
+              >
+                {shapesOf("data/geo/countries-50m.json")}
+                {shapesOf("data/geo/de-facto-osm.geojson")}
+                {pin && (
+                  <Marker coordinates={pin}>
+                    <circle r={14 / view.zoom} className="pin" />
+                  </Marker>
+                )}
+              </ZoomableGroup>
+            </ComposableMap>
+            <div className="hover">{hovered ?? "Нажмите на страну"}</div>
+            <div className="zoom">
+              <button type="button" onClick={() => zoomBy(1.8)} aria-label="Приблизить">+</button>
+              <button type="button" onClick={() => zoomBy(1 / 1.8)} aria-label="Отдалить">−</button>
+              <button type="button" onClick={() => setView(HOME)} aria-label="Показать весь мир">⤢</button>
+            </div>
           </div>
 
           <ul className="legend">
-            {LEGEND.map((l) => (
-              <li key={l.label}>
-                <span className="swatch" style={{ background: l.color }} />
-                {l.label}
+            {LEGEND.map((c) => (
+              <li key={c}>
+                <span className="swatch" style={{ background: cats[c].color }} />
+                {cats[c].label}
               </li>
             ))}
           </ul>
           <p className="caption">{CAPTION}</p>
         </section>
 
-        <aside className="card" aria-live="polite">
-          {!selected && (
-            <p className="hint">Выберите страну на карте или через поиск. Цвет показывает, насколько легко получить въезд.</p>
+        <aside className={`card ${selected ? "open" : ""}`} aria-live="polite">
+          {selected ? (
+            <>
+              <button type="button" className="close" onClick={close} aria-label="Закрыть">×</button>
+              {selected === "russia" ? (
+                <>
+                  <h2>Россия</h2>
+                  <p>Страна вашего гражданства, виза не нужна.</p>
+                </>
+              ) : (
+                <CountryCard entry={selected} category={cats[selected.category]} />
+              )}
+            </>
+          ) : (
+            <p className="hint">Выберите страну на карте или через поиск.</p>
           )}
-          {selected && <CountryCard sel={selected} />}
         </aside>
       </main>
 
       <footer className="foot">
-        <p>{CAPTION} Перед поездкой проверяйте актуальность в официальных источниках.</p>
         <p>
           Визовые правила: <a href="https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens">Википедия</a>{" "}
-          (CC BY-SA 4.0). Контуры стран: world-atlas (ISC), Natural Earth.
+          (CC BY-SA 4.0), изменено. Контуры стран: world-atlas (ISC), Natural Earth. Границы Абхазии, Южной Осетии и
+          Приднестровья: © <a href="https://www.openstreetmap.org/copyright">участники OpenStreetMap</a> (ODbL).
         </p>
       </footer>
     </div>
   );
 }
 
-function CountryCard({ sel }: { sel: Selected }) {
-  if (sel.isRussia) {
-    return (
-      <article>
-        <h2>{sel.name}</h2>
-        <p>Это страна вашего гражданства: визовые требования к ней не применяются.</p>
-      </article>
-    );
-  }
-  const e = sel.entry;
-  if (!e) {
-    return (
-      <article>
-        <h2>{sel.name}</h2>
-        <span className="badge" style={{ background: NONE_COLOR, color: "#1f2937" }}>
-          Нет надёжных данных
-        </span>
-        <p className="muted">В источнике нет визового режима для граждан РФ по этой территории.</p>
-      </article>
-    );
-  }
-  const dark = e.category === "visa_consulate" || e.category === "none";
+function CountryCard({ entry: e, category }: { entry: VisaEntry; category: { color: string; label: string } }) {
+  const dark = ["visa_consulate", "visa_free", "none"].includes(e.category);
   return (
     <article>
-      <h2>{sel.name}</h2>
-      <span className="badge" style={{ background: e.color, color: dark ? "#1f2937" : "#fff" }}>
-        {e.label}
+      <h2>{e.name}</h2>
+      <span className="badge" style={{ background: category.color, color: dark ? "#111827" : "#fff" }}>
+        {category.label}
       </span>
       <dl>
-        <dt>Режим по источнику</dt>
-        <dd>{e.requirement || "не указано"}</dd>
-        <dt>Срок пребывания</dt>
-        <dd>{e.stay ?? "не указан в источнике"}</dd>
+        <dt>Режим</dt>
+        <dd>{e.requirement}</dd>
+        {e.stay && (
+          <>
+            <dt>Срок пребывания</dt>
+            <dd>{e.stay}</dd>
+          </>
+        )}
       </dl>
-      {e.perks && e.perks.length > 0 && (
+      {e.perks && (
         <section className="perks">
-          <h3>Есть льготы для граждан РФ</h3>
+          <h3>Есть льготы для россиян</h3>
           <ul>
             {e.perks.map((p) => (
               <li key={p.text}>
-                {p.text}{" "}
-                <a href={p.source}>источник</a>
-                <span className="muted small"> — {p.status}</span>
+                {p.text} <a href={p.source}>Источник</a>
+                <span className="muted small"> ({p.status})</span>
               </li>
             ))}
           </ul>
@@ -248,8 +294,14 @@ function CountryCard({ sel }: { sel: Selected }) {
       )}
       {e.explanation && <p className="notes">{e.explanation}</p>}
       <p className="muted small">
-        Источник: <a href={e.link}>Википедия, визы для граждан РФ</a>. Дата проверки: {e.checked.split("-").reverse().join(".")}.
-        Статус: {e.status}.
+        Источники:{" "}
+        {e.sources.map((s, i) => (
+          <span key={s.url}>
+            {i > 0 && ", "}
+            <a href={s.url}>{s.title}</a>
+          </span>
+        ))}
+        . {e.status}. Дата проверки: {ruDate(e.checked)}.
       </p>
     </article>
   );
