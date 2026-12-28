@@ -40,6 +40,14 @@ test("Россия, Украина и Крым входят в один конт
   assert.deepEqual(entries.filter((e) => e.zone).map((e) => e.country), ["Ukraine", "Crimea"]);
 });
 
+test("пунктир есть у непризнанных государств и нет у Израиля", () => {
+  const marked = entries.filter((e) => e.recognition);
+  assert.equal(marked.length, 9);
+  const names = new Set([...shapes, ...deFacto].map((g) => g.properties.name));
+  for (const e of marked) assert.ok(names.has(e.atlas_name ?? e.country), e.country);
+  assert.equal(get("Israel").recognition, undefined);
+});
+
 test("красный и тёмно-красный всегда объяснены", () => {
   for (const e of entries.filter((x) => ["visa_strict", "refused"].includes(x.category))) {
     assert.ok(e.explanation, e.country);

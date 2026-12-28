@@ -142,6 +142,27 @@ export default function VisaMap() {
     </Geographies>
   );
 
+  // Две линии: жёлтый пунктир без тёмной подложки не виден на жёлтых странах
+  const bordersOf = (url: string) => (
+    <Geographies geography={url}>
+      {({ geographies }) =>
+        geographies
+          .filter((geo) => lookup(geo)?.recognition)
+          .flatMap((geo) =>
+            ["border-base", "border-dash"].map((c) => (
+              <Geography
+                key={geo.rsmKey + c}
+                geography={geo}
+                className={`${c} ${view.zoom < 3 ? "far" : ""}`}
+                tabIndex={-1}
+                aria-hidden
+              />
+            )),
+          )
+      }
+    </Geographies>
+  );
+
   return (
     <div className="app">
       <header className="top">
@@ -210,6 +231,8 @@ export default function VisaMap() {
               >
                 {shapesOf("data/geo/countries-50m.json")}
                 {shapesOf("data/geo/de-facto-osm.geojson")}
+                {bordersOf("data/geo/countries-50m.json")}
+                {bordersOf("data/geo/de-facto-osm.geojson")}
                 {pin && (
                   <Marker coordinates={pin}>
                     <circle r={14 / view.zoom} className="pin halo" />
@@ -236,6 +259,13 @@ export default function VisaMap() {
             <li>
               <span className="swatch" style={{ background: ZONE_COLOR }} />
               Россия и Украина: зона войны, границы не показаны
+            </li>
+            <li>
+              <svg className="dash" viewBox="0 0 22 12" aria-hidden>
+                <path d="M1 6h20" className="border-base" />
+                <path d="M1 6h20" className="border-dash" />
+              </svg>
+              Непризнанные и частично признанные государства
             </li>
           </ul>
           <p className="caption">{CAPTION}</p>
@@ -294,6 +324,11 @@ function CountryCard({ entry: e, category }: { entry: VisaEntry; category: { col
         <span className="badge" style={{ background: category.color, color: dark ? "#111827" : "#fff" }}>
           {category.label}
         </span>
+      )}
+      {e.recognition && (
+        <p className="recognition">
+          {e.recognition === "none" ? "Непризнанное государство" : "Частично признанное государство"}
+        </p>
       )}
       <dl>
         <dt>Режим</dt>

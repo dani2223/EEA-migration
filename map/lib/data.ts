@@ -22,6 +22,8 @@ export interface VisaEntry {
   geo_source: string | null;
   category: Category;
   disputed?: boolean;
+  /** Государство, которое не признают (none) или признают не все (partial) */
+  recognition?: "none" | "partial";
   /** Входит в чёрную зону без своего контура */
   zone?: boolean;
   requirement: string;
