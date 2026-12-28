@@ -58,6 +58,14 @@
       "was": "visa_free",
       "now": "free_movement: срок от года или без ограничения",
       "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+      "date": "2026-12-28",
+      "country": "United States, Guam, N. Mariana Is., Puerto Rico, U.S. Virgin Is.",
+      "field": "category",
+      "was": "refused",
+      "now": "visa_strict: туристические визы выдают, но подавать нужно за пределами России",
+      "source": "решение владельца проекта, русская Википедия"
     }
   ]
 }
