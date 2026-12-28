@@ -5374,6 +5374,31 @@
    ],
    "checked": "2026-12-28",
    "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "kind": "territory",
+   "country": "Crimea",
+   "name": "Крым",
+   "aliases": [
+    "Севастополь",
+    "Симферополь"
+   ],
+   "iso_numeric": null,
+   "atlas_name": "Crimea",
+   "geo_source": "world-atlas",
+   "category": "visa_free",
+   "disputed": true,
+   "requirement": "Из России въезжают без визы",
+   "stay": null,
+   "explanation": "С 2014 года полуостров контролирует Россия, международно он признан частью Украины. Украина считает въезд со стороны России незаконным, за него предусмотрена ответственность.",
+   "sources": [
+    {
+     "title": "МИД Украины о поездках в Крым",
+     "url": "https://mfa.gov.ua/en/news/1580-shhodo-pojizdok-na-teritoriju-avtonomnoji-respubliki-krim-ta-msevastopoly"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "Правила Украины по сообщению МИД 2014 года, текущую редакцию не сверяли"
   }
  ]
 }

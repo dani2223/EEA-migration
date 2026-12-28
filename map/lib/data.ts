@@ -21,6 +21,8 @@ export interface VisaEntry {
   atlas_name: string | null;
   geo_source: string | null;
   category: Category;
+  /** Спорная территория: на карте серая в полоску цвета фактического режима */
+  disputed?: boolean;
   requirement: string;
   stay: string | null;
   explanation: string | null;

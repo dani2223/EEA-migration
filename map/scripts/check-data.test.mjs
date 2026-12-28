@@ -33,6 +33,11 @@ test("у каждого контура, кроме России и Антарк�
   for (const f of deFacto) assert.ok(get(f.properties.name), f.properties.name);
 });
 
+test("Крым отделён от контура России и отмечен спорным", () => {
+  assert.equal(shapes.filter((g) => g.properties.name === "Crimea").length, 1);
+  assert.equal(get("Crimea").disputed, true);
+});
+
 test("красный и тёмно-красный всегда объяснены", () => {
   for (const e of entries.filter((x) => ["visa_strict", "refused"].includes(x.category))) {
     assert.ok(e.explanation, e.country);

@@ -18,10 +18,14 @@ import {
 
 const LEGEND: Category[] = ["free_movement", "visa_free", "visa_consulate", "visa_strict", "refused", "none"];
 const CAPTION = "Карта показывает визовые правила, а не позицию по границам.";
+const DISPUTED_COLOR = "#cbd5e1";
 const HOME: View = { center: [10, 12], zoom: 1 };
 const MAX_ZOOM = 40;
 // Контура Тувалу в world-atlas нет
 const NO_SHAPE: Record<string, [number, number]> = { "798": [179.2, -8.52] };
+
+const stripes = (color: string) =>
+  `repeating-linear-gradient(135deg, ${color} 0 2px, ${DISPUTED_COLOR} 2px 5px)`;
 
 interface View {
   center: [number, number];
@@ -117,7 +121,7 @@ export default function VisaMap() {
               <Geography
                 key={geo.rsmKey}
                 geography={geo}
-                fill={isRussia ? RUSSIA_COLOR : cats[entry?.category ?? "none"].color}
+                fill={isRussia ? RUSSIA_COLOR : entry?.disputed ? "url(#disputed)" : cats[entry?.category ?? "none"].color}
                 className={active ? "country active" : "country"}
                 role="button"
                 aria-label={name}
@@ -163,7 +167,7 @@ export default function VisaMap() {
               {matches.map((e) => (
                 <li key={e.country}>
                   <button type="button" onClick={() => find(e)}>
-                    <span className="swatch" style={{ background: cats[e.category].color }} />
+                    <span className="swatch" style={{ background: e.disputed ? stripes(cats[e.category].color) : cats[e.category].color }} />
                     {e.name}
                   </button>
                 </li>
@@ -203,6 +207,19 @@ export default function VisaMap() {
                 ]}
                 onMoveEnd={(p) => p.coordinates && p.zoom && setView({ center: p.coordinates, zoom: p.zoom })}
               >
+                <defs>
+                  {/* Делим на масштаб, чтобы полоски не росли при приближении */}
+                  <pattern
+                    id="disputed"
+                    width={5}
+                    height={5}
+                    patternUnits="userSpaceOnUse"
+                    patternTransform={`rotate(45) scale(${1 / view.zoom})`}
+                  >
+                    <rect width={5} height={5} fill={DISPUTED_COLOR} />
+                    <rect width={1.7} height={5} fill={cats.visa_free.color} />
+                  </pattern>
+                </defs>
                 {shapesOf("data/geo/countries-50m.json")}
                 {shapesOf("data/geo/de-facto-osm.geojson")}
                 {pin && (
@@ -227,6 +244,10 @@ export default function VisaMap() {
                 {cats[c].label}
               </li>
             ))}
+            <li>
+              <span className="swatch" style={{ background: stripes(cats.visa_free.color) }} />
+              Спорная территория, полоски: режим на деле
+            </li>
           </ul>
           <p className="caption">{CAPTION}</p>
         </section>
@@ -266,9 +287,15 @@ function CountryCard({ entry: e, category }: { entry: VisaEntry; category: { col
   return (
     <article>
       <h2>{e.name}</h2>
-      <span className="badge" style={{ background: category.color, color: dark ? "#111827" : "#fff" }}>
-        {category.label}
-      </span>
+      {e.disputed ? (
+        <span className="badge" style={{ background: DISPUTED_COLOR, color: "#111827" }}>
+          Спорная территория
+        </span>
+      ) : (
+        <span className="badge" style={{ background: category.color, color: dark ? "#111827" : "#fff" }}>
+          {category.label}
+        </span>
+      )}
       <dl>
         <dt>Режим</dt>
         <dd>{e.requirement}</dd>
