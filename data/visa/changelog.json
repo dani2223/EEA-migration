@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "description": "Журнал изменений визовых данных: было, стало, дата, источник. Пункт заносится при каждом изменении категории или текста.",
+    "format": ["date", "country", "field", "was", "now", "source"]
+  },
+  "entries": [
+    {
+      "date": "2026-12-28",
+      "country": "Montenegro",
+      "field": "category",
+      "was": "visa_free (по таблицам TravelRequirements.info и DataHub)",
+      "now": "не применено: по Википедии визы с 01.11.2026, ждёт утверждения",
+      "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+      "date": "2026-12-28",
+      "country": "Russia (сверка)",
+      "field": "расхождения",
+      "was": "совпали 172 страны из 193",
+      "now": "расхождение 21 страна, ждёт проверки человеком",
+      "source": "сверка Википедии с TravelRequirements.info и DataHub"
+    }
+  ]
+}
