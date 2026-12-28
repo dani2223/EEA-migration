@@ -1,9 +1,8 @@
 * { box-sizing: border-box; }
-html, body, #root { height: 100%; margin: 0; }
+html, body { height: 100%; margin: 0; }
 body {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  color: #111827;
-  background: #f3f4f6;
+  color: #111827; background: #f3f4f6;
 }
 .app { min-height: 100%; display: flex; flex-direction: column; }
 .status { padding: 2rem; text-align: center; color: #374151; }
@@ -17,78 +16,66 @@ h1 { margin: 0; font-size: 1.4rem; }
 
 .search { position: relative; width: min(320px, 100%); }
 .search input {
-  width: 100%; padding: 0.55rem 0.7rem; font-size: 1rem;
-  border: 1px solid #d1d5db; border-radius: 8px;
+  width: 100%; padding: 0.55rem 0.7rem; font-size: 1rem; border: 1px solid #d1d5db; border-radius: 8px;
 }
 .results {
   position: absolute; top: calc(100% + 4px); left: 0; right: 0; z-index: 10;
   margin: 0; padding: 0.25rem; list-style: none;
-  background: #fff; border: 1px solid #d1d5db; border-radius: 8px;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  background: #fff; border: 1px solid #d1d5db; border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,0.12);
 }
 .results button {
-  width: 100%; display: flex; align-items: center; gap: 0.5rem;
-  padding: 0.45rem 0.5rem; border: 0; background: none; text-align: left;
-  font: inherit; cursor: pointer; border-radius: 6px;
+  width: 100%; display: flex; align-items: center; gap: 0.5rem; padding: 0.45rem 0.5rem;
+  border: 0; background: none; text-align: left; font: inherit; cursor: pointer; border-radius: 6px;
 }
 .results button:hover, .results button:focus-visible { background: #f3f4f6; outline: none; }
 .dot, .swatch { display: inline-block; width: 12px; height: 12px; border-radius: 3px; flex: none; }
 
 .layout {
-  flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 1rem;
-  padding: 1rem; align-items: start;
+  flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 1rem; padding: 1rem; align-items: start;
 }
 .mapWrap {
-  position: relative; background: #dbeafe; border-radius: 12px; overflow: hidden;
-  border: 1px solid #cbd5e1;
+  position: relative; background: #dbeafe; border-radius: 12px; overflow: hidden; border: 1px solid #cbd5e1;
+  display: flex; flex-direction: column;
 }
 .map { width: 100%; height: auto; display: block; touch-action: none; }
 .country { stroke: #ffffff; stroke-width: 0.35; outline: none; cursor: pointer; transition: opacity 0.12s; }
 .country:hover, .country:focus-visible { opacity: 0.8; stroke: #111827; stroke-width: 0.6; }
-.de-facto { stroke-dasharray: 2 1; }
 
 .hover {
   position: absolute; top: 0.6rem; left: 0.6rem; padding: 0.3rem 0.55rem;
   background: rgba(255,255,255,0.92); border-radius: 6px; font-size: 0.9rem; pointer-events: none;
 }
 .legend {
-  position: absolute; left: 0.6rem; bottom: 0.6rem; margin: 0; padding: 0.5rem 0.7rem;
-  list-style: none; background: rgba(255,255,255,0.94); border-radius: 8px;
-  font-size: 0.8rem; display: grid; gap: 0.2rem;
+  position: absolute; left: 0.6rem; bottom: 2.2rem; margin: 0; padding: 0.5rem 0.7rem;
+  list-style: none; background: rgba(255,255,255,0.94); border-radius: 8px; font-size: 0.8rem; display: grid; gap: 0.2rem;
 }
 .legend li { display: flex; align-items: center; gap: 0.4rem; }
+.caption { margin: 0; padding: 0.4rem 0.7rem; font-size: 0.8rem; color: #374151; background: #fff; }
 
 .card {
   background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 1rem 1.1rem;
   position: sticky; top: 1rem;
 }
 .card h2 { margin: 0 0 0.5rem; font-size: 1.25rem; }
-.badge {
-  display: inline-block; padding: 0.25rem 0.55rem; border-radius: 6px;
-  font-size: 0.85rem; font-weight: 600; margin-bottom: 0.75rem;
-}
+.card h3 { margin: 0.8rem 0 0.3rem; font-size: 0.95rem; }
+.badge { display: inline-block; padding: 0.25rem 0.55rem; border-radius: 6px; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.75rem; }
 dl { margin: 0.5rem 0; }
 dt { font-size: 0.8rem; color: #6b7280; margin-top: 0.6rem; }
 dd { margin: 0.15rem 0 0; }
+.perks ul { margin: 0; padding-left: 1.1rem; font-size: 0.9rem; }
+.perks li { margin-bottom: 0.4rem; }
 .muted { color: #6b7280; }
 .small { font-size: 0.8rem; }
 .notes { font-size: 0.9rem; background: #f9fafb; padding: 0.5rem 0.6rem; border-radius: 6px; }
 .hint { color: #6b7280; margin: 0; }
 a { color: #1d4ed8; }
 
-.foot {
-  padding: 1rem 1.25rem; font-size: 0.8rem; color: #4b5563;
-  background: #fff; border-top: 1px solid #e5e7eb;
-}
+.foot { padding: 1rem 1.25rem; font-size: 0.8rem; color: #4b5563; background: #fff; border-top: 1px solid #e5e7eb; }
 .foot p { margin: 0.25rem 0; max-width: 980px; }
 
 @media (max-width: 800px) {
   .layout { grid-template-columns: 1fr; padding: 0.6rem; }
   .card { position: static; }
-  .mapWrap { display: flex; flex-direction: column; }
-  .map { order: 0; }
-  .legend {
-    position: static; order: 1; margin: 0; border-radius: 0; background: #fff;
-    grid-template-columns: 1fr 1fr; font-size: 0.75rem; padding: 0.6rem 0.7rem;
-  }
+  .legend { position: static; margin: 0; border-radius: 0; background: #fff; grid-template-columns: 1fr 1fr; font-size: 0.75rem; padding: 0.6rem 0.7rem; }
+  .hover { top: 0.4rem; left: 0.4rem; }
 }

@@ -1,22 +1,31 @@
+"use client";
+
 import { useEffect, useMemo, useState } from "react";
 import { ComposableMap, Geographies, Geography, ZoomableGroup } from "react-simple-maps";
 import {
   ANTARCTICA_ID,
-  CATEGORY,
   NONE_COLOR,
   RUSSIA_COLOR,
   RUSSIA_ID,
   buildIndex,
-  colorForEntry,
   entryForGeo,
   ruName,
   type Index,
   type VisaData,
   type VisaEntry,
-} from "./data";
+} from "@/lib/data";
 
-const BASE = import.meta.env.BASE_URL;
-const SOURCE_URL = "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens";
+const LEGEND: { color: string; label: string }[] = [
+  { color: "#22c55e", label: "Безвиз, электронная виза или виза по прибытии" },
+  { color: "#15803d", label: "Особые льготы на пребывание" },
+  { color: "#ca8a04", label: "Виза через посольство, особых ограничений нет" },
+  { color: "#ef4444", label: "Виза нужна, есть ужесточения" },
+  { color: "#991b1b", label: "Въезд запрещён или виза недоступна" },
+  { color: NONE_COLOR, label: "Нет надёжных данных" },
+  { color: RUSSIA_COLOR, label: "Гражданство" },
+];
+
+const CAPTION = "Карта показывает визовые правила, а не позицию по границам.";
 
 interface Selected {
   name: string;
@@ -24,20 +33,11 @@ interface Selected {
   isRussia: boolean;
 }
 
-const LEGEND_ORDER = [
-  "visa_free",
-  "evisa_or_on_arrival",
-  "free_movement",
-  "visa_required_privileges",
-  "visa_required",
-  "entry_refused",
-] as const;
-
-function selectionFor(name: string, entry: VisaEntry | null, isRussia = false): Selected {
-  return { name: entry ? ruName(entry) : name, entry, isRussia };
+function colorOf(entry: VisaEntry | null): string {
+  return entry ? entry.color : NONE_COLOR;
 }
 
-export default function App() {
+export default function VisaMap() {
   const [data, setData] = useState<VisaData | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [selected, setSelected] = useState<Selected | null>(null);
@@ -45,7 +45,7 @@ export default function App() {
   const [query, setQuery] = useState("");
 
   useEffect(() => {
-    fetch(`${BASE}data/visa.json`)
+    fetch("data/visa.json")
       .then((r) => {
         if (!r.ok) throw new Error(String(r.status));
         return r.json() as Promise<VisaData>;
@@ -68,7 +68,7 @@ export default function App() {
   if (!idx) return <div className="status">Загрузка карты…</div>;
 
   const pick = (e: VisaEntry) => {
-    setSelected(selectionFor(e.country, e));
+    setSelected({ name: ruName(e), entry: e, isRussia: false });
     setQuery("");
   };
 
@@ -77,7 +77,10 @@ export default function App() {
       <header className="top">
         <div>
           <h1>Карта виз</h1>
-          <p className="sub">Гражданство: Россия · туризм, обычный паспорт · данные на {data ? data._meta.retrieved_at.split("-").reverse().join(".") : ""}</p>
+          <p className="sub">
+            Гражданство: Россия · туризм, въездные визы · данные на{" "}
+            {data ? data._meta.retrieved_at.split("-").reverse().join(".") : ""}
+          </p>
         </div>
         <div className="search">
           <input
@@ -92,7 +95,7 @@ export default function App() {
               {matches.map((e) => (
                 <li key={`${e.country}-${e.iso_numeric}`}>
                   <button type="button" onClick={() => pick(e)}>
-                    <span className="dot" style={{ background: colorForEntry(e) }} />
+                    <span className="dot" style={{ background: e.color }} />
                     {ruName(e)}
                   </button>
                 </li>
@@ -106,7 +109,7 @@ export default function App() {
         <section className="mapWrap" aria-label="Интерактивная карта">
           <ComposableMap projection="geoNaturalEarth1" projectionConfig={{ scale: 165 }} className="map">
             <ZoomableGroup maxZoom={8}>
-              <Geographies geography={`${BASE}data/geo/countries-50m.json`}>
+              <Geographies geography="data/geo/countries-50m.json">
                 {({ geographies }) =>
                   geographies
                     .filter((geo) => String(geo.id) !== ANTARCTICA_ID)
@@ -115,14 +118,20 @@ export default function App() {
                       const name = geo.properties?.name ?? "";
                       const isRussia = id === RUSSIA_ID;
                       const entry = isRussia ? null : entryForGeo(geo, idx);
-                      const fill = isRussia ? RUSSIA_COLOR : colorForEntry(entry);
+                      const fill = isRussia ? RUSSIA_COLOR : colorOf(entry);
                       return (
                         <Geography
                           key={geo.rsmKey}
                           geography={geo}
                           fill={fill}
                           className="country"
-                          onClick={() => setSelected(selectionFor(name, entry, isRussia))}
+                          onClick={() =>
+                            setSelected({
+                              name: entry ? ruName(entry) : name,
+                              entry,
+                              isRussia,
+                            })
+                          }
                           onMouseEnter={() => setHovered(entry ? ruName(entry) : name)}
                           onMouseLeave={() => setHovered(null)}
                         />
@@ -130,64 +139,37 @@ export default function App() {
                     })
                 }
               </Geographies>
-
-              <Geographies geography={`${BASE}data/geo/de-facto-osm.geojson`}>
-                {({ geographies }) =>
-                  geographies.map((geo) => {
-                    const name = geo.properties?.name ?? "";
-                    const entry = idx.byName.get(name) ?? null;
-                    return (
-                      <Geography
-                        key={geo.rsmKey}
-                        geography={geo}
-                        fill={colorForEntry(entry)}
-                        stroke="#1f2937"
-                        strokeWidth={0.6}
-                        className="country de-facto"
-                        onClick={() => setSelected(selectionFor(name, entry))}
-                        onMouseEnter={() => setHovered(entry ? ruName(entry) : name)}
-                        onMouseLeave={() => setHovered(null)}
-                      />
-                    );
-                  })
-                }
-              </Geographies>
             </ZoomableGroup>
           </ComposableMap>
 
-          <div className="hover" aria-live="polite">{hovered ?? "Нажмите на страну"}</div>
+          <div className="hover" aria-live="polite">
+            {hovered ?? "Нажмите на страну"}
+          </div>
 
           <ul className="legend">
-            {LEGEND_ORDER.map((c) => (
-              <li key={c}>
-                <span className="swatch" style={{ background: CATEGORY[c].color }} />
-                {CATEGORY[c].label}
+            {LEGEND.map((l) => (
+              <li key={l.label}>
+                <span className="swatch" style={{ background: l.color }} />
+                {l.label}
               </li>
             ))}
-            <li>
-              <span className="swatch" style={{ background: NONE_COLOR }} />
-              Нет проверенных данных
-            </li>
-            <li>
-              <span className="swatch" style={{ background: RUSSIA_COLOR }} />
-              Гражданство
-            </li>
           </ul>
+          <p className="caption">{CAPTION}</p>
         </section>
 
         <aside className="card" aria-live="polite">
-          {!selected && <p className="hint">Выберите страну на карте или через поиск. Цвет показывает, насколько легко получить въезд.</p>}
+          {!selected && (
+            <p className="hint">Выберите страну на карте или через поиск. Цвет показывает, насколько легко получить въезд.</p>
+          )}
           {selected && <CountryCard sel={selected} />}
         </aside>
       </main>
 
       <footer className="foot">
+        <p>{CAPTION} Перед поездкой проверяйте актуальность в официальных источниках.</p>
         <p>
-          Карта показывает визовые правила, а не позицию по границам. Перед поездкой проверяйте актуальность в официальных источниках.
-        </p>
-        <p>
-          Визовые правила: <a href={SOURCE_URL}>Википедия</a> (CC BY-SA 4.0). Контуры стран: world-atlas (ISC), Natural Earth.
-          Границы Абхазии, Южной Осетии и Приднестровья: © OpenStreetMap contributors (ODbL).
+          Визовые правила: <a href="https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens">Википедия</a>{" "}
+          (CC BY-SA 4.0). Контуры стран: world-atlas (ISC), Natural Earth.
         </p>
       </footer>
     </div>
@@ -208,29 +190,44 @@ function CountryCard({ sel }: { sel: Selected }) {
     return (
       <article>
         <h2>{sel.name}</h2>
-        <span className="badge" style={{ background: NONE_COLOR, color: "#1f2937" }}>Нет проверенных данных</span>
-        <p className="muted">Для этой страны в источнике нет визового режима для граждан РФ.</p>
+        <span className="badge" style={{ background: NONE_COLOR, color: "#1f2937" }}>
+          Нет надёжных данных
+        </span>
+        <p className="muted">В источнике нет визового режима для граждан РФ по этой территории.</p>
       </article>
     );
   }
-  const cat = CATEGORY[e.category];
-  const isTerritory = e.geo_source === "osm-de-facto" || e.group != null;
+  const dark = e.category === "visa_consulate" || e.category === "none";
   return (
     <article>
       <h2>{sel.name}</h2>
-      <span className="badge" style={{ background: cat.color, color: e.category === "visa_required_privileges" || e.category === "undefined" ? "#1f2937" : "#fff" }}>
-        {cat.label}
+      <span className="badge" style={{ background: e.color, color: dark ? "#1f2937" : "#fff" }}>
+        {e.label}
       </span>
       <dl>
-        <dt>Требование в источнике</dt>
+        <dt>Режим по источнику</dt>
         <dd>{e.requirement || "не указано"}</dd>
         <dt>Срок пребывания</dt>
         <dd>{e.stay ?? "не указан в источнике"}</dd>
       </dl>
-      {e.notes && <p className="notes">{e.notes}</p>}
-      {isTerritory && <p className="muted">Территория может быть непризнанной или частично признанной. Цвет отражает визовый режим, а не статус границ.</p>}
+      {e.perks && e.perks.length > 0 && (
+        <section className="perks">
+          <h3>Есть льготы для граждан РФ</h3>
+          <ul>
+            {e.perks.map((p) => (
+              <li key={p.text}>
+                {p.text}{" "}
+                <a href={p.source}>источник</a>
+                <span className="muted small"> — {p.status}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {e.explanation && <p className="notes">{e.explanation}</p>}
       <p className="muted small">
-        Источник: <a href={SOURCE_URL}>Википедия, визы для граждан РФ</a>, проверено 28.12.2026.
+        Источник: <a href={e.link}>Википедия, визы для граждан РФ</a>. Дата проверки: {e.checked.split("-").reverse().join(".")}.
+        Статус: {e.status}.
       </p>
     </article>
   );
