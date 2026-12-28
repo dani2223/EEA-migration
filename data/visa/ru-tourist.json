@@ -6,7 +6,9 @@
   "source_format": "action=raw wikitext, table 'Visa requirements'",
   "retrieved_at": "2026-12-28",
   "rows": 193,
-  "note": "Wikipedia rows only; territories table not included; plan's colour mapping is not applied; ISO 3166-1 numeric codes; Russia itself absent from table"
+  "note": "Wikipedia rows only; territories table not included; plan's colour mapping is not applied; ISO 3166-1 numeric codes; Russia itself absent from table",
+  "territories": 9,
+  "territories_source": "Wikipedia table 'Unrecognized or partially recognized countries' (same page, same retrieval). Dependent territories table not included."
  },
  "countries": [
   {
@@ -1745,6 +1747,116 @@
    "wiki_template": "Optional",
    "requirement": "eVisa / Visa on arrival",
    "stay": "1 month"
+  }
+ ],
+ "territories": [
+  {
+   "country": "Abkhazia",
+   "iso_numeric": null,
+   "atlas_name": null,
+   "geo_source": "osm-de-facto",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days",
+   "notes": "90 days; internal ID can be used.",
+   "group": "unrecognised_or_partially_recognised"
+  },
+  {
+   "country": "Kosovo",
+   "iso_numeric": null,
+   "atlas_name": "Kosovo",
+   "geo_source": "world-atlas",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null,
+   "notes": "Visa is not required (in theory) for holders of a valid Laissez-Passer issued by United Nations Organizations, NATO, OSCE, Council of Europe or European Union, holders of valid travel documents issued by EU Member and Schengen States, United States of America, Canada, Australia and Japan based on the 1951 Convention on Refugee Status or the 1954 Convention on the Status of Stateless Persons, as well as holders of valid travel documents for foreigners (max. 15 days stay).",
+   "group": "unrecognised_or_partially_recognised"
+  },
+  {
+   "country": "Northern Cyprus",
+   "iso_numeric": null,
+   "atlas_name": "N. Cyprus",
+   "geo_source": "world-atlas",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": null,
+   "notes": null,
+   "group": "unrecognised_or_partially_recognised"
+  },
+  {
+   "country": "Palestine",
+   "iso_numeric": "275",
+   "atlas_name": "Palestine",
+   "geo_source": "world-atlas",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": null,
+   "notes": "Arrival by sea to Gaza Strip not allowed.",
+   "group": "unrecognised_or_partially_recognised"
+  },
+  {
+   "country": "Sahrawi Arab Democratic Republic",
+   "iso_numeric": "732",
+   "atlas_name": "W. Sahara",
+   "geo_source": "world-atlas",
+   "category": "undefined",
+   "wiki_template": "n/a",
+   "requirement": "Visa regime undefined",
+   "stay": null,
+   "notes": "Undefined visa regime in the Western Sahara controlled territory.",
+   "group": "unrecognised_or_partially_recognised"
+  },
+  {
+   "country": "Somaliland",
+   "iso_numeric": null,
+   "atlas_name": "Somaliland",
+   "geo_source": "world-atlas",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes-no",
+   "requirement": "Visa on arrival",
+   "stay": "30 days",
+   "notes": "30 days for 30 USD, payable on arrival.",
+   "group": "unrecognised_or_partially_recognised"
+  },
+  {
+   "country": "South Ossetia",
+   "iso_numeric": null,
+   "atlas_name": null,
+   "geo_source": "osm-de-facto",
+   "category": "visa_free",
+   "wiki_template": "free",
+   "requirement": "Visa not required",
+   "stay": null,
+   "notes": "Freedom of movement. Internal ID can be used.",
+   "group": "unrecognised_or_partially_recognised"
+  },
+  {
+   "country": "Taiwan",
+   "iso_numeric": "158",
+   "atlas_name": "Taiwan",
+   "geo_source": "world-atlas",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": null,
+   "notes": null,
+   "group": "unrecognised_or_partially_recognised"
+  },
+  {
+   "country": "Transnistria",
+   "iso_numeric": null,
+   "atlas_name": null,
+   "geo_source": "osm-de-facto",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": null,
+   "notes": "Registration required after 24 hours.",
+   "group": "unrecognised_or_partially_recognised"
   }
  ]
 }
