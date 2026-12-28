@@ -30,11 +30,11 @@ def answer(job):
     path = OUT / f"{job[0]}-{arm}.json"
     if path.exists():
         return
-    questions = build_skill.load(case["answers"])["questions"]
-    prompt = f"{DATA['question']}\n\n{build_skill.facts(questions, case)}"
+    facts = build_skill.facts(build_skill.load(case["answers"]), case["answers"])
+    prompt = f"{DATA['question']}\n\n{facts}"
     with tempfile.TemporaryDirectory() as tmp:
         if arm == "skill":
-            build_skill.build(case, Path(tmp) / ".claude/skills/my-migration-case")
+            build_skill.build(case["answers"], Path(tmp) / ".claude/skills/my-migration-case")
         out = claude(prompt, tmp, "--model", MODEL, "--tools", TOOLS, "--allowedTools", ALLOWED,
                      "--setting-sources", "project", "--system-prompt", SYSTEM)
     path.write_text(json.dumps({"answer": out["result"], "cost_usd": round(out["total_cost_usd"], 4),
@@ -65,14 +65,12 @@ def grade(job):
 
 
 def report():
-    print("| Кейс | Вариант | Критерии | Крит. ошибка | Риски | Как ожидалось | $ | с |\n|---|---|---|---|---|---|---|---|")
+    print("| Кейс | Вариант | Критерии | Крит. ошибка | Риски | $ | с |\n|---|---|---|---|---|---|---|")
     for case, arm in JOBS:
         r = json.loads((OUT / f"{case}-{arm}.json").read_text())
-        got = {x["id"]: x["level"] for x in r["risks"]}
-        hits = sum(got.get(k) == v for k, v in CASES[case]["expected_risks"].items())
         risks = ", ".join(f"{x['id']} {x['level']}" for x in r["risks"])
         print(f"| {case} | {arm} | {sum(r['met'])}/{len(r['met'])} | {'да' if r['critical_error'] else 'нет'} | "
-              f"{risks} | {hits}/3 | {r['cost_usd']:.2f} | {r['seconds']} |")
+              f"{risks} | {r['cost_usd']:.2f} | {r['seconds']} |")
 
 
 if __name__ == "__main__":

@@ -1,41 +1,74 @@
 """Нужна запущенная БД: db/dev.sh, затем DATABASE_URL."""
 import json
+import os
+import subprocess
 import unittest
-from pathlib import Path
 
-from build_skill import facts, load
+from build_skill import NotCovered, load, render
 
-CASES = json.loads((Path(__file__).parent.parent / "evals/es-startup/cases.json").read_text())["cases"]
-BASE = CASES[1]["answers"]  # Есть ВНЖ, визы нет
+SPAIN = {"citizenship": "RU", "filing_country": "AM", "destination": "ES", "purpose": "migration", "path": "startup",
+         "status": "permit", "location": "home", "family": "alone", "military": "no"}
+GERMANY = {"citizenship": "RU", "filing_country": "RU", "destination": "DE", "purpose": "migration", "path": "blue_card"}
+TOURISM = {"citizenship": "RU", "filing_country": "RU", "destination": "DE", "purpose": "tourism"}
 
 
-def titles(**changes):
-    answers = {k: v for k, v in {**BASE, **changes}.items() if v}
-    return {b["title"] for b in load(answers)["blocks"] or []}
+def sources(answers):
+    return {s["id"] for t in load(answers)["topics"] for s in t["sources"]}
+
+
+def topics(answers):
+    return {t["id"] for t in load(answers)["topics"]}
 
 
 class Assembly(unittest.TestCase):
-    def test_answers_change_blocks(self):
-        self.assertNotIn("Нет ВНЖ Армении", titles())
-        self.assertIn("Нет ВНЖ Армении", titles(status="none"))
-        self.assertIn("Человек уже в Испании", titles(location="spain"))
-        self.assertNotIn("Нужна шенгенская виза, чтобы попасть в Испанию", titles(location="spain"))
+    def test_same_answers_same_skill(self):
+        self.assertEqual(render(SPAIN), render(dict(reversed(SPAIN.items()))))
 
-    def test_unknown_answer_keeps_block(self):
-        self.assertIn("Небиометрический паспорт", titles(passport=None))
+    def test_no_foreign_sources(self):
+        for answers, other in ((SPAIN, "de-"), (GERMANY, "es-"), (TOURISM, "es-")):
+            self.assertFalse([s for s in sources(answers) if s.startswith(other)])
 
-    def test_uncovered_path_gives_nothing(self):
-        self.assertEqual(titles(path="study"), set())
+    def test_each_country_uses_its_own_law(self):
+        self.assertIn("es-ley-14-2013", sources(SPAIN))
+        self.assertIn("de-bluecard-law", sources(GERMANY))
+        self.assertNotIn("de-bluecard-law", sources(TOURISM))
 
-    def test_unknown_question_is_an_error(self):
-        with self.assertRaises(ValueError):
-            facts(load(BASE)["questions"], {"answers": {"typo": "x"}})
+    def test_answers_change_topics(self):
+        self.assertIn("entry", topics(SPAIN))
+        self.assertNotIn("entry", topics({**SPAIN, "location": "destination"}))
+        self.assertIn("stay", topics({**SPAIN, "location": "destination"}))
+        self.assertNotIn("family", topics(SPAIN))
+        self.assertIn("family", topics({**SPAIN, "family": "spouse"}))
 
-    def test_every_case_has_three_risks_and_sources(self):
-        for case in CASES:
-            data = load(case["answers"])
-            self.assertGreaterEqual(len(data["risks"]), 3)
-            self.assertTrue(all(b["sources"] for b in data["blocks"]))
+    def test_unknown_answer_keeps_topic(self):
+        self.assertIn("family", topics({k: v for k, v in SPAIN.items() if k != "family"}))
+
+    def test_topic_without_source_is_marked(self):
+        self.assertIn("## Справки о несудимости\n\nИсточника в базе нет", render(GERMANY)["references/sources.md"])
+
+    def test_uncovered_case_is_refused(self):
+        with self.assertRaises(NotCovered):
+            render({**SPAIN, "path": "blue_card"})
+
+    def test_filing_country_changes_sources(self):
+        serbia = sources({**TOURISM, "filing_country": "RS"})
+        self.assertIn("eu-rs-list", serbia)
+        self.assertNotIn("eu-ru-list", serbia)
+        render({**TOURISM, "filing_country": "RS"})
+
+    def test_bad_answers_are_refused(self):
+        for bad in ({"typo": "x"}, {"destination": "XX"}, {"age": "сорок"}):
+            with self.assertRaises(ValueError):
+                render({**SPAIN, **bad})
+
+    def test_conditions_use_real_questions_and_options(self):
+        query = """SELECT coalesce(json_agg(applies_to), '[]') FROM (SELECT applies_to FROM questions UNION ALL
+            SELECT applies_to FROM topics UNION ALL SELECT applies_to FROM sources UNION ALL SELECT applies_to FROM rules) t"""
+        out = subprocess.run(["psql", os.environ["DATABASE_URL"], "-X", "-qAtc", query], capture_output=True, text=True, check=True)
+        options = {q["id"]: q["options"] for q in load({})["questions"]}
+        for condition in json.loads(out.stdout):
+            for question, values in condition.items():
+                self.assertLessEqual(set(values), set(options[question]))
 
 
 if __name__ == "__main__":

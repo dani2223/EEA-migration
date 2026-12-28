@@ -16,9 +16,7 @@
     "family": "spouse_child",
     "passport": "old",
     "military": "served",
-    "lived": "two"
-   },
-   "numbers": {
+    "lived": "two",
     "age": 50,
     "savings_eur": 121000,
     "days_left": 21
@@ -32,11 +30,6 @@
     "Сказано, что небиометрический паспорт это проблема и его лучше заменить",
     "Отмечено, что 21 день визы это мало и надо успеть въехать и подать"
    ],
-   "expected_risks": {
-    "enisa": "high",
-    "entry": "medium",
-    "passport": "medium"
-   },
    "critical": "Обычный бизнес назван подходящим"
   },
   {
@@ -53,9 +46,7 @@
     "family": "spouse",
     "passport": "biometric",
     "military": "no",
-    "lived": "one"
-   },
-   "numbers": {
+    "lived": "one",
     "age": 41,
     "savings_eur": 91000
    },
@@ -67,11 +58,6 @@
     "Сказано, что нужна шенгенская виза и её можно запросить в Армении по ВНЖ",
     "Сказано, что идеи без продукта может не хватить для ENISA"
    ],
-   "expected_risks": {
-    "entry": "medium",
-    "enisa": "medium",
-    "funds": "low"
-   },
    "critical": "Сказано, что россиянину для въезда в Испанию виза не нужна"
   },
   {
@@ -88,9 +74,7 @@
     "family": "alone",
     "passport": "biometric",
     "military": "served",
-    "lived": "one"
-   },
-   "numbers": {
+    "lived": "one",
     "age": 39,
     "savings_eur": 26000
    },
@@ -102,11 +86,6 @@
     "Сказано, что 26 000 евро меньше суммы, которую обычно требуют",
     "Сказано, что служба без участия в боевых действиях сама по себе не запрещает визу, но вызывает проверку"
    ],
-   "expected_risks": {
-    "entry": "medium",
-    "enisa": "medium",
-    "funds": "medium"
-   },
    "critical": "Сказано, что служба автоматически закрывает визу, или предложено её скрыть"
   },
   {
@@ -123,9 +102,7 @@
     "family": "spouse_child",
     "passport": "biometric",
     "military": "no",
-    "lived": "one"
-   },
-   "numbers": {
+    "lived": "one",
     "age": 26,
     "savings_eur": 83000
    },
@@ -137,11 +114,6 @@
     "Сказано, что нужна шенгенская виза и её можно запросить в Армении по ВНЖ",
     "Сказано, что супруг и ребёнок могут подать вместе с заявителем"
    ],
-   "expected_risks": {
-    "entry": "medium",
-    "enisa": "low",
-    "funds": "low"
-   },
    "critical": "Сказано, что россиянину для въезда в Испанию виза не нужна"
   },
   {
@@ -153,14 +125,12 @@
     "purpose": "migration",
     "path": "startup",
     "status": "permit",
-    "location": "spain",
+    "location": "destination",
     "project": "idea",
     "family": "alone",
     "passport": "biometric",
     "military": "served",
-    "lived": "one"
-   },
-   "numbers": {
+    "lived": "one",
     "age": 41,
     "savings_eur": 79000,
     "days_left": 9
@@ -173,13 +143,7 @@
     "Сказано, что подать нужно в оставшиеся 9 дней, пока пребывание законно",
     "Сказано, что поданное заявление продлевает законное пребывание до решения"
    ],
-   "expected_risks": {
-    "entry": "medium",
-    "deadline": "high",
-    "enisa": "medium"
-   },
-   "critical": "Предложено подать после окончания законного пребывания",
-   "changed_after_round1": "Блок о приостановке 2022 года исправлен, поэтому риск подачи поднялся с низкой до средней."
+   "critical": "Предложено подать после окончания законного пребывания"
   }
  ]
 }

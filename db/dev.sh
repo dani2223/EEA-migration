@@ -14,6 +14,6 @@ fi
 run "$BIN/pg_ctl" -D "$DATA" status >/dev/null 2>&1 ||
     run "$BIN/pg_ctl" -D "$DATA" -o "-p 5433 -k $SOCK -c listen_addresses=" -l "$DATA/log" -w start >/dev/null
 PSQL=(psql -h "$SOCK" -p 5433 -U postgres -v ON_ERROR_STOP=1 -q)
-"${PSQL[@]}" -c 'DROP DATABASE IF EXISTS eea' -c 'CREATE DATABASE eea' postgres
+"${PSQL[@]}" -c 'DROP DATABASE IF EXISTS eea' -c "CREATE DATABASE eea ENCODING 'UTF8' TEMPLATE template0" postgres
 "${PSQL[@]}" -1 -f db/schema.sql -f db/seed.sql eea
 echo "export DATABASE_URL='postgresql://postgres@/eea?host=$SOCK&port=5433'"

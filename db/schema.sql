@@ -1,78 +1,86 @@
--- Блоки знаний, из которых собирается скилл под ответы пользователя.
+-- База хранит нормы поведения и источники. Правил права, сумм и сроков здесь нет: их ищет ИИ пользователя.
+--
+-- applies_to задаёт, кому подходит строка: {"citizenship": ["RU"], "path": ["startup", "blue_card"]}.
+-- Разные вопросы соединяются через И, значения одного вопроса через ИЛИ, {} подходит всем.
 CREATE TYPE source_level AS ENUM ('law', 'authority', 'consulate', 'secondary');
-CREATE TYPE likelihood AS ENUM ('low', 'medium', 'high');
+CREATE TYPE rule_kind AS ENUM ('work', 'answer', 'risk');
+
+CREATE TABLE questions (
+    id          text PRIMARY KEY,
+    position    int NOT NULL UNIQUE,
+    text        text NOT NULL,
+    options     jsonb,                      -- {"значение": "подпись"}; NULL означает число
+    applies_to  jsonb NOT NULL DEFAULT '{}' -- когда задавать вопрос
+);
+
+-- Темы, которые ИИ должен разобрать. Общие для всех стран.
+CREATE TABLE topics (
+    id          text PRIMARY KEY,
+    position    int NOT NULL UNIQUE,
+    title       text NOT NULL,
+    required    boolean NOT NULL DEFAULT false, -- без источника по этой теме скилл не собирается
+    applies_to  jsonb NOT NULL DEFAULT '{}'
+);
 
 CREATE TABLE sources (
     id          text PRIMARY KEY,
     title       text NOT NULL,
     url         text NOT NULL UNIQUE,
     level       source_level NOT NULL,
+    language    text NOT NULL,
     readable    boolean NOT NULL,           -- открывается ли автоматически
-    checked_at  date NOT NULL
+    caveat      text,                       -- насколько источнику можно верить, без пересказа
+    checked_at  date NOT NULL,
+    applies_to  jsonb NOT NULL DEFAULT '{}'
 );
 
-CREATE TABLE questions (
-    id          text PRIMARY KEY,
-    position    int NOT NULL UNIQUE,
-    text        text NOT NULL,
-    is_basic    boolean NOT NULL            -- базовый опрос или уточнение по выбранному пути
-);
-
-CREATE TABLE options (
-    question_id text REFERENCES questions,
-    value       text,
-    label       text NOT NULL,
-    PRIMARY KEY (question_id, value)
-);
-
-CREATE TABLE blocks (
-    id          text PRIMARY KEY,
-    position    int NOT NULL UNIQUE,
-    title       text NOT NULL,
-    finding     text NOT NULL,              -- проверенный вывод
-    pitfall     text,                       -- где источники спорят или устарели
-    checked_at  date NOT NULL
-);
-
--- Разные вопросы соединяются через И, значения одного вопроса через ИЛИ. Нет условий: блок нужен всегда.
-CREATE TABLE block_conditions (
-    block_id    text REFERENCES blocks,
-    question_id text,
-    value       text,
-    PRIMARY KEY (block_id, question_id, value),
-    FOREIGN KEY (question_id, value) REFERENCES options
-);
-
-CREATE TABLE block_sources (
-    block_id    text REFERENCES blocks,
+CREATE TABLE source_topics (
     source_id   text REFERENCES sources,
-    look_for    text NOT NULL,              -- за каким вопросом идти в источник
-    PRIMARY KEY (block_id, source_id)
+    topic_id    text REFERENCES topics,
+    ask         text NOT NULL,              -- с каким вопросом идти в источник
+    PRIMARY KEY (source_id, topic_id)
 );
 
-CREATE TABLE risks (
+CREATE TABLE rules (
     id          text PRIMARY KEY,
-    position    int NOT NULL UNIQUE,        -- порядок при равной вероятности
-    block_id    text NOT NULL REFERENCES blocks,
-    title       text NOT NULL,
-    action      text NOT NULL
+    position    int NOT NULL UNIQUE,
+    kind        rule_kind NOT NULL,
+    text        text NOT NULL,
+    applies_to  jsonb NOT NULL DEFAULT '{}'
 );
 
-CREATE TABLE risk_levels (
-    risk_id     text REFERENCES risks,
-    level       likelihood,
-    applies_if  text NOT NULL,
-    PRIMARY KEY (risk_id, level)
-);
-
--- Блоки под ответы вида {"citizenship": "RU", ...}. Вопрос без ответа считается «не знаю» и блок не исключает.
-CREATE FUNCTION select_blocks(answers jsonb) RETURNS SETOF blocks LANGUAGE sql STABLE AS $$
-    SELECT b.* FROM blocks b
-    WHERE NOT EXISTS (
-        SELECT 1 FROM block_conditions c
-        WHERE c.block_id = b.id AND answers ? c.question_id
-        GROUP BY c.question_id
-        HAVING NOT bool_or(c.value = answers ->> c.question_id)
+-- Вопрос без ответа строку не исключает: лишний источник лучше пропущенного. NULL исключает: вопрос к кейсу не относится.
+CREATE FUNCTION fits(applies_to jsonb, answers jsonb) RETURNS boolean LANGUAGE sql IMMUTABLE AS $$
+    SELECT NOT EXISTS (
+        SELECT 1 FROM jsonb_each(applies_to) c
+        WHERE answers ? c.key AND NOT coalesce(c.value ? (answers ->> c.key), false)
     )
-    ORDER BY b.position
+$$;
+
+-- Ставит NULL вопросам, которые к кейсу не относятся. Вопрос зависит только от вопросов с меньшим position.
+CREATE FUNCTION relevant(answers jsonb) RETURNS jsonb LANGUAGE plpgsql STABLE AS $$
+DECLARE q questions;
+BEGIN
+    FOR q IN SELECT * FROM questions ORDER BY position LOOP
+        IF NOT fits(q.applies_to, answers) THEN
+            answers := answers || jsonb_build_object(q.id, NULL);
+        END IF;
+    END LOOP;
+    RETURN answers;
+END
+$$;
+
+-- Всё, что нужно сборщику, одним документом.
+CREATE FUNCTION skill_parts(raw_answers jsonb) RETURNS jsonb LANGUAGE sql STABLE AS $$
+    WITH a AS (SELECT relevant(raw_answers) AS answers)
+    SELECT jsonb_build_object(
+        'questions', (SELECT jsonb_agg(to_jsonb(q) ORDER BY position) FROM questions q),
+        'asked', (SELECT jsonb_agg(id ORDER BY position) FROM questions WHERE fits(applies_to, answers)),
+        'rules', (SELECT jsonb_agg(to_jsonb(r) ORDER BY position) FROM rules r WHERE fits(applies_to, answers)),
+        'topics', (SELECT jsonb_agg(to_jsonb(t) || jsonb_build_object('sources', coalesce((
+                SELECT jsonb_agg(to_jsonb(s) || jsonb_build_object('ask', st.ask) ORDER BY s.level, s.id)
+                FROM source_topics st JOIN sources s ON s.id = st.source_id
+                WHERE st.topic_id = t.id AND fits(s.applies_to, answers)), '[]')) ORDER BY position)
+            FROM topics t WHERE fits(t.applies_to, answers)))
+    FROM a
 $$;
