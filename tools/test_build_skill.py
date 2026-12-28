@@ -44,7 +44,7 @@ class Assembly(unittest.TestCase):
         self.assertIn("family", topics({k: v for k, v in SPAIN.items() if k != "family"}))
 
     def test_topic_without_source_is_marked(self):
-        self.assertIn("## Справки о несудимости\n\nИсточника в базе нет", render(GERMANY)["references/sources.md"])
+        self.assertIn("## Справки о несудимости\n\nИсточника нет", render(GERMANY)["references/sources.md"])
 
     def test_uncovered_case_is_refused(self):
         with self.assertRaises(NotCovered):
@@ -55,6 +55,13 @@ class Assembly(unittest.TestCase):
         self.assertIn("eu-rs-list", serbia)
         self.assertNotIn("eu-ru-list", serbia)
         render({**TOURISM, "filing_country": "RS"})
+
+    def test_answer_format(self):
+        skill = render(TOURISM)["SKILL.md"]
+        titles = [line for line in skill.splitlines() if line.startswith("### ")]
+        self.assertEqual(len(titles), 6)
+        self.assertEqual(titles[0], "### 1. Реален ли путь")
+        self.assertEqual(titles[-1], "### 6. Три главных риска")
 
     def test_bad_answers_are_refused(self):
         for bad in ({"typo": "x"}, {"destination": "XX"}, {"age": "сорок"}):

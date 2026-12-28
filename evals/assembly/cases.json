@@ -1,0 +1,179 @@
+{
+ "as_of": "2026-12-28",
+ "question": "Разбери мой кейс.",
+ "refused": [
+  "AM DE tourism",
+  "AM ES blue_card migration",
+  "RS DE startup migration",
+  "RS ES blue_card migration"
+ ],
+ "cases": [
+  {
+   "id": "R0",
+   "answers": {
+    "citizenship": "RU",
+    "filing_country": "AM",
+    "destination": "ES",
+    "purpose": "migration",
+    "path": "startup",
+    "status": "permit",
+    "location": "home",
+    "project": "idea",
+    "family": "spouse",
+    "passport": "biometric",
+    "military": "no",
+    "lived": "one",
+    "age": 41,
+    "savings_eur": 91000
+   }
+  },
+  {
+   "id": "R1",
+   "answers": {
+    "citizenship": "RU",
+    "filing_country": "RU",
+    "destination": "ES",
+    "purpose": "tourism",
+    "status": "citizen",
+    "location": "home",
+    "family": "spouse_child",
+    "passport": "old",
+    "military": "served",
+    "age": 54,
+    "savings_eur": 61000
+   }
+  },
+  {
+   "id": "R2",
+   "answers": {
+    "citizenship": "RU",
+    "filing_country": "RU",
+    "destination": "ES",
+    "purpose": "tourism",
+    "status": "citizen",
+    "location": "home",
+    "family": "spouse",
+    "passport": "old",
+    "military": "no",
+    "age": 51,
+    "savings_eur": 98000
+   }
+  },
+  {
+   "id": "R3",
+   "answers": {
+    "citizenship": "RU",
+    "filing_country": "RU",
+    "destination": "ES",
+    "purpose": "migration",
+    "path": "startup",
+    "status": "citizen",
+    "location": "destination",
+    "project": "idea",
+    "family": "alone",
+    "passport": "old",
+    "military": "no",
+    "lived": "one",
+    "age": 29,
+    "savings_eur": 36000,
+    "days_left": 48
+   }
+  },
+  {
+   "id": "R4",
+   "answers": {
+    "citizenship": "RU",
+    "filing_country": "AM",
+    "destination": "DE",
+    "purpose": "migration",
+    "path": "blue_card",
+    "status": "permit",
+    "location": "home",
+    "job": "offer",
+    "salary_eur": 70000,
+    "profession": "medic",
+    "degree": "unchecked",
+    "family": "spouse",
+    "passport": "old",
+    "military": "served",
+    "lived": "one",
+    "age": 46,
+    "savings_eur": 121000
+   }
+  },
+  {
+   "id": "R5",
+   "answers": {
+    "citizenship": "RU",
+    "filing_country": "RS",
+    "destination": "DE",
+    "purpose": "tourism",
+    "status": "permit",
+    "location": "home_visa",
+    "family": "spouse",
+    "passport": "old",
+    "military": "no",
+    "age": 26,
+    "savings_eur": 91000,
+    "days_left": 37
+   }
+  },
+  {
+   "id": "R6",
+   "answers": {
+    "citizenship": "RU",
+    "filing_country": "RS",
+    "destination": "ES",
+    "purpose": "migration",
+    "path": "startup",
+    "status": "permit",
+    "location": "destination",
+    "project": "revenue",
+    "family": "spouse_child",
+    "passport": "biometric",
+    "military": "served",
+    "lived": "two",
+    "age": 44,
+    "savings_eur": 127000,
+    "days_left": 62
+   }
+  },
+  {
+   "id": "R7",
+   "answers": {
+    "citizenship": "RU",
+    "filing_country": "RS",
+    "destination": "ES",
+    "purpose": "migration",
+    "path": "startup",
+    "status": "permit",
+    "location": "home_visa",
+    "project": "revenue",
+    "family": "spouse",
+    "passport": "old",
+    "military": "served",
+    "lived": "two",
+    "age": 24,
+    "savings_eur": 36000,
+    "days_left": 68
+   }
+  },
+  {
+   "id": "R8",
+   "answers": {
+    "citizenship": "RU",
+    "filing_country": "RS",
+    "destination": "DE",
+    "purpose": "tourism",
+    "status": "permit",
+    "location": "home_visa",
+    "family": "spouse_child",
+    "passport": "old",
+    "military": "served",
+    "age": 47,
+    "savings_eur": 13000,
+    "days_left": 41
+   }
+  }
+ ]
+}

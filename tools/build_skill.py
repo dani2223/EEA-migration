@@ -37,13 +37,23 @@ description: "Личный кейс пользователя: {summary}. Исп�
 
 {work}
 
-## Ответ
+## Формат ответа
+
+Ответ состоит ровно из этих разделов, в этом порядке, с этими заголовками. Первые символы ответа: «### 1.». Ни фразы до них, в том числе о ходе работы, ни других разделов, ни таблиц. Лимит слов не превышай: лишнее убирай, а не переноси в другой раздел.
+
+{sections}
+
+## Правила ответа
 
 {answer}
 
-## Риски
+## Вероятность риска
 
 {risk}
+
+## Перед отправкой
+
+После последнего открытого источника сразу пиши ответ. Фраза вроде «Источники собраны, оформляю ответ» запрещена: первая строка сообщения целиком такая: `### 1. {first}`.
 """
 
 
@@ -91,7 +101,7 @@ def sources_md(topics):
     for t in topics:
         out.append(f"\n## {t['title']}\n")
         if not t["sources"]:
-            out.append("Источника в базе нет. Найди официальный сам и скажи пользователю, что он не из проверенного списка.")
+            out.append("Источника нет. Найди официальный сам.")
         for s in t["sources"]:
             out.append(f"- [{s['title']}]({s['url']}) · {LEVELS[s['level']]} · {s['language']}")
             out.append(f"  - Вопрос: {s['ask']}.")
@@ -113,6 +123,9 @@ def render(answers):
     rules = {k: [r["text"] for r in parts["rules"] if r["kind"] == k] for k in ("work", "answer", "risk")}
     skill = SKILL.format(summary=summary(parts, answers), facts=facts(parts, answers),
                          work="\n".join(f"{n}. {t}" for n, t in enumerate(rules["work"], 1)),
+                         first=parts["sections"][0]["title"],
+                         sections="\n\n".join(f"### {s['position']}. {s['title']}\n\nДо {s['max_words']} слов. {s['text']}"
+                                              for s in parts["sections"]),
                          answer="\n".join(f"- {t}" for t in rules["answer"]),
                          risk="\n".join(f"- {t}" for t in rules["risk"]))
     return {"SKILL.md": skill, "references/sources.md": sources_md(parts["topics"])}
