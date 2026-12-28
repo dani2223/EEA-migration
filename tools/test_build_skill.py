@@ -63,6 +63,25 @@ class Assembly(unittest.TestCase):
         self.assertEqual(titles[0], "### 1. Реален ли путь")
         self.assertEqual(titles[-1], "### 6. Три главных риска")
 
+    def test_surveys_do_not_mix(self):
+        asked = {p: set(load({"purpose": p})["asked"]) for p in ("tourism", "migration")}
+        self.assertFalse(asked["tourism"] & {"path", "project", "job", "savings_eur", "age", "location", "lived"})
+        self.assertFalse(asked["migration"] & {"visa", "trip_in_days", "trip_length", "occupation", "budget_eur"})
+        for answers, foreign in ((TOURISM, {"path": "startup"}), (SPAIN, {"trip_length": 10})):
+            with self.assertRaises(ValueError):
+                render({**answers, **foreign})
+
+    def test_purpose_comes_first(self):
+        self.assertEqual(load({})["questions"][0]["id"], "purpose")
+        with self.assertRaises(ValueError):
+            render({k: v for k, v in TOURISM.items() if k != "purpose"})
+
+    def test_question_depends_only_on_earlier_ones(self):
+        seen = set()
+        for q in load({})["questions"]:
+            self.assertLessEqual(set(q["applies_to"]), seen)
+            seen.add(q["id"])
+
     def test_bad_answers_are_refused(self):
         for bad in ({"typo": "x"}, {"destination": "XX"}, {"age": "сорок"}):
             with self.assertRaises(ValueError):

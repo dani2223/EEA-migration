@@ -9,7 +9,7 @@ CREATE TABLE questions (
     id          text PRIMARY KEY,
     position    int NOT NULL UNIQUE,
     text        text NOT NULL,
-    options     jsonb,                      -- {"значение": "подпись"}; NULL означает число
+    options     jsonb,                      -- [["значение", "подпись"], ...] в порядке показа; NULL означает число
     applies_to  jsonb NOT NULL DEFAULT '{}' -- когда задавать вопрос
 );
 

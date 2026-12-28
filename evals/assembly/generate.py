@@ -12,10 +12,12 @@ sys.path.insert(0, str(Path(__file__).parents[2] / "tools"))
 from build_skill import NotCovered, load, render
 
 COUNT, PER_ROUTE = 8, 3
-NUMBERS = {"salary_eur": (38, 90, 1000), "age": (22, 58, 1), "savings_eur": (3, 130, 1000), "days_left": (5, 85, 1)}
+NUMBERS = {"salary_eur": (38, 90, 1000), "age": (22, 58, 1), "savings_eur": (3, 130, 1000), "days_left": (5, 85, 1),
+           "visa_year": (2024, 2026, 1), "visa_days": (5, 300, 1), "trip_in_days": (10, 150, 1), "trip_length": (4, 30, 1),
+           "budget_eur": (1, 15, 1000)}
 rnd = random.Random(2027)
 # Исходный кейс заказчика: въезд по шенгену и подача на месте. Не случайный.
-BASE = {"citizenship": "RU", "filing_country": "AM", "destination": "ES", "purpose": "migration", "path": "startup", "status": "permit", "location": "home", "project": "idea", "family": "spouse", "passport": "biometric", "military": "no", "lived": "one", "age": 41, "savings_eur": 91000}
+BASE = {"citizenship": "RU", "filing_country": "AM", "destination": "ES", "purpose": "migration", "path": "startup", "status": "permit", "location": "home", "project": "idea", "family": "spouse", "passport": "biometric", "military": "no", "lived": "one", "age": 41, "savings_eur": 91000, "background": "degree", "money_place": "filing", "spouse_docs": "same"}
 
 
 def random_answers():
@@ -31,17 +33,11 @@ def random_answers():
     return answers
 
 
-def possible(a):
-    at_home = a["filing_country"] == a["citizenship"]
-    return (at_home == (a["status"] == "citizen") and not (at_home and a.get("lived") == "two")
-            and not (a["purpose"] == "tourism" and a["location"] == "destination"))
-
-
 cases, refused, routes = [], [], {}
 while len(cases) < COUNT:
     a = random_answers()
     route = (a["destination"], a.get("path"))
-    if not possible(a) or routes.get(route, 0) >= PER_ROUTE:
+    if routes.get(route, 0) >= PER_ROUTE:
         continue
     try:
         render(a)

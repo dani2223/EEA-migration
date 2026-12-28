@@ -5,7 +5,7 @@
 
 answers.json: {"citizenship": "RU", "destination": "ES", ..., "savings_eur": 50000}
 
-1. Проверить ответы по списку вопросов.
+1. Проверить ответы: чужие вопросы (миграция у туриста и наоборот) не принимаются.
 2. Отобрать нормы, темы и источники, у которых applies_to совпадает с ответами.
 3. Остановиться, если по обязательной теме источника нет.
 4. Записать SKILL.md и references/sources.md. Темы без источника помечаются.
@@ -64,14 +64,21 @@ class NotCovered(ValueError):
 def load(answers):
     cmd = ["psql", os.environ["DATABASE_URL"], "-X", "-qAt", "-v", "ON_ERROR_STOP=1", "-v", f"answers={json.dumps(answers)}"]
     query = "SELECT skill_parts(:'answers'::jsonb)"
-    return json.loads(subprocess.run(cmd, input=query, capture_output=True, text=True, check=True).stdout)
+    parts = json.loads(subprocess.run(cmd, input=query, capture_output=True, text=True, check=True).stdout)
+    for q in parts["questions"]:
+        q["options"] = q["options"] and dict(q["options"])
+    return parts
 
 
-def check(questions, answers):
+def check(questions, asked, answers):
+    if "purpose" not in answers:
+        raise ValueError("сначала выберите туризм или миграцию")
     known = {q["id"]: q for q in questions}
     for key, value in answers.items():
         if key not in known:
             raise ValueError(f"нет вопроса {key}")
+        if key not in asked:
+            raise ValueError(f"{key}: вопрос не из этого опроса")
         options = known[key]["options"]
         if options is None and (isinstance(value, bool) or not isinstance(value, int)):
             raise ValueError(f"{key}: нужно целое число")
@@ -116,7 +123,7 @@ def sources_md(topics):
 def render(answers):
     """Файлы скилла: {путь: текст}."""
     parts = load(answers)
-    check(parts["questions"], answers)
+    check(parts["questions"], parts["asked"], answers)
     missing = [t["title"] for t in parts["topics"] if t["required"] and not t["sources"]]
     if missing:
         raise NotCovered(f"нет источников по обязательной теме: {', '.join(missing)}")
