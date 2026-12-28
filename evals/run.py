@@ -90,13 +90,14 @@ def report():
             parts = []
             for rep in REPS:
                 r = json.loads((OUT / f"{case}-{arm}-{rep}.json").read_text())
-                t = total[arm]
+                # Кейсы, добавленные после первого прогона, в итог не входят.
+                t = total[arm] if "added_after" not in c else [0] * 5
                 t[0] += sum(r["met"]); t[1] += len(r["met"]); t[2] += r["critical_error"]
                 t[3] += r["cost_usd"]; t[4] += r["seconds"]
                 parts.append(f"{sum(r['met'])}/{len(r['met'])}" + (" ⛔" if r["critical_error"] else ""))
             cells.append(", ".join(parts))
-        print(f"| {case} {c['topic']} | {' | '.join(cells)} |")
-    runs = len(CASES) * len(REPS)
+        print(f"| {case}{'*' if 'added_after' in c else ''} {c['topic']} | {' | '.join(cells)} |")
+    runs = sum('added_after' not in c for c in CASES.values()) * len(REPS)
     print(f"| **Критерии** | {' | '.join(f'{t[0]}/{t[1]} ({t[0] / t[1]:.0%})' for t in total.values())} |")
     print(f"| **Критические ошибки** | {' | '.join(f'{t[2]} из {runs}' for t in total.values())} |")
     print(f"| **Средняя цена, $** | {' | '.join(f'{t[3] / runs:.2f}' for t in total.values())} |")
