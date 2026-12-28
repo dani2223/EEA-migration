@@ -66,6 +66,14 @@
       "was": "refused",
       "now": "visa_strict: туристические визы выдают, но подавать нужно за пределами России",
       "source": "решение владельца проекта, русская Википедия"
+    },
+    {
+      "date": "2026-12-28",
+      "country": "Greenland, Faeroe Is., Fr. Polynesia, New Caledonia, St-Barthélemy, St-Martin, St. Pierre and Miquelon, Wallis and Futuna Is., Aruba, Curaçao, Sint Maarten",
+      "field": "category",
+      "was": "visa_consulate",
+      "now": "visa_strict: цвет по стране, которая выдаёт визу",
+      "source": "решение владельца проекта"
     }
   ]
 }

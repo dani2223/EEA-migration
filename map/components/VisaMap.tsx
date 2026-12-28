@@ -1,6 +1,6 @@
 "use client";
 
-import { geoArea, geoBounds, geoCentroid } from "d3-geo";
+import { geoArea, geoBounds, geoCentroid, geoNaturalEarth1, geoPath } from "d3-geo";
 import type { Feature, Geometry, Polygon } from "geojson";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ComposableMap, Geographies, Geography, Marker, ZoomableGroup } from "react-simple-maps";
@@ -19,11 +19,10 @@ import {
 const LEGEND: Category[] = ["free_movement", "visa_free", "visa_consulate", "visa_strict", "refused", "none"];
 const CAPTION = "Карта показывает визовые правила, а не позицию по границам.";
 const DISPUTED_COLOR = "#cbd5e1";
-const HOME: View = { center: [10, 12], zoom: 1 };
+const HOME: View = { center: [0, 12], zoom: 1 };
 const MAX_ZOOM = 40;
-// У Тувалу нет контура в world-atlas, Украина и Крым входят в чёрную зону
+// Украина и Крым входят в чёрную зону, своих контуров у них нет
 const NO_SHAPE: Record<string, View> = {
-  Tuvalu: { center: [179.2, -8.52], zoom: 8 },
   Ukraine: { center: [31.2, 49], zoom: 5 },
   Crimea: { center: [34.2, 45.3], zoom: 8 },
 };
@@ -34,15 +33,27 @@ interface View {
 }
 type Selected = VisaEntry | "zone" | null;
 
-// Крупнейший полигон, чтобы Франция не центрировалась по Гвиане
-function viewOf(geo: Feature<Geometry>): View {
-  let shape: Feature<Geometry> = geo;
+// Крупнейший полигон, чтобы архипелаг не центрировался посреди моря
+function largest(geo: Feature<Geometry>): Feature<Geometry> {
+  let shape = geo;
   if (geo.geometry.type === "MultiPolygon") {
     const parts = geo.geometry.coordinates.map(
       (coordinates): Feature<Polygon> => ({ type: "Feature", properties: {}, geometry: { type: "Polygon", coordinates } }),
     );
     shape = parts.reduce((a, b) => (geoArea(b) > geoArea(a) ? b : a));
   }
+  return shape;
+}
+
+// Размер контура на карте мира в единицах viewBox
+const worldPath = geoPath(geoNaturalEarth1().scale(145));
+function sizeOf(shape: Feature<Geometry>): number {
+  const [[x0, y0], [x1, y1]] = worldPath.bounds(shape);
+  return Math.max(x1 - x0, y1 - y0);
+}
+
+function viewOf(geo: Feature<Geometry>): View {
+  const shape = largest(geo);
   const [[w, s], [e, n]] = geoBounds(shape);
   const width = e >= w ? e - w : e + 360 - w;
   const span = Math.max(width / 2, n - s, 0.5);
@@ -57,7 +68,8 @@ export default function VisaMap() {
   const [hovered, setHovered] = useState<string | null>(null);
   const [query, setQuery] = useState("");
   const [view, setView] = useState<View>(HOME);
-  const shapes = useRef(new Map<VisaEntry, Feature<Geometry>>());
+  const shapes = useRef(new Map<VisaEntry, Feature<Geometry> & { rsmKey?: string }>());
+  const spots = useRef(new Map<VisaEntry, { at: [number, number]; size: number }>());
 
   useEffect(() => {
     fetch("data/visa.json")
@@ -92,7 +104,7 @@ export default function VisaMap() {
   };
   const find = (e: VisaEntry) => {
     const shape = shapes.current.get(e);
-    const point = NO_SHAPE[e.country];
+    const point = NO_SHAPE[e.country] ?? (e.point && { center: e.point, zoom: 8 });
     const next = shape ? viewOf(shape) : (point ?? HOME);
     setSelected(e);
     setView(next);
@@ -138,6 +150,44 @@ export default function VisaMap() {
               />
             );
           })
+      }
+    </Geographies>
+  );
+
+  // Мелкие страны на карте мира меньше пикселя, поэтому рисуем точку, пока контур не виден.
+  // Территории с особым статусом отмечаем ромбом при любом масштабе.
+  const marker = (e: VisaEntry, at: [number, number], size: number) => {
+    const seen = size * view.zoom >= 7;
+    if (seen && !e.territory_of) return null;
+    const r = (e.territory_of ? 3 : 2.5) / view.zoom;
+    const props = {
+      fill: cats[e.category].color,
+      className: `spot ${e === selected ? "active" : ""}`,
+      "data-name": e.country,
+      onClick: () => select(e),
+      onMouseEnter: () => setHovered(e.name),
+      onMouseLeave: () => setHovered(null),
+    };
+    return (
+      <Marker key={e.country} coordinates={at}>
+        {e.territory_of ? <path d={`M0 ${-r}L${r} 0L0 ${r}L${-r} 0Z`} {...props} /> : <circle r={r} {...props} />}
+      </Marker>
+    );
+  };
+  const spotsOf = (url: string) => (
+    <Geographies geography={url}>
+      {({ geographies }) =>
+        geographies.map((geo) => {
+          const e = lookup(geo);
+          if (!e || shapes.current.get(e)?.rsmKey !== geo.rsmKey) return null;
+          let spot = spots.current.get(e);
+          if (!spot) {
+            const shape = largest(geo);
+            spot = { at: geoCentroid(shape) as [number, number], size: sizeOf(shape) };
+            spots.current.set(e, spot);
+          }
+          return marker(e, spot.at, spot.size);
+        })
       }
     </Geographies>
   );
@@ -233,6 +283,8 @@ export default function VisaMap() {
                 {shapesOf("data/geo/de-facto-osm.geojson")}
                 {bordersOf("data/geo/countries-50m.json")}
                 {bordersOf("data/geo/de-facto-osm.geojson")}
+                {spotsOf("data/geo/countries-50m.json")}
+                {data.entries.map((e) => e.point && marker(e, e.point, 0))}
                 {pin && (
                   <Marker coordinates={pin}>
                     <circle r={14 / view.zoom} className="pin halo" />
@@ -266,6 +318,18 @@ export default function VisaMap() {
                 <path d="M1 6h20" className="border-dash" />
               </svg>
               Непризнанные и частично признанные государства
+            </li>
+            <li>
+              <svg className="dash" viewBox="0 0 22 12" aria-hidden>
+                <path d="M11 1L16 6L11 11L6 6Z" className="spot" fill="#fff" />
+              </svg>
+              Территория с особым статусом, цвет по её визовым правилам
+            </li>
+            <li>
+              <svg className="dash" viewBox="0 0 22 12" aria-hidden>
+                <circle cx="11" cy="6" r="4" className="spot" fill="#fff" />
+              </svg>
+              Маленькая страна, при приближении виден контур
             </li>
           </ul>
           <p className="caption">{CAPTION}</p>
@@ -328,6 +392,14 @@ function CountryCard({ entry: e, category }: { entry: VisaEntry; category: { col
       {e.recognition && (
         <p className="recognition">
           {e.recognition === "none" ? "Непризнанное государство" : "Частично признанное государство"}
+        </p>
+      )}
+      {e.territory_of && <p className="special">Территория с особым статусом: {e.territory_of}</p>}
+      {e.tourist_visa && (
+        <p className={`tourist ${e.tourist_visa}`}>
+          {e.tourist_visa === "issued"
+            ? "Туристические визы россиянам выдают"
+            : "Туристические визы россиянам в России не выдают"}
         </p>
       )}
       <dl>

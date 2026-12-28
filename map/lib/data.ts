@@ -26,6 +26,12 @@ export interface VisaEntry {
   recognition?: "none" | "partial";
   /** Входит в чёрную зону без своего контура */
   zone?: boolean;
+  /** Страна, которой принадлежит территория с особым статусом */
+  territory_of?: string;
+  /** Выдают ли россиянам обычные туристические визы */
+  tourist_visa?: "issued" | "not_issued";
+  /** Координаты, если своего контура нет */
+  point?: [number, number];
   requirement: string;
   stay: string | null;
   explanation: string | null;

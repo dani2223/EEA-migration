@@ -254,10 +254,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
   },
   {
    "kind": "country",
@@ -415,10 +420,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Т—Ж, кто не выдаёт визы россиянам",
+     "url": "https://t-j.ru/news/visa-ban/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "not_issued"
   },
   {
    "kind": "country",
@@ -612,10 +622,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
   },
   {
    "kind": "country",
@@ -980,10 +995,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
   },
   {
    "kind": "country",
@@ -1075,10 +1095,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Т—Ж, кто не выдаёт визы россиянам",
+     "url": "https://t-j.ru/news/visa-ban/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "not_issued"
   },
   {
    "kind": "country",
@@ -1367,7 +1392,7 @@
    "requirement": "Нужна шенгенская виза",
    "requirement_source": "Visa required",
    "stay": null,
-   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают. Во Французской Гвиане и других заморских территориях свои визовые правила.",
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают. На заморских территориях, от Гваделупы до Полинезии, нужна отдельная виза.",
    "sources": [
     {
      "title": "Википедия, визы для граждан РФ",
@@ -1380,10 +1405,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
   },
   {
    "kind": "country",
@@ -1459,7 +1489,7 @@
    "requirement": "Нужна шенгенская виза",
    "requirement_source": "Visa required",
    "stay": null,
-   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают. Туристические визы официально выдают, но отказов много.",
    "sources": [
     {
      "title": "Википедия, визы для граждан РФ",
@@ -1472,10 +1502,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
   },
   {
    "kind": "country",
@@ -1522,10 +1557,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
   },
   {
    "kind": "country",
@@ -1698,10 +1738,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
   },
   {
    "kind": "country",
@@ -1714,7 +1759,7 @@
    "requirement": "Нужна шенгенская виза",
    "requirement_source": "Visa required",
    "stay": null,
-   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают. Посольство Исландии в Москве закрыто с 2023 года. С 01.05.2026 исландские заявления в России принимают визовые центры Финляндии, и на них распространяются финские ограничения: туризм среди допустимых причин не значится. Официальные сайты проверить не удалось.",
    "sources": [
     {
      "title": "Википедия, визы для граждан РФ",
@@ -1727,10 +1772,19 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Т—Ж, кто не выдаёт визы россиянам",
+     "url": "https://t-j.ru/news/visa-ban/"
+    },
+    {
+     "title": "Trippy, виза в Исландию",
+     "url": "https://thetrippy.travel/blog/viza-v-islandiyu"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "not_issued"
   },
   {
    "kind": "country",
@@ -1885,10 +1939,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
   },
   {
    "kind": "country",
@@ -2259,7 +2318,7 @@
    "requirement": "Нужна шенгенская виза",
    "requirement_source": "Visa required",
    "stay": null,
-   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают. О выдаче туристических виз россиянам источников не нашли.",
    "sources": [
     {
      "title": "Википедия, визы для граждан РФ",
@@ -2322,10 +2381,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
   },
   {
    "kind": "country",
@@ -2459,10 +2523,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
   },
   {
    "kind": "country",
@@ -2824,10 +2893,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Т—Ж, кто не выдаёт визы россиянам",
+     "url": "https://t-j.ru/news/visa-ban/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "not_issued"
   },
   {
    "kind": "country",
@@ -3168,10 +3242,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
   },
   {
    "kind": "country",
@@ -3218,10 +3297,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
   },
   {
    "kind": "country",
@@ -3531,10 +3615,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
   },
   {
    "kind": "country",
@@ -3547,7 +3636,7 @@
    "requirement": "Нужна шенгенская виза",
    "requirement_source": "Visa required",
    "stay": null,
-   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают. С 16.11.2026 визовые центры в России не принимают туристические заявления. Лента 28.12.2026 ещё называет Словению среди выдающих, источники расходятся.",
    "sources": [
     {
      "title": "Википедия, визы для граждан РФ",
@@ -3560,10 +3649,19 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Т—Ж, кто не выдаёт визы россиянам",
+     "url": "https://t-j.ru/news/visa-ban/"
+    },
+    {
+     "title": "Бизнес Online, Словения",
+     "url": "https://www.business-gazeta.ru/news/716128"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "not_issued"
   },
   {
    "kind": "country",
@@ -3676,10 +3774,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
   },
   {
    "kind": "country",
@@ -3771,10 +3874,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Т—Ж, кто не выдаёт визы россиянам",
+     "url": "https://t-j.ru/news/visa-ban/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "not_issued"
   },
   {
    "kind": "country",
@@ -3800,10 +3908,15 @@
     {
      "title": "Еврокомиссия, 07.11.2025",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
   },
   {
    "kind": "country",
@@ -4061,7 +4174,11 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "point": [
+    179.2,
+    -8.52
+   ]
   },
   {
    "kind": "country",
@@ -4603,7 +4720,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Китай"
   },
   {
    "kind": "territory",
@@ -4623,7 +4741,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Китай"
   },
   {
    "kind": "territory",
@@ -4632,18 +4751,28 @@
    "iso_numeric": "234",
    "atlas_name": "Faeroe Is.",
    "geo_source": "world-atlas",
-   "category": "visa_consulate",
-   "requirement": "Нужна виза",
+   "category": "visa_strict",
+   "requirement": "Нужна виза Дании с отметкой для Фарер",
    "stay": null,
-   "explanation": "Визу выдаёт Дания, но территория не входит в Шенген: в визе должно быть указано, что она действует здесь.",
+   "explanation": "Визу выдаёт Дания по своим правилам. Обычный шенген здесь не действует: в визе должна стоять отметка «Valid for the Faroe Islands». Туристические визы россиянам Дания не выдаёт, поэтому обычная турпоездка сейчас почти невозможна.",
    "sources": [
     {
      "title": "Википедия, визы для граждан РФ",
      "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Миграционная служба Дании, Фареры и Гренландия",
+     "url": "https://nyidanmark.dk/en-gb/you-want-to-apply/short-stay-visa/visa-to-the-faroe-island-or-greenland"
+    },
+    {
+     "title": "Т—Ж, кто не выдаёт визы россиянам",
+     "url": "https://t-j.ru/news/visa-ban/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Дания",
+   "tourist_visa": "not_issued"
   },
   {
    "kind": "territory",
@@ -4652,18 +4781,28 @@
    "iso_numeric": "304",
    "atlas_name": "Greenland",
    "geo_source": "world-atlas",
-   "category": "visa_consulate",
-   "requirement": "Нужна виза",
+   "category": "visa_strict",
+   "requirement": "Нужна виза Дании с отметкой для Гренландии",
    "stay": null,
-   "explanation": "Визу выдаёт Дания, но территория не входит в Шенген: в визе должно быть указано, что она действует здесь.",
+   "explanation": "Визу выдаёт Дания по своим правилам. Обычный шенген здесь не действует: в визе должна стоять отметка «Valid for Greenland». Туристические визы россиянам Дания не выдаёт, поэтому обычная турпоездка сейчас почти невозможна.",
    "sources": [
     {
      "title": "Википедия, визы для граждан РФ",
      "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Миграционная служба Дании, Фареры и Гренландия",
+     "url": "https://nyidanmark.dk/en-gb/you-want-to-apply/short-stay-visa/visa-to-the-faroe-island-or-greenland"
+    },
+    {
+     "title": "Т—Ж, кто не выдаёт визы россиянам",
+     "url": "https://t-j.ru/news/visa-ban/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Дания",
+   "tourist_visa": "not_issued"
   },
   {
    "kind": "territory",
@@ -4672,18 +4811,23 @@
    "iso_numeric": "258",
    "atlas_name": "Fr. Polynesia",
    "geo_source": "world-atlas",
-   "category": "visa_consulate",
-   "requirement": "Нужна виза",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
    "stay": null,
-   "explanation": "Своя виза, обычный шенген не подходит. Без визы до 3 месяцев только с многократной шенгенской визой, выданной Францией на срок от 6 месяцев.",
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. По Википедии, без неё до 3 месяцев пускают с многократной французской визой на срок от 6 месяцев.",
    "sources": [
     {
      "title": "Википедия, визы для граждан РФ",
      "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Франция"
   },
   {
    "kind": "territory",
@@ -4692,18 +4836,23 @@
    "iso_numeric": "540",
    "atlas_name": "New Caledonia",
    "geo_source": "world-atlas",
-   "category": "visa_consulate",
-   "requirement": "Нужна виза",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
    "stay": null,
-   "explanation": "Своя виза, обычный шенген не подходит. Без визы до 3 месяцев только с многократной шенгенской визой, выданной Францией на срок от 6 месяцев.",
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. По Википедии, без неё до 3 месяцев пускают с многократной французской визой на срок от 6 месяцев.",
    "sources": [
     {
      "title": "Википедия, визы для граждан РФ",
      "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Франция"
   },
   {
    "kind": "territory",
@@ -4712,18 +4861,23 @@
    "iso_numeric": "652",
    "atlas_name": "St-Barthélemy",
    "geo_source": "world-atlas",
-   "category": "visa_consulate",
-   "requirement": "Нужна виза",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
    "stay": null,
-   "explanation": "Своя виза, обычный шенген не подходит. Без визы до 3 месяцев только с многократной шенгенской визой, выданной Францией на срок от 6 месяцев.",
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. По Википедии, без неё до 3 месяцев пускают с многократной французской визой на срок от 6 месяцев.",
    "sources": [
     {
      "title": "Википедия, визы для граждан РФ",
      "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Франция"
   },
   {
    "kind": "territory",
@@ -4732,18 +4886,23 @@
    "iso_numeric": "663",
    "atlas_name": "St-Martin",
    "geo_source": "world-atlas",
-   "category": "visa_consulate",
-   "requirement": "Нужна виза",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
    "stay": null,
-   "explanation": "Своя виза, обычный шенген не подходит. Без визы до 3 месяцев только с многократной шенгенской визой, выданной Францией на срок от 6 месяцев.",
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. По Википедии, без неё до 3 месяцев пускают с многократной французской визой на срок от 6 месяцев.",
    "sources": [
     {
      "title": "Википедия, визы для граждан РФ",
      "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Франция"
   },
   {
    "kind": "territory",
@@ -4752,18 +4911,23 @@
    "iso_numeric": "666",
    "atlas_name": "St. Pierre and Miquelon",
    "geo_source": "world-atlas",
-   "category": "visa_consulate",
-   "requirement": "Нужна виза",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
    "stay": null,
-   "explanation": "Своя виза, обычный шенген не подходит. Без визы до 3 месяцев только с многократной шенгенской визой, выданной Францией на срок от 6 месяцев.",
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. По Википедии, без неё до 3 месяцев пускают с многократной французской визой на срок от 6 месяцев.",
    "sources": [
     {
      "title": "Википедия, визы для граждан РФ",
      "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Франция"
   },
   {
    "kind": "territory",
@@ -4772,18 +4936,23 @@
    "iso_numeric": "876",
    "atlas_name": "Wallis and Futuna Is.",
    "geo_source": "world-atlas",
-   "category": "visa_consulate",
-   "requirement": "Нужна виза",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
    "stay": null,
-   "explanation": "Своя виза, обычный шенген не подходит. Без визы до 3 месяцев только с многократной шенгенской визой, выданной Францией на срок от 6 месяцев.",
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. По Википедии, без неё до 3 месяцев пускают с многократной французской визой на срок от 6 месяцев.",
    "sources": [
     {
      "title": "Википедия, визы для граждан РФ",
      "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Франция"
   },
   {
    "kind": "territory",
@@ -4792,10 +4961,10 @@
    "iso_numeric": "533",
    "atlas_name": "Aruba",
    "geo_source": "world-atlas",
-   "category": "visa_consulate",
-   "requirement": "Нужна виза",
+   "category": "visa_strict",
+   "requirement": "Нужна карибская виза Нидерландов",
    "stay": null,
-   "explanation": "До 90 дней без визы, если есть действующая виза Шенгена, Великобритании или Ирландии.",
+   "explanation": "Действуют визовые правила Нидерландов, нужна отдельная карибская виза. До 90 дней без визы, если есть действующая виза Шенгена, Великобритании или Ирландии.",
    "sources": [
     {
      "title": "Википедия, визы для граждан РФ",
@@ -4803,7 +4972,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Нидерланды"
   },
   {
    "kind": "territory",
@@ -4812,10 +4982,10 @@
    "iso_numeric": "531",
    "atlas_name": "Curaçao",
    "geo_source": "world-atlas",
-   "category": "visa_consulate",
-   "requirement": "Нужна виза",
+   "category": "visa_strict",
+   "requirement": "Нужна карибская виза Нидерландов",
    "stay": null,
-   "explanation": "До 90 дней без визы, если есть действующая виза Шенгена, США, Великобритании или Ирландии.",
+   "explanation": "Действуют визовые правила Нидерландов, нужна отдельная карибская виза. До 90 дней без визы, если есть действующая виза Шенгена, США, Великобритании или Ирландии.",
    "sources": [
     {
      "title": "Википедия, визы для граждан РФ",
@@ -4823,7 +4993,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Нидерланды"
   },
   {
    "kind": "territory",
@@ -4832,10 +5003,10 @@
    "iso_numeric": "534",
    "atlas_name": "Sint Maarten",
    "geo_source": "world-atlas",
-   "category": "visa_consulate",
-   "requirement": "Нужна виза",
+   "category": "visa_strict",
+   "requirement": "Нужна карибская виза Нидерландов",
    "stay": null,
-   "explanation": "До 90 дней без визы, если есть действующая виза Шенгена, Великобритании или Ирландии.",
+   "explanation": "Действуют визовые правила Нидерландов, нужна отдельная карибская виза. До 90 дней без визы, если есть действующая виза Шенгена, Великобритании или Ирландии.",
    "sources": [
     {
      "title": "Википедия, визы для граждан РФ",
@@ -4843,7 +5014,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Нидерланды"
   },
   {
    "kind": "territory",
@@ -4863,7 +5035,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Новая Зеландия"
   },
   {
    "kind": "territory",
@@ -4883,7 +5056,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Новая Зеландия"
   },
   {
    "kind": "territory",
@@ -4903,7 +5077,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Великобритания"
   },
   {
    "kind": "territory",
@@ -4923,7 +5098,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Великобритания"
   },
   {
    "kind": "territory",
@@ -4943,7 +5119,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Великобритания"
   },
   {
    "kind": "territory",
@@ -4963,7 +5140,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Великобритания"
   },
   {
    "kind": "territory",
@@ -4983,7 +5161,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Великобритания"
   },
   {
    "kind": "territory",
@@ -5003,7 +5182,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Великобритания"
   },
   {
    "kind": "territory",
@@ -5023,7 +5203,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Великобритания"
   },
   {
    "kind": "territory",
@@ -5043,7 +5224,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Великобритания"
   },
   {
    "kind": "territory",
@@ -5063,7 +5245,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Великобритания"
   },
   {
    "kind": "territory",
@@ -5083,7 +5266,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Великобритания"
   },
   {
    "kind": "territory",
@@ -5103,7 +5287,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Великобритания"
   },
   {
    "kind": "territory",
@@ -5123,7 +5308,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Франция"
   },
   {
    "kind": "territory",
@@ -5143,7 +5329,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Австралия"
   },
   {
    "kind": "territory",
@@ -5163,7 +5350,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Великобритания"
   },
   {
    "kind": "territory",
@@ -5183,7 +5371,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Великобритания"
   },
   {
    "kind": "territory",
@@ -5203,7 +5392,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Великобритания"
   },
   {
    "kind": "territory",
@@ -5223,7 +5413,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Австралия"
   },
   {
    "kind": "territory",
@@ -5243,7 +5434,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Финляндия"
   },
   {
    "kind": "territory",
@@ -5263,7 +5455,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "США"
   },
   {
    "kind": "territory",
@@ -5283,7 +5476,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "США"
   },
   {
    "kind": "territory",
@@ -5303,7 +5497,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "США"
   },
   {
    "kind": "territory",
@@ -5323,7 +5518,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "США"
   },
   {
    "kind": "territory",
@@ -5343,7 +5539,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "США"
   },
   {
    "kind": "territory",
@@ -5363,7 +5560,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Австралия"
   },
   {
    "kind": "territory",
@@ -5410,6 +5608,334 @@
    "checked": "2026-12-28",
    "status": "Правила Украины по сообщению МИД 2014 года, текущую редакцию не сверяли",
    "zone": true
+  },
+  {
+   "kind": "territory",
+   "country": "French Guiana",
+   "name": "Французская Гвиана",
+   "iso_numeric": "254",
+   "atlas_name": "French Guiana",
+   "geo_source": "world-atlas",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. По Википедии, без неё до 3 месяцев пускают с многократной французской визой на срок от 6 месяцев.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Франция",
+   "aliases": [
+    "Гвиана"
+   ]
+  },
+  {
+   "kind": "territory",
+   "country": "Guadeloupe",
+   "name": "Гваделупа",
+   "iso_numeric": "312",
+   "atlas_name": "Guadeloupe",
+   "geo_source": "world-atlas",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. По Википедии, без неё до 3 месяцев пускают с многократной французской визой на срок от 6 месяцев.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Франция"
+  },
+  {
+   "kind": "territory",
+   "country": "Martinique",
+   "name": "Мартиника",
+   "iso_numeric": "474",
+   "atlas_name": "Martinique",
+   "geo_source": "world-atlas",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. По Википедии, без неё до 3 месяцев пускают с многократной французской визой на срок от 6 месяцев.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Франция"
+  },
+  {
+   "kind": "territory",
+   "country": "Mayotte",
+   "name": "Майотта",
+   "iso_numeric": "175",
+   "atlas_name": "Mayotte",
+   "geo_source": "world-atlas",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. По Википедии, без неё до 3 месяцев пускают с многократной французской визой на срок от 6 месяцев.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Франция"
+  },
+  {
+   "kind": "territory",
+   "country": "Réunion",
+   "name": "Реюньон",
+   "iso_numeric": "638",
+   "atlas_name": "Réunion",
+   "geo_source": "world-atlas",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. По Википедии, без неё до 3 месяцев пускают с многократной французской визой на срок от 6 месяцев.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Франция",
+   "aliases": [
+    "Reunion"
+   ]
+  },
+  {
+   "kind": "territory",
+   "country": "Caribbean Netherlands",
+   "name": "Карибские Нидерланды (Бонайре, Саба, Синт-Эстатиус)",
+   "iso_numeric": "535",
+   "atlas_name": "Caribbean Netherlands",
+   "geo_source": "world-atlas",
+   "category": "visa_strict",
+   "requirement": "Нужна карибская виза Нидерландов",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Действуют визовые правила Нидерландов, нужна отдельная карибская виза. До 90 дней без визы, если есть действующая виза Шенгена, Великобритании или Ирландии.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Нидерланды",
+   "aliases": [
+    "Бонэйр",
+    "Бонайре",
+    "Bonaire",
+    "Saba"
+   ]
+  },
+  {
+   "kind": "territory",
+   "country": "Svalbard",
+   "name": "Шпицберген",
+   "iso_numeric": "744",
+   "atlas_name": "Svalbard",
+   "geo_source": "world-atlas",
+   "category": "visa_free",
+   "requirement": "Виза не нужна, но важен маршрут",
+   "requirement_source": null,
+   "stay": "Не ограничен",
+   "explanation": "По Договору о Шпицбергене визу не спрашивают, архипелаг не входит в Шенген. Без визы можно попасть только напрямую, морем из Мурманска, такие рейсы редкие. Самолёты летят через материковую Норвегию: нужен шенген с двумя въездами, а туристов из РФ Норвегия не впускает.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Интерфакс, туризм на Шпицбергене",
+     "url": "https://www.interfax-russia.ru/index.php/tourism/news/arktikugol-planiruet-prinyat-na-shpicbergene-v-2026g-ne-menee-10-tys-turistov"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Норвегия",
+   "aliases": [
+    "Свальбард",
+    "Баренцбург",
+    "Лонгйир"
+   ]
+  },
+  {
+   "kind": "territory",
+   "country": "Jan Mayen",
+   "name": "Ян-Майен",
+   "iso_numeric": null,
+   "atlas_name": "Jan Mayen",
+   "geo_source": "world-atlas",
+   "category": "refused",
+   "requirement": "Нужно специальное разрешение",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Разрешение выдаёт полиция Норвегии, обычных туристических поездок нет.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Норвегия"
+  },
+  {
+   "kind": "territory",
+   "country": "Gibraltar",
+   "name": "Гибралтар",
+   "iso_numeric": "292",
+   "atlas_name": null,
+   "geo_source": null,
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "С 15.07.2026 Гибралтар применяет шенгенские правила краткосрочных поездок. Если он основная цель, визу выдаёт Испания. Виза Великобритании не подходит.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Правительство Гибралтара, визовые правила",
+     "url": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По открытым источникам, с официальным сайтом не сверено",
+   "territory_of": "Великобритания",
+   "point": [
+    -5.35,
+    36.14
+   ]
+  },
+  {
+   "kind": "territory",
+   "country": "Tokelau",
+   "name": "Токелау",
+   "iso_numeric": "772",
+   "atlas_name": null,
+   "geo_source": null,
+   "category": "refused",
+   "requirement": "Нужно разрешение на въезд",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Нужно отдельное разрешение, подробностей в источнике нет.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Новая Зеландия",
+   "point": [
+    -171.83,
+    -9.2
+   ]
+  },
+  {
+   "kind": "territory",
+   "country": "Ascension Island",
+   "name": "Остров Вознесения",
+   "iso_numeric": null,
+   "atlas_name": null,
+   "geo_source": null,
+   "category": "refused",
+   "requirement": "Во въезде отказывают",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "С мая 2015 года визы гражданам РФ не выдают.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Великобритания",
+   "aliases": [
+    "Асеншен"
+   ],
+   "point": [
+    -14.36,
+    -7.95
+   ]
+  },
+  {
+   "kind": "territory",
+   "country": "Tristan da Cunha",
+   "name": "Тристан-да-Кунья",
+   "iso_numeric": null,
+   "atlas_name": null,
+   "geo_source": null,
+   "category": "refused",
+   "requirement": "Нужно специальное разрешение",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Высадка только с разрешения местных властей, сбор 15–30 фунтов.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "territory_of": "Великобритания",
+   "point": [
+    -12.28,
+    -37.11
+   ]
   }
  ]
 }

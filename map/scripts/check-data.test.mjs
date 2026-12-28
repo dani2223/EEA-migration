@@ -59,3 +59,17 @@ test("страны, куда попадают только через Шенге
     assert.equal(get(c).category, get("France").category, c);
   }
 });
+
+test("территории закрашены по стране, которая выдаёт визу", () => {
+  for (const [t, c] of [["Greenland", "Denmark"], ["Faeroe Is.", "Denmark"], ["Fr. Polynesia", "France"], ["Réunion", "France"], ["Aruba", "Netherlands"], ["Gibraltar", "Spain"]]) {
+    assert.equal(get(t).category, get(c).category, t);
+    assert.ok(get(t).territory_of, t);
+  }
+});
+
+test("у каждой записи есть место на карте", () => {
+  const ids = new Set(shapes.map((g) => g.id).filter(Boolean));
+  const names = new Set([...shapes, ...deFacto].map((g) => g.properties.name));
+  const lost = entries.filter((e) => !e.zone && !e.point && !ids.has(e.iso_numeric) && !names.has(e.atlas_name ?? e.country));
+  assert.deepEqual(lost.map((e) => e.country), []);
+});
