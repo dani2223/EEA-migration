@@ -28,7 +28,7 @@ const LEGEND_ORDER = [
   "visa_free",
   "evisa_or_on_arrival",
   "free_movement",
-  "visa_required_conditional",
+  "visa_required_privileges",
   "visa_required",
   "entry_refused",
 ] as const;
@@ -218,7 +218,7 @@ function CountryCard({ sel }: { sel: Selected }) {
   return (
     <article>
       <h2>{sel.name}</h2>
-      <span className="badge" style={{ background: cat.color, color: e.category === "visa_required_conditional" || e.category === "undefined" ? "#1f2937" : "#fff" }}>
+      <span className="badge" style={{ background: cat.color, color: e.category === "visa_required_privileges" || e.category === "undefined" ? "#1f2937" : "#fff" }}>
         {cat.label}
       </span>
       <dl>
@@ -226,8 +226,6 @@ function CountryCard({ sel }: { sel: Selected }) {
         <dd>{e.requirement || "не указано"}</dd>
         <dt>Срок пребывания</dt>
         <dd>{e.stay ?? "не указан в источнике"}</dd>
-        <dt>Программы миграции</dt>
-        <dd className="muted">Уточняется по официальным источникам</dd>
       </dl>
       {e.notes && <p className="notes">{e.notes}</p>}
       {isTerritory && <p className="muted">Территория может быть непризнанной или частично признанной. Цвет отражает визовый режим, а не статус границ.</p>}

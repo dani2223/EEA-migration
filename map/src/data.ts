@@ -9,6 +9,7 @@ export type Category =
   | "evisa_or_on_arrival"
   | "visa_required"
   | "visa_required_conditional"
+  | "visa_required_privileges"
   | "entry_refused"
   | "free_movement"
   | "undefined";
@@ -32,13 +33,14 @@ export interface VisaData {
   territories: VisaEntry[];
 }
 
-// Цвета по плану: зелёный, тёмно-зелёный, жёлтый, красный, тёмно-красный, серый
+// Цвета: зелёный, тёмно-зелёный, тёмно-жёлтый (виза через посольство с льготами), красный (обычная виза), тёмно-красный (въезд запрещён), серый
 export const CATEGORY: Record<Category, { label: string; color: string }> = {
   visa_free: { label: "Безвиз", color: "#22c55e" },
   visa_free_conditional: { label: "Безвиз при условиях", color: "#22c55e" },
   evisa_or_on_arrival: { label: "Электронная виза или виза по прибытии", color: "#22c55e" },
   free_movement: { label: "Свободное передвижение", color: "#15803d" },
-  visa_required_conditional: { label: "Виза нужна при условиях", color: "#facc15" },
+  visa_required_privileges: { label: "Виза нужна, есть льготы для граждан РФ", color: "#ca8a04" },
+  visa_required_conditional: { label: "Виза нужна (стандартные требования)", color: "#ef4444" },
   visa_required: { label: "Виза нужна", color: "#ef4444" },
   entry_refused: { label: "Въезд запрещён", color: "#991b1b" },
   undefined: { label: "Режим не определён в источнике", color: "#cbd5e1" },
