@@ -1,0 +1,1750 @@
+{
+ "_meta": {
+  "citizenship": "RU",
+  "purpose": "tourist, ordinary passport",
+  "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
+  "source_format": "action=raw wikitext, table 'Visa requirements'",
+  "retrieved_at": "2026-12-28",
+  "rows": 193,
+  "note": "Wikipedia rows only; territories table not included; plan's colour mapping is not applied; ISO 3166-1 numeric codes; Russia itself absent from table"
+ },
+ "countries": [
+  {
+   "country": "Afghanistan",
+   "iso_numeric": "004",
+   "atlas_name": "Afghanistan",
+   "category": "visa_required_conditional",
+   "wiki_template": "no2",
+   "requirement": "Visa required / eVisa (conditional)",
+   "stay": "30 days"
+  },
+  {
+   "country": "Albania",
+   "iso_numeric": "008",
+   "atlas_name": "Albania",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "90 days"
+  },
+  {
+   "country": "Algeria",
+   "iso_numeric": "012",
+   "atlas_name": "Algeria",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Andorra",
+   "iso_numeric": "020",
+   "atlas_name": "Andorra",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Angola",
+   "iso_numeric": "024",
+   "atlas_name": "Angola",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "30 days"
+  },
+  {
+   "country": "Antigua and Barbuda",
+   "iso_numeric": "028",
+   "atlas_name": "Antigua and Barb.",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "6 months"
+  },
+  {
+   "country": "Argentina",
+   "iso_numeric": "032",
+   "atlas_name": "Argentina",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "3 months"
+  },
+  {
+   "country": "Armenia",
+   "iso_numeric": "051",
+   "atlas_name": "Armenia",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "180 days"
+  },
+  {
+   "country": "Australia",
+   "iso_numeric": "036",
+   "atlas_name": "Australia",
+   "category": "visa_required_conditional",
+   "wiki_template": "no2",
+   "requirement": "Online Visa required",
+   "stay": null
+  },
+  {
+   "country": "Austria",
+   "iso_numeric": "040",
+   "atlas_name": "Austria",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Azerbaijan",
+   "iso_numeric": "031",
+   "atlas_name": "Azerbaijan",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Bahamas",
+   "iso_numeric": "044",
+   "atlas_name": "Bahamas",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "3 months"
+  },
+  {
+   "country": "Bahrain",
+   "iso_numeric": "048",
+   "atlas_name": "Bahrain",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "Optional",
+   "requirement": "eVisa / Visa on arrival",
+   "stay": "14 days /<br /> 1 month"
+  },
+  {
+   "country": "Bangladesh",
+   "iso_numeric": "050",
+   "atlas_name": "Bangladesh",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "Visa on arrival",
+   "stay": "30 days"
+  },
+  {
+   "country": "Barbados",
+   "iso_numeric": "052",
+   "atlas_name": "Barbados",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "28 days"
+  },
+  {
+   "country": "Belarus",
+   "iso_numeric": "112",
+   "atlas_name": "Belarus",
+   "category": "free_movement",
+   "wiki_template": "free",
+   "requirement": "Freedom of movement",
+   "stay": "Unlimited stay"
+  },
+  {
+   "country": "Belgium",
+   "iso_numeric": "056",
+   "atlas_name": "Belgium",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Belize",
+   "iso_numeric": "084",
+   "atlas_name": "Belize",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Benin",
+   "iso_numeric": "204",
+   "atlas_name": "Benin",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "30 days"
+  },
+  {
+   "country": "Bhutan",
+   "iso_numeric": "064",
+   "atlas_name": "Bhutan",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "90 days"
+  },
+  {
+   "country": "Bolivia",
+   "iso_numeric": "068",
+   "atlas_name": "Bolivia",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Bosnia and Herzegovina",
+   "iso_numeric": "070",
+   "atlas_name": "Bosnia and Herz.",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "30 days"
+  },
+  {
+   "country": "Botswana",
+   "iso_numeric": "072",
+   "atlas_name": "Botswana",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Brazil",
+   "iso_numeric": "076",
+   "atlas_name": "Brazil",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Brunei",
+   "iso_numeric": "096",
+   "atlas_name": "Brunei",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "14 days"
+  },
+  {
+   "country": "Bulgaria",
+   "iso_numeric": "100",
+   "atlas_name": "Bulgaria",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Burkina Faso",
+   "iso_numeric": "854",
+   "atlas_name": "Burkina Faso",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": null
+  },
+  {
+   "country": "Burundi",
+   "iso_numeric": "108",
+   "atlas_name": "Burundi",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "Optional",
+   "requirement": "Online Visa / Visa on arrival",
+   "stay": "1 month"
+  },
+  {
+   "country": "Cambodia",
+   "iso_numeric": "116",
+   "atlas_name": "Cambodia",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "Optional",
+   "requirement": "eVisa / Visa on arrival",
+   "stay": "30 days"
+  },
+  {
+   "country": "Cape Verde",
+   "iso_numeric": "132",
+   "atlas_name": "Cabo Verde",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "60 days"
+  },
+  {
+   "country": "Cameroon",
+   "iso_numeric": "120",
+   "atlas_name": "Cameroon",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": null
+  },
+  {
+   "country": "Canada",
+   "iso_numeric": "124",
+   "atlas_name": "Canada",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Central African Republic",
+   "iso_numeric": "140",
+   "atlas_name": "Central African Rep.",
+   "category": "visa_required_conditional",
+   "wiki_template": "no2",
+   "requirement": "Visa required / eVisa (conditional)",
+   "stay": null
+  },
+  {
+   "country": "Chad",
+   "iso_numeric": "148",
+   "atlas_name": "Chad",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": null
+  },
+  {
+   "country": "Chile",
+   "iso_numeric": "152",
+   "atlas_name": "Chile",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "China",
+   "iso_numeric": "156",
+   "atlas_name": "China",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "30 days"
+  },
+  {
+   "country": "Colombia",
+   "iso_numeric": "170",
+   "atlas_name": "Colombia",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Comoros",
+   "iso_numeric": "174",
+   "atlas_name": "Comoros",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "Visa on arrival",
+   "stay": "45 days"
+  },
+  {
+   "country": "Republic of the Congo",
+   "iso_numeric": "178",
+   "atlas_name": "Congo",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": null
+  },
+  {
+   "country": "Democratic Republic of the Congo",
+   "iso_numeric": "180",
+   "atlas_name": "Dem. Rep. Congo",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "7 days"
+  },
+  {
+   "country": "Costa Rica",
+   "iso_numeric": "188",
+   "atlas_name": "Costa Rica",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Côte d'Ivoire",
+   "iso_numeric": "384",
+   "atlas_name": "Côte d'Ivoire",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "3 months"
+  },
+  {
+   "country": "Croatia",
+   "iso_numeric": "191",
+   "atlas_name": "Croatia",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Cuba",
+   "iso_numeric": "192",
+   "atlas_name": "Cuba",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Cyprus",
+   "iso_numeric": "196",
+   "atlas_name": "Cyprus",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Czech Republic",
+   "iso_numeric": "203",
+   "atlas_name": "Czechia",
+   "category": "entry_refused",
+   "wiki_template": "BLACK",
+   "requirement": "Admission refused",
+   "stay": null
+  },
+  {
+   "country": "Denmark",
+   "iso_numeric": "208",
+   "atlas_name": "Denmark",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Djibouti",
+   "iso_numeric": "262",
+   "atlas_name": "Djibouti",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "90 days"
+  },
+  {
+   "country": "Dominica",
+   "iso_numeric": "212",
+   "atlas_name": "Dominica",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Dominican Republic",
+   "iso_numeric": "214",
+   "atlas_name": "Dominican Rep.",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "60 days"
+  },
+  {
+   "country": "Ecuador",
+   "iso_numeric": "218",
+   "atlas_name": "Ecuador",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Egypt",
+   "iso_numeric": "818",
+   "atlas_name": "Egypt",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "Optional",
+   "requirement": "eVisa / Visa on arrival",
+   "stay": "30 days"
+  },
+  {
+   "country": "El Salvador",
+   "iso_numeric": "222",
+   "atlas_name": "El Salvador",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "180 days"
+  },
+  {
+   "country": "Equatorial Guinea",
+   "iso_numeric": "226",
+   "atlas_name": "Eq. Guinea",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": null
+  },
+  {
+   "country": "Eritrea",
+   "iso_numeric": "232",
+   "atlas_name": "Eritrea",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Estonia",
+   "iso_numeric": "233",
+   "atlas_name": "Estonia",
+   "category": "entry_refused",
+   "wiki_template": "BLACK",
+   "requirement": "Admission refused",
+   "stay": null
+  },
+  {
+   "country": "Eswatini",
+   "iso_numeric": "748",
+   "atlas_name": "eSwatini",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "30 days"
+  },
+  {
+   "country": "Ethiopia",
+   "iso_numeric": "231",
+   "atlas_name": "Ethiopia",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "Optional",
+   "requirement": "eVisa / Visa on arrival",
+   "stay": "90 days"
+  },
+  {
+   "country": "Fiji",
+   "iso_numeric": "242",
+   "atlas_name": "Fiji",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "4 months"
+  },
+  {
+   "country": "Finland",
+   "iso_numeric": "246",
+   "atlas_name": "Finland",
+   "category": "entry_refused",
+   "wiki_template": "BLACK",
+   "requirement": "Admission refused",
+   "stay": null
+  },
+  {
+   "country": "France",
+   "iso_numeric": "250",
+   "atlas_name": "France",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Gabon",
+   "iso_numeric": "266",
+   "atlas_name": "Gabon",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "90 days"
+  },
+  {
+   "country": "Gambia",
+   "iso_numeric": "270",
+   "atlas_name": "Gambia",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Georgia",
+   "iso_numeric": "268",
+   "atlas_name": "Georgia",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "1 year"
+  },
+  {
+   "country": "Germany",
+   "iso_numeric": "276",
+   "atlas_name": "Germany",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Ghana",
+   "iso_numeric": "288",
+   "atlas_name": "Ghana",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": null
+  },
+  {
+   "country": "Greece",
+   "iso_numeric": "300",
+   "atlas_name": "Greece",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Grenada",
+   "iso_numeric": "308",
+   "atlas_name": "Grenada",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "3 months"
+  },
+  {
+   "country": "Guatemala",
+   "iso_numeric": "320",
+   "atlas_name": "Guatemala",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Guinea",
+   "iso_numeric": "324",
+   "atlas_name": "Guinea",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "90 days"
+  },
+  {
+   "country": "Guinea-Bissau",
+   "iso_numeric": "624",
+   "atlas_name": "Guinea-Bissau",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "Visa on arrival",
+   "stay": "90 days"
+  },
+  {
+   "country": "Guyana",
+   "iso_numeric": "328",
+   "atlas_name": "Guyana",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Haiti",
+   "iso_numeric": "332",
+   "atlas_name": "Haiti",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "3 months"
+  },
+  {
+   "country": "Honduras",
+   "iso_numeric": "340",
+   "atlas_name": "Honduras",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "3 months"
+  },
+  {
+   "country": "Hungary",
+   "iso_numeric": "348",
+   "atlas_name": "Hungary",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Iceland",
+   "iso_numeric": "352",
+   "atlas_name": "Iceland",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "India",
+   "iso_numeric": "356",
+   "atlas_name": "India",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "30 days"
+  },
+  {
+   "country": "Indonesia",
+   "iso_numeric": "360",
+   "atlas_name": "Indonesia",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "Optional",
+   "requirement": "e-VOA / Visa on arrival",
+   "stay": "30 days"
+  },
+  {
+   "country": "Iran",
+   "iso_numeric": "364",
+   "atlas_name": "Iran",
+   "category": "visa_free_conditional",
+   "wiki_template": "yes",
+   "requirement": "Visa not required (conditional) / eVisa",
+   "stay": "15 days / 30 days"
+  },
+  {
+   "country": "Iraq",
+   "iso_numeric": "368",
+   "atlas_name": "Iraq",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "30 days"
+  },
+  {
+   "country": "Ireland",
+   "iso_numeric": "372",
+   "atlas_name": "Ireland",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Israel",
+   "iso_numeric": "376",
+   "atlas_name": "Israel",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "Electronic Travel Authorization",
+   "stay": "90 days"
+  },
+  {
+   "country": "Italy",
+   "iso_numeric": "380",
+   "atlas_name": "Italy",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Jamaica",
+   "iso_numeric": "388",
+   "atlas_name": "Jamaica",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Japan",
+   "iso_numeric": "392",
+   "atlas_name": "Japan",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Jordan",
+   "iso_numeric": "400",
+   "atlas_name": "Jordan",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Kazakhstan",
+   "iso_numeric": "398",
+   "atlas_name": "Kazakhstan",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Kenya",
+   "iso_numeric": "404",
+   "atlas_name": "Kenya",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "Electronic Travel Authorisation",
+   "stay": "90 days"
+  },
+  {
+   "country": "Kiribati",
+   "iso_numeric": "296",
+   "atlas_name": "Kiribati",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "North Korea",
+   "iso_numeric": "408",
+   "atlas_name": "North Korea",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "South Korea",
+   "iso_numeric": "410",
+   "atlas_name": "South Korea",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "Yes",
+   "requirement": "Electronic Travel Authorization",
+   "stay": "60 days"
+  },
+  {
+   "country": "Kuwait",
+   "iso_numeric": "414",
+   "atlas_name": "Kuwait",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "Optional",
+   "requirement": "eVisa / Visa on arrival",
+   "stay": null
+  },
+  {
+   "country": "Kyrgyzstan",
+   "iso_numeric": "417",
+   "atlas_name": "Kyrgyzstan",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Laos",
+   "iso_numeric": "418",
+   "atlas_name": "Laos",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "30 days"
+  },
+  {
+   "country": "Latvia",
+   "iso_numeric": "428",
+   "atlas_name": "Latvia",
+   "category": "entry_refused",
+   "wiki_template": "BLACK",
+   "requirement": "Admission refused",
+   "stay": null
+  },
+  {
+   "country": "Lebanon",
+   "iso_numeric": "422",
+   "atlas_name": "Lebanon",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "Free visa on arrival",
+   "stay": "1 month"
+  },
+  {
+   "country": "Lesotho",
+   "iso_numeric": "426",
+   "atlas_name": "Lesotho",
+   "category": "visa_required_conditional",
+   "wiki_template": "no2",
+   "requirement": "Visa required / Online Visa",
+   "stay": null
+  },
+  {
+   "country": "Liberia",
+   "iso_numeric": "430",
+   "atlas_name": "Liberia",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "e-VOA",
+   "stay": "3 months"
+  },
+  {
+   "country": "Libya",
+   "iso_numeric": "434",
+   "atlas_name": "Libya",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": null
+  },
+  {
+   "country": "Liechtenstein",
+   "iso_numeric": "438",
+   "atlas_name": "Liechtenstein",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Lithuania",
+   "iso_numeric": "440",
+   "atlas_name": "Lithuania",
+   "category": "entry_refused",
+   "wiki_template": "BLACK",
+   "requirement": "Admission refused",
+   "stay": null
+  },
+  {
+   "country": "Luxembourg",
+   "iso_numeric": "442",
+   "atlas_name": "Luxembourg",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Madagascar",
+   "iso_numeric": "450",
+   "atlas_name": "Madagascar",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "Optional",
+   "requirement": "eVisa / Visa on arrival",
+   "stay": "90 days"
+  },
+  {
+   "country": "Malawi",
+   "iso_numeric": "454",
+   "atlas_name": "Malawi",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "90 days"
+  },
+  {
+   "country": "Malaysia",
+   "iso_numeric": "458",
+   "atlas_name": "Malaysia",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "1 month"
+  },
+  {
+   "country": "Maldives",
+   "iso_numeric": "462",
+   "atlas_name": "Maldives",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Mali",
+   "iso_numeric": "466",
+   "atlas_name": "Mali",
+   "category": "visa_required_conditional",
+   "wiki_template": "no2",
+   "requirement": "Visa required / Online visa",
+   "stay": null
+  },
+  {
+   "country": "Malta",
+   "iso_numeric": "470",
+   "atlas_name": "Malta",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Marshall Islands",
+   "iso_numeric": "584",
+   "atlas_name": "Marshall Is.",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "Visa on arrival",
+   "stay": "90 days"
+  },
+  {
+   "country": "Mauritania",
+   "iso_numeric": "478",
+   "atlas_name": "Mauritania",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "30 days"
+  },
+  {
+   "country": "Mauritius",
+   "iso_numeric": "480",
+   "atlas_name": "Mauritius",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Mexico",
+   "iso_numeric": "484",
+   "atlas_name": "Mexico",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "Electronic Authorization (SAE)",
+   "stay": "180 days"
+  },
+  {
+   "country": "Micronesia",
+   "iso_numeric": "583",
+   "atlas_name": "Micronesia",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "30 days"
+  },
+  {
+   "country": "Moldova",
+   "iso_numeric": "498",
+   "atlas_name": "Moldova",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Monaco",
+   "iso_numeric": "492",
+   "atlas_name": "Monaco",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Mongolia",
+   "iso_numeric": "496",
+   "atlas_name": "Mongolia",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "30 days"
+  },
+  {
+   "country": "Montenegro",
+   "iso_numeric": "499",
+   "atlas_name": "Montenegro",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Morocco",
+   "iso_numeric": "504",
+   "atlas_name": "Morocco",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "3 months"
+  },
+  {
+   "country": "Mozambique",
+   "iso_numeric": "508",
+   "atlas_name": "Mozambique",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "Electronic Travel Authorization",
+   "stay": "30 days"
+  },
+  {
+   "country": "Myanmar",
+   "iso_numeric": "104",
+   "atlas_name": "Myanmar",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "30 days"
+  },
+  {
+   "country": "Namibia",
+   "iso_numeric": "516",
+   "atlas_name": "Namibia",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Nauru",
+   "iso_numeric": "520",
+   "atlas_name": "Nauru",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "14 days"
+  },
+  {
+   "country": "Nepal",
+   "iso_numeric": "524",
+   "atlas_name": "Nepal",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "Optional",
+   "requirement": "Online Visa / Visa on arrival",
+   "stay": "90 days"
+  },
+  {
+   "country": "Netherlands",
+   "iso_numeric": "528",
+   "atlas_name": "Netherlands",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "New Zealand",
+   "iso_numeric": "554",
+   "atlas_name": "New Zealand",
+   "category": "visa_required_conditional",
+   "wiki_template": "no2",
+   "requirement": "Online Visa required",
+   "stay": null
+  },
+  {
+   "country": "Nicaragua",
+   "iso_numeric": "558",
+   "atlas_name": "Nicaragua",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Niger",
+   "iso_numeric": "562",
+   "atlas_name": "Niger",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Nigeria",
+   "iso_numeric": "566",
+   "atlas_name": "Nigeria",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "30 days"
+  },
+  {
+   "country": "North Macedonia",
+   "iso_numeric": "807",
+   "atlas_name": "Macedonia",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Norway",
+   "iso_numeric": "578",
+   "atlas_name": "Norway",
+   "category": "entry_refused",
+   "wiki_template": "BLACK",
+   "requirement": "Admission refused except for Schengen Residents",
+   "stay": "90 days"
+  },
+  {
+   "country": "Oman",
+   "iso_numeric": "512",
+   "atlas_name": "Oman",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "30 days"
+  },
+  {
+   "country": "Pakistan",
+   "iso_numeric": "586",
+   "atlas_name": "Pakistan",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "3 months"
+  },
+  {
+   "country": "Palau",
+   "iso_numeric": "585",
+   "atlas_name": "Palau",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "30 days"
+  },
+  {
+   "country": "Panama",
+   "iso_numeric": "591",
+   "atlas_name": "Panama",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Papua New Guinea",
+   "iso_numeric": "598",
+   "atlas_name": "Papua New Guinea",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "30 days"
+  },
+  {
+   "country": "Paraguay",
+   "iso_numeric": "600",
+   "atlas_name": "Paraguay",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Peru",
+   "iso_numeric": "604",
+   "atlas_name": "Peru",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "183 days"
+  },
+  {
+   "country": "Philippines",
+   "iso_numeric": "608",
+   "atlas_name": "Philippines",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "30 days"
+  },
+  {
+   "country": "Poland",
+   "iso_numeric": "616",
+   "atlas_name": "Poland",
+   "category": "entry_refused",
+   "wiki_template": "BLACK",
+   "requirement": "Admission refused",
+   "stay": null
+  },
+  {
+   "country": "Portugal",
+   "iso_numeric": "620",
+   "atlas_name": "Portugal",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Qatar",
+   "iso_numeric": "634",
+   "atlas_name": "Qatar",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Romania",
+   "iso_numeric": "642",
+   "atlas_name": "Romania",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Rwanda",
+   "iso_numeric": "646",
+   "atlas_name": "Rwanda",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "Optional",
+   "requirement": "eVisa / Visa on arrival",
+   "stay": "30 days"
+  },
+  {
+   "country": "Saint Kitts and Nevis",
+   "iso_numeric": "659",
+   "atlas_name": "St. Kitts and Nevis",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "Electronic Travel Authorisation",
+   "stay": "90 days"
+  },
+  {
+   "country": "Saint Lucia",
+   "iso_numeric": "662",
+   "atlas_name": "Saint Lucia",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "6 weeks"
+  },
+  {
+   "country": "Saint Vincent and the Grenadines",
+   "iso_numeric": "670",
+   "atlas_name": "St. Vin. and Gren.",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "3 months"
+  },
+  {
+   "country": "Samoa",
+   "iso_numeric": "882",
+   "atlas_name": "Samoa",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "60 days"
+  },
+  {
+   "country": "San Marino",
+   "iso_numeric": "674",
+   "atlas_name": "San Marino",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "São Tomé and Príncipe",
+   "iso_numeric": "678",
+   "atlas_name": "São Tomé and Principe",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "15 days"
+  },
+  {
+   "country": "Saudi Arabia",
+   "iso_numeric": "682",
+   "atlas_name": "Saudi Arabia",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Senegal",
+   "iso_numeric": "686",
+   "atlas_name": "Senegal",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "Visa on arrival",
+   "stay": "1 month"
+  },
+  {
+   "country": "Serbia",
+   "iso_numeric": "688",
+   "atlas_name": "Serbia",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "30 days"
+  },
+  {
+   "country": "Seychelles",
+   "iso_numeric": "690",
+   "atlas_name": "Seychelles",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "Electronic Border System",
+   "stay": "3 months"
+  },
+  {
+   "country": "Sierra Leone",
+   "iso_numeric": "694",
+   "atlas_name": "Sierra Leone",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "Optional",
+   "requirement": "eVisa / Visa on arrival",
+   "stay": "3 months / 30 days"
+  },
+  {
+   "country": "Singapore",
+   "iso_numeric": "702",
+   "atlas_name": "Singapore",
+   "category": "visa_required_conditional",
+   "wiki_template": "no2",
+   "requirement": "Visa required / Online Visa",
+   "stay": null
+  },
+  {
+   "country": "Slovakia",
+   "iso_numeric": "703",
+   "atlas_name": "Slovakia",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Slovenia",
+   "iso_numeric": "705",
+   "atlas_name": "Slovenia",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Solomon Islands",
+   "iso_numeric": "090",
+   "atlas_name": "Solomon Is.",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": null
+  },
+  {
+   "country": "Somalia",
+   "iso_numeric": "706",
+   "atlas_name": "Somalia",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "30 days"
+  },
+  {
+   "country": "South Africa",
+   "iso_numeric": "710",
+   "atlas_name": "South Africa",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "South Sudan",
+   "iso_numeric": "728",
+   "atlas_name": "S. Sudan",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "30 days"
+  },
+  {
+   "country": "Spain",
+   "iso_numeric": "724",
+   "atlas_name": "Spain",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Sri Lanka",
+   "iso_numeric": "144",
+   "atlas_name": "Sri Lanka",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "ETA / Visa on arrival",
+   "stay": "30 days"
+  },
+  {
+   "country": "Sudan",
+   "iso_numeric": "729",
+   "atlas_name": "Sudan",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Suriname",
+   "iso_numeric": "740",
+   "atlas_name": "Suriname",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Sweden",
+   "iso_numeric": "752",
+   "atlas_name": "Sweden",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Switzerland",
+   "iso_numeric": "756",
+   "atlas_name": "Switzerland",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Syria",
+   "iso_numeric": "760",
+   "atlas_name": "Syria",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "Visa on arrival",
+   "stay": "15 days"
+  },
+  {
+   "country": "Tajikistan",
+   "iso_numeric": "762",
+   "atlas_name": "Tajikistan",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "Unlimited"
+  },
+  {
+   "country": "Tanzania",
+   "iso_numeric": "834",
+   "atlas_name": "Tanzania",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "Optional",
+   "requirement": "eVisa / Visa on arrival",
+   "stay": "90 days"
+  },
+  {
+   "country": "Thailand",
+   "iso_numeric": "764",
+   "atlas_name": "Thailand",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "30 days"
+  },
+  {
+   "country": "Timor-Leste",
+   "iso_numeric": "626",
+   "atlas_name": "Timor-Leste",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "Visa on arrival",
+   "stay": "30 days"
+  },
+  {
+   "country": "Togo",
+   "iso_numeric": "768",
+   "atlas_name": "Togo",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "15 days"
+  },
+  {
+   "country": "Tonga",
+   "iso_numeric": "776",
+   "atlas_name": "Tonga",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "Free visa on arrival",
+   "stay": "31 days"
+  },
+  {
+   "country": "Trinidad and Tobago",
+   "iso_numeric": "780",
+   "atlas_name": "Trinidad and Tobago",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Tunisia",
+   "iso_numeric": "788",
+   "atlas_name": "Tunisia",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "3 months"
+  },
+  {
+   "country": "Turkey",
+   "iso_numeric": "792",
+   "atlas_name": "Turkey",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "60 days"
+  },
+  {
+   "country": "Turkmenistan",
+   "iso_numeric": "795",
+   "atlas_name": "Turkmenistan",
+   "category": "visa_required_conditional",
+   "wiki_template": "no2",
+   "requirement": "Visa required / eVisa (conditional)",
+   "stay": null
+  },
+  {
+   "country": "Tuvalu",
+   "iso_numeric": "798",
+   "atlas_name": null,
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes",
+   "requirement": "Visa on arrival",
+   "stay": "1 month"
+  },
+  {
+   "country": "Uganda",
+   "iso_numeric": "800",
+   "atlas_name": "Uganda",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "yes2",
+   "requirement": "eVisa",
+   "stay": "3 months"
+  },
+  {
+   "country": "Ukraine",
+   "iso_numeric": "804",
+   "atlas_name": "Ukraine",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "United Arab Emirates",
+   "iso_numeric": "784",
+   "atlas_name": "United Arab Emirates",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "United Kingdom",
+   "iso_numeric": "826",
+   "atlas_name": "United Kingdom",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "United States",
+   "iso_numeric": "840",
+   "atlas_name": "United States of America",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Uruguay",
+   "iso_numeric": "858",
+   "atlas_name": "Uruguay",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "3 months"
+  },
+  {
+   "country": "Uzbekistan",
+   "iso_numeric": "860",
+   "atlas_name": "Uzbekistan",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "Unlimited"
+  },
+  {
+   "country": "Vanuatu",
+   "iso_numeric": "548",
+   "atlas_name": "Vanuatu",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "120 days"
+  },
+  {
+   "country": "Vatican City",
+   "iso_numeric": "336",
+   "atlas_name": "Vatican",
+   "category": "visa_required",
+   "wiki_template": "no",
+   "requirement": "Visa required",
+   "stay": null
+  },
+  {
+   "country": "Venezuela",
+   "iso_numeric": "862",
+   "atlas_name": "Venezuela",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "90 days"
+  },
+  {
+   "country": "Vietnam",
+   "iso_numeric": "704",
+   "atlas_name": "Vietnam",
+   "category": "visa_free",
+   "wiki_template": "yes",
+   "requirement": "Visa not required",
+   "stay": "45 days"
+  },
+  {
+   "country": "Yemen",
+   "iso_numeric": "887",
+   "atlas_name": "Yemen",
+   "category": "visa_required_conditional",
+   "wiki_template": "no2",
+   "requirement": "Visa required / eVisa (conditional)",
+   "stay": null
+  },
+  {
+   "country": "Zambia",
+   "iso_numeric": "894",
+   "atlas_name": "Zambia",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "Optional",
+   "requirement": "eVisa / Visa on arrival",
+   "stay": "90 days"
+  },
+  {
+   "country": "Zimbabwe",
+   "iso_numeric": "716",
+   "atlas_name": "Zimbabwe",
+   "category": "evisa_or_on_arrival",
+   "wiki_template": "Optional",
+   "requirement": "eVisa / Visa on arrival",
+   "stay": "1 month"
+  }
+ ]
+}
