@@ -6,8 +6,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ComposableMap, Geographies, Geography, Marker, ZoomableGroup } from "react-simple-maps";
 import {
   ANTARCTICA_ID,
-  RUSSIA_COLOR,
-  RUSSIA_ID,
+  ZONE_COLOR,
+  ZONE_NAME,
   buildLookup,
   ruDate,
   search,
@@ -21,17 +21,18 @@ const CAPTION = "Карта показывает визовые правила, 
 const DISPUTED_COLOR = "#cbd5e1";
 const HOME: View = { center: [10, 12], zoom: 1 };
 const MAX_ZOOM = 40;
-// Контура Тувалу в world-atlas нет
-const NO_SHAPE: Record<string, [number, number]> = { "798": [179.2, -8.52] };
-
-const stripes = (color: string) =>
-  `repeating-linear-gradient(135deg, ${color} 0 2px, ${DISPUTED_COLOR} 2px 5px)`;
+// У Тувалу нет контура в world-atlas, Украина и Крым входят в чёрную зону
+const NO_SHAPE: Record<string, View> = {
+  Tuvalu: { center: [179.2, -8.52], zoom: 8 },
+  Ukraine: { center: [31.2, 49], zoom: 5 },
+  Crimea: { center: [34.2, 45.3], zoom: 8 },
+};
 
 interface View {
   center: [number, number];
   zoom: number;
 }
-type Selected = VisaEntry | "russia" | null;
+type Selected = VisaEntry | "zone" | null;
 
 // Крупнейший полигон, чтобы Франция не центрировалась по Гвиане
 function viewOf(geo: Feature<Geometry>): View {
@@ -91,11 +92,11 @@ export default function VisaMap() {
   };
   const find = (e: VisaEntry) => {
     const shape = shapes.current.get(e);
-    const point = NO_SHAPE[e.iso_numeric ?? ""];
-    const next = shape ? viewOf(shape) : point ? { center: point, zoom: 8 } : HOME;
+    const point = NO_SHAPE[e.country];
+    const next = shape ? viewOf(shape) : (point ?? HOME);
     setSelected(e);
     setView(next);
-    setPin(next.zoom >= 8 ? next.center : null);
+    setPin(point || next.zoom >= 8 ? next.center : null);
     setQuery("");
   };
   const zoomBy = (k: number) =>
@@ -107,21 +108,21 @@ export default function VisaMap() {
         geographies
           .filter((geo) => String(geo.id) !== ANTARCTICA_ID)
           .map((geo) => {
-            const isRussia = String(geo.id) === RUSSIA_ID;
-            const entry = isRussia ? null : lookup(geo);
+            const isZone = geo.properties?.name === ZONE_NAME;
+            const entry = isZone ? null : lookup(geo);
             // У Австралии с одним кодом два контура, оставляем больший
             if (entry) {
               const known = shapes.current.get(entry);
               if (!known || geoArea(geo) > geoArea(known)) shapes.current.set(entry, geo);
             }
-            const target: Selected = isRussia ? "russia" : entry;
-            const name = isRussia ? "Россия" : (entry?.name ?? geo.properties?.name ?? "");
+            const target: Selected = isZone ? "zone" : entry;
+            const name = isZone ? "Россия и Украина" : (entry?.name ?? geo.properties?.name ?? "");
             const active = target !== null && target === selected;
             return (
               <Geography
                 key={geo.rsmKey}
                 geography={geo}
-                fill={isRussia ? RUSSIA_COLOR : entry?.disputed ? "url(#disputed)" : cats[entry?.category ?? "none"].color}
+                fill={isZone ? ZONE_COLOR : cats[entry?.category ?? "none"].color}
                 className={active ? "country active" : "country"}
                 role="button"
                 aria-label={name}
@@ -167,7 +168,7 @@ export default function VisaMap() {
               {matches.map((e) => (
                 <li key={e.country}>
                   <button type="button" onClick={() => find(e)}>
-                    <span className="swatch" style={{ background: e.disputed ? stripes(cats[e.category].color) : cats[e.category].color }} />
+                    <span className="swatch" style={{ background: e.zone ? ZONE_COLOR : cats[e.category].color }} />
                     {e.name}
                   </button>
                 </li>
@@ -207,23 +208,11 @@ export default function VisaMap() {
                 ]}
                 onMoveEnd={(p) => p.coordinates && p.zoom && setView({ center: p.coordinates, zoom: p.zoom })}
               >
-                <defs>
-                  {/* Делим на масштаб, чтобы полоски не росли при приближении */}
-                  <pattern
-                    id="disputed"
-                    width={5}
-                    height={5}
-                    patternUnits="userSpaceOnUse"
-                    patternTransform={`rotate(45) scale(${1 / view.zoom})`}
-                  >
-                    <rect width={5} height={5} fill={DISPUTED_COLOR} />
-                    <rect width={1.7} height={5} fill={cats.visa_free.color} />
-                  </pattern>
-                </defs>
                 {shapesOf("data/geo/countries-50m.json")}
                 {shapesOf("data/geo/de-facto-osm.geojson")}
                 {pin && (
                   <Marker coordinates={pin}>
+                    <circle r={14 / view.zoom} className="pin halo" />
                     <circle r={14 / view.zoom} className="pin" />
                   </Marker>
                 )}
@@ -245,8 +234,8 @@ export default function VisaMap() {
               </li>
             ))}
             <li>
-              <span className="swatch" style={{ background: stripes(cats.visa_free.color) }} />
-              Спорная территория, полоски: режим на деле
+              <span className="swatch" style={{ background: ZONE_COLOR }} />
+              Россия и Украина: зона войны, границы не показаны
             </li>
           </ul>
           <p className="caption">{CAPTION}</p>
@@ -256,11 +245,21 @@ export default function VisaMap() {
           {selected ? (
             <>
               <button type="button" className="close" onClick={close} aria-label="Закрыть">×</button>
-              {selected === "russia" ? (
-                <>
-                  <h2>Россия</h2>
-                  <p>Страна вашего гражданства, виза не нужна.</p>
-                </>
+              {selected === "zone" ? (
+                <article>
+                  <h2>Россия и Украина</h2>
+                  <span className="badge" style={{ background: ZONE_COLOR, color: "#fff" }}>
+                    Зона войны, границы не показаны
+                  </span>
+                  <p>Россия: страна вашего гражданства, виза не нужна.</p>
+                  {data.entries
+                    .filter((e) => e.zone)
+                    .map((e) => (
+                      <p key={e.country}>
+                        <button type="button" className="link" onClick={() => find(e)}>{e.name}</button>: {e.requirement[0].toLowerCase() + e.requirement.slice(1)}
+                      </p>
+                    ))}
+                </article>
               ) : (
                 <CountryCard entry={selected} category={cats[selected.category]} />
               )}

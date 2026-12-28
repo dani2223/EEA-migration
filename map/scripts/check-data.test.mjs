@@ -25,17 +25,19 @@ test("коды и имена не повторяются", () => {
   assert.equal(new Set(entries.map((e) => e.name)).size, entries.length);
 });
 
-test("у каждого контура, кроме России и Антарктиды, есть запись", () => {
+test("у каждого контура, кроме чёрной зоны и Антарктиды, есть запись", () => {
   const codes = new Set(entries.map((e) => e.iso_numeric));
   const atlas = new Set(entries.map((e) => e.atlas_name));
-  const lost = shapes.filter((g) => !["643", "010"].includes(g.id) && !codes.has(g.id) && !atlas.has(g.properties.name));
+  const lost = shapes.filter((g) => g.id !== "010" && g.properties.name !== "Russia and Ukraine" && !codes.has(g.id) && !atlas.has(g.properties.name));
   assert.deepEqual(lost.map((g) => g.properties.name), []);
   for (const f of deFacto) assert.ok(get(f.properties.name), f.properties.name);
 });
 
-test("Крым отделён от контура России и отмечен спорным", () => {
-  assert.equal(shapes.filter((g) => g.properties.name === "Crimea").length, 1);
-  assert.equal(get("Crimea").disputed, true);
+test("Россия, Украина и Крым входят в один контур", () => {
+  const names = shapes.map((g) => g.properties.name);
+  assert.ok(names.includes("Russia and Ukraine"));
+  for (const n of ["Russia", "Ukraine", "Crimea"]) assert.ok(!names.includes(n), n);
+  assert.deepEqual(entries.filter((e) => e.zone).map((e) => e.country), ["Ukraine", "Crimea"]);
 });
 
 test("красный и тёмно-красный всегда объяснены", () => {

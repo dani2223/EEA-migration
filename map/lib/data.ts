@@ -21,8 +21,9 @@ export interface VisaEntry {
   atlas_name: string | null;
   geo_source: string | null;
   category: Category;
-  /** Спорная территория: на карте серая в полоску цвета фактического режима */
   disputed?: boolean;
+  /** Входит в чёрную зону без своего контура */
+  zone?: boolean;
   requirement: string;
   stay: string | null;
   explanation: string | null;
@@ -40,8 +41,9 @@ export interface VisaData {
   entries: VisaEntry[];
 }
 
-export const RUSSIA_ID = "643";
-export const RUSSIA_COLOR = "#1e3a8a";
+/** Общий контур России и Украины без границы между ними */
+export const ZONE_NAME = "Russia and Ukraine";
+export const ZONE_COLOR = "#000000";
 export const ANTARCTICA_ID = "010";
 
 export interface GeoLike {

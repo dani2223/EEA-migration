@@ -1,7 +1,7 @@
 # Данные карты виз
 
 ## geo/
-- `countries-50m.json` — контуры стран, TopoJSON из world-atlas 2.0.2 (ISC, Natural Earth). Изменение: Крым вынесен из контура России в отдельный (`Crimea`). Ключ — ISO 3166-1 numeric. Лицензия: `world-atlas-LICENSE.txt`.
+- `countries-50m.json` — контуры стран, TopoJSON из world-atlas 2.0.2 (ISC, Natural Earth). Изменение: Россия, Украина и Крым объединены в один контур `Russia and Ukraine`. Ключ — ISO 3166-1 numeric. Лицензия: `world-atlas-LICENSE.txt`.
   - Kosovo, N. Cyprus, Somaliland лежат здесь без ISO-кода (поле `name`).
   - Тувалу в файле нет.
 - `de-facto-osm.geojson` — фактические границы непризнанных и частично признанных образований: Абхазия, Южная Осетия, Приднестровье. Источник: OpenStreetMap через Nominatim, relation 1152720, 1152717, 65335. Лицензия ODbL 1.0, (c) OpenStreetMap contributors. Обязательна ссылка на OSM.

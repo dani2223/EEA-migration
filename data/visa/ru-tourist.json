@@ -4089,8 +4089,8 @@
    "country": "Ukraine",
    "name": "Украина",
    "iso_numeric": "804",
-   "atlas_name": "Ukraine",
-   "geo_source": "world-atlas",
+   "atlas_name": null,
+   "geo_source": null,
    "category": "visa_strict",
    "requirement": "Нужна виза",
    "requirement_source": "Visa required",
@@ -4107,7 +4107,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "По Википедии, с официальным сайтом не сверено"
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "zone": true
   },
   {
    "kind": "country",
@@ -5384,8 +5385,8 @@
     "Симферополь"
    ],
    "iso_numeric": null,
-   "atlas_name": "Crimea",
-   "geo_source": "world-atlas",
+   "atlas_name": null,
+   "geo_source": null,
    "category": "visa_free",
    "disputed": true,
    "requirement": "Из России въезжают без визы",
@@ -5398,7 +5399,8 @@
     }
    ],
    "checked": "2026-12-28",
-   "status": "Правила Украины по сообщению МИД 2014 года, текущую редакцию не сверяли"
+   "status": "Правила Украины по сообщению МИД 2014 года, текущую редакцию не сверяли",
+   "zone": true
   }
  ]
 }
