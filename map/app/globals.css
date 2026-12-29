@@ -78,6 +78,7 @@ h1 { font: 600 20px/1.2 var(--mono); letter-spacing: -0.02em; }
     linear-gradient(to right, var(--edge), transparent 50px),
     linear-gradient(to left, var(--edge), transparent 50px);
 }
+.map-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
 .map { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; overflow: hidden; cursor: grab; }
 .map:active { cursor: grabbing; }
 .land { fill: transparent; cursor: pointer; outline: none; }
