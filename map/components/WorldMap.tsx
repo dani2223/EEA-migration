@@ -1,27 +1,32 @@
 "use client";
 
 import { geoArea, geoBounds, geoCentroid, geoNaturalEarth1, geoPath } from "d3-geo";
+import { interpolateZoom } from "d3-interpolate";
+import { select, type Selection } from "d3-selection";
+import { zoom as d3zoom, zoomIdentity, type ZoomBehavior } from "d3-zoom";
 import type { Feature, Geometry, Polygon } from "geojson";
-import { memo, useMemo, type KeyboardEvent, type MouseEvent } from "react";
-import { ComposableMap, Marker, ZoomableGroup, useGeographies } from "react-simple-maps";
+import { memo, useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent, type MouseEvent } from "react";
+import { ComposableMap, Marker, useGeographies } from "react-simple-maps";
 import { BASE_OPACITY, PatternDefs, ZONE_PATTERN, patternUrl } from "@/components/Patterns";
 import {
   ANTARCTICA_ID,
   ZONE_COLOR,
   ZONE_NAME,
+  type Categories,
   type Category,
-  type CategoryInfo,
   type Lookup,
   type VisaEntry,
 } from "@/lib/data";
 
+/** Середина кадра в единицах проекции и приближение */
 export interface View {
-  center: [number, number];
+  x: number;
+  y: number;
   zoom: number;
 }
 export type Selected = VisaEntry | "zone" | null;
-/** Контур страны, нужен поиску, чтобы навести на неё карту */
-export type Shapes = Map<VisaEntry, Feature<Geometry>>;
+/** Контуры по полю country, нужны поиску, чтобы навести карту */
+export type Shapes = Map<string, Feature<Geometry>>;
 
 export const WIDTH = 800;
 export const MAX_ZOOM = 140;
@@ -45,19 +50,19 @@ function largest(geo: Feature<Geometry>): Feature<Geometry> {
 const layer = (l: { zone: boolean; entry: VisaEntry | null }) => (l.zone ? 0 : l.entry?.recognition ? 2 : 1);
 
 // Размер контура на карте мира в единицах viewBox
-const project = geoNaturalEarth1().scale(145);
+export const project = geoNaturalEarth1().scale(145).translate([0, 0]);
 const worldPath = geoPath(project);
 function sizeOf(shape: Feature<Geometry>): number {
   const [[x0, y0], [x1, y1]] = worldPath.bounds(shape);
   return Math.max(x1 - x0, y1 - y0);
 }
 
-export function viewOf(geo: Feature<Geometry>): View {
+export function viewOf(geo: Feature<Geometry>): { at: [number, number]; zoom: number } {
   const shape = largest(geo);
   const [[w, s], [e, n]] = geoBounds(shape);
   const width = e >= w ? e - w : e + 360 - w;
   const span = Math.max(width / 2, n - s, 0.5);
-  return { center: geoCentroid(shape) as [number, number], zoom: Math.min(60, Math.max(1.5, 50 / span)) };
+  return { at: geoCentroid(shape) as [number, number], zoom: Math.min(60, Math.max(1.5, 50 / span)) };
 }
 
 interface Spot {
@@ -87,55 +92,133 @@ function placeLabels(spots: Spot[], px: number, selected: Selected) {
     });
 }
 
-interface Props {
+interface LayerProps {
   entries: VisaEntry[];
-  categories: Record<Category, CategoryInfo>;
+  categories: Categories;
   lookup: Lookup;
   shapes: Shapes;
-  height: number;
   /** Ширина карты на экране в пикселях */
   pixels: number;
-  view: View;
   selected: Selected;
   filter: Category | null;
   pin: [number, number] | null;
   onSelect: (s: Selected) => void;
   onHover: (s: Selected, ev?: MouseEvent) => void;
-  onView: (v: View) => void;
+}
+interface Props extends LayerProps {
+  height: number;
+  /** Куда смотреть. Новое значение запускает плавный перелёт */
+  view: View;
+  minZoom: number;
+  /** Человек сам сдвинул или приблизил карту */
+  onMove: (v: View) => void;
 }
 
-function WorldMap({ height, view, onView, ...rest }: Props) {
+const same = (a: View, b: View) => a.x === b.x && a.y === b.y && a.zoom === b.zoom;
+
+function WorldMap({ height, view, minZoom, onMove, ...rest }: Props) {
+  const { pixels } = rest;
+  const frame = useRef<SVGGElement>(null);
+  const layer = useRef<SVGGElement>(null);
+  const zoomer = useRef<ZoomBehavior<SVGGElement, unknown> | null>(null);
+  const live = useRef(view);
+  const flight = useRef(0);
+  // Приближение, под которое нарисованы узоры и подписи. Обновляется, когда карта остановилась
+  const [settled, setSettled] = useState(view.zoom);
+  const settledRef = useRef(settled);
+  const moved = useRef(onMove);
+  moved.current = onMove;
+
+  const settle = () => {
+    settledRef.current = live.current.zoom;
+    setSettled(live.current.zoom);
+    frame.current?.classList.remove("moving");
+  };
+  const show = (g: Selection<SVGGElement, unknown, null, undefined>, v: View) =>
+    zoomer.current?.transform(g, zoomIdentity.translate(WIDTH / 2 - v.x * v.zoom, height / 2 - v.y * v.zoom).scale(v.zoom));
+
+  // Карту двигаем напрямую, без перерисовки React на каждом кадре
+  useEffect(() => {
+    const g = select(frame.current!);
+    const behavior = d3zoom<SVGGElement, unknown>()
+      .extent([[0, 0], [WIDTH, height]])
+      .translateExtent([[-WIDTH, -height], [WIDTH, height]])
+      .scaleExtent([minZoom, MAX_ZOOM])
+      .on("start", (ev) => {
+        if (!ev.sourceEvent) return;
+        cancelAnimationFrame(flight.current);
+        flight.current = 0;
+      })
+      .on("zoom", ({ transform: t }) => {
+        live.current = { x: (WIDTH / 2 - t.x) / t.k, y: (height / 2 - t.y) / t.k, zoom: t.k };
+        layer.current?.setAttribute("transform", t.toString());
+        layer.current?.style.setProperty("--px", String(WIDTH / pixels / t.k));
+        if (Math.abs(Math.log(t.k / settledRef.current)) > 0.2) frame.current?.classList.add("moving");
+      })
+      .on("end", (ev) => {
+        if (!ev.sourceEvent) return;
+        settle();
+        moved.current(live.current);
+      });
+    zoomer.current = behavior;
+    g.call(behavior).on("dblclick.zoom", null);
+    show(g, live.current);
+    return () => void g.on(".zoom", null);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [height, pixels, minZoom]);
+
+  // Перелёт: карта немного отдаляется, переезжает и приближается
+  useEffect(() => {
+    const from = live.current;
+    if (same(from, view)) return;
+    const g = select(frame.current!);
+    cancelAnimationFrame(flight.current);
+    const path = interpolateZoom([from.x, from.y, WIDTH / from.zoom], [view.x, view.y, WIDTH / view.zoom]);
+    const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const duration = calm ? 0 : Math.min(1200, Math.max(400, path.duration * 0.6));
+    let start = 0;
+    const step = (now: number) => {
+      start ||= now;
+      const t = duration ? Math.min(1, (now - start) / duration) : 1;
+      if (t === 1) {
+        show(g, view);
+        live.current = view;
+        flight.current = 0;
+        settle();
+        return;
+      }
+      const [x, y, w] = path(t * t * (3 - 2 * t));
+      show(g, { x, y, zoom: WIDTH / w });
+      flight.current = requestAnimationFrame(step);
+    };
+    flight.current = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(flight.current);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [view, height, pixels, minZoom]);
+
   return (
     <ComposableMap
-      projection="geoNaturalEarth1"
-      projectionConfig={{ scale: 145, center: [0, 12] }}
+      projection={project}
       width={WIDTH}
       height={height}
       className="map"
       role="group"
       aria-label="Карта мира, страны закрашены по сложности въезда"
     >
-      <ZoomableGroup
-        center={view.center}
-        zoom={view.zoom}
-        minZoom={1}
-        maxZoom={MAX_ZOOM}
-        translateExtent={[
-          [0, 0],
-          [WIDTH, height],
-        ]}
-        onMoveEnd={(p) => p.coordinates && p.zoom && onView({ center: p.coordinates, zoom: p.zoom })}
-      >
-        <Layers {...rest} zoom={view.zoom} />
-      </ZoomableGroup>
+      <g ref={frame}>
+        <rect width={WIDTH} height={height} fill="transparent" />
+        <g ref={layer}>
+          <Layers {...rest} zoom={settled} />
+        </g>
+      </g>
     </ComposableMap>
   );
 }
 export default memo(WorldMap);
 
-function Layers({
+const Layers = memo(function Layers({
   entries, categories, lookup, shapes, pixels, zoom, selected, filter, pin, onSelect, onHover,
-}: Omit<Props, "height" | "view" | "onView"> & { zoom: number }) {
+}: LayerProps & { zoom: number }) {
   const { geographies: world } = useGeographies({ geography: FILES[0] });
   const { geographies: deFacto } = useGeographies({ geography: FILES[1] });
   const px = WIDTH / pixels / zoom; // один пиксель экрана в единицах карты
@@ -163,7 +246,7 @@ function Layers({
       if ((best.get(entry)?.area ?? -1) >= area) continue;
       const shape = largest(geo);
       best.set(entry, { at: geoCentroid(shape) as [number, number], size: sizeOf(shape), area });
-      shapes.set(entry, geo);
+      shapes.set(entry.country, geo);
     }
     for (const e of entries) if (e.point) best.set(e, { at: e.point, size: 0, area: 0 });
     return [...best].map(([entry, spot]) => ({ entry, ...spot }));
@@ -186,7 +269,7 @@ function Layers({
 
   const isLarge = (size: number) => size / px > 6;
   const labels = placeLabels(spots, px, selected);
-  const gap = 2 * px * Math.min(3, 1 + zoom * 0.35); // половина уходит под саму территорию
+  const gap = 2 * Math.min(3, 1 + zoom * 0.35); // половина уходит под саму территорию
   const dot = pixels < 600 && zoom < 2 ? 0.75 : 1; // на телефоне карта мира мелкая
   return (
     <>
@@ -200,11 +283,16 @@ function Layers({
         return (
           <g key={key}>
             {/* Спорную территорию отделяет от соседей просвет */}
-            {entry?.recognition && <path d={d} fill={SEA} stroke={SEA} strokeWidth={gap} strokeLinejoin="round" />}
+            {entry?.recognition && <path d={d} fill={SEA} stroke={SEA} strokeWidth={gap} strokeLinejoin="round" vectorEffect="non-scaling-stroke" />}
             {!entry?.recognition && active && <path d={d} fill={SEA} />}
             <g opacity={zone && filter ? FADED : zone ? 1 : fade(entry)}>
-              <path d={d} fill={zone ? ZONE_COLOR : color} fillOpacity={zone ? 1 : active ? 0.66 : BASE_OPACITY[entry?.pattern ?? 0]} />
-              <path d={d} fill={zone ? ZONE_PATTERN : patternUrl(category, entry?.pattern ?? 0)} />
+              <path
+                d={d}
+                className="base"
+                fill={zone ? ZONE_COLOR : color}
+                style={{ "--o": zone ? 1 : active || category === "home" ? 0.66 : BASE_OPACITY[entry?.pattern ?? 0] } as CSSProperties}
+              />
+              <path d={d} className="figures" fill={zone ? ZONE_PATTERN : patternUrl(category, entry?.pattern ?? 0)} />
             </g>
             <path
               d={d}
@@ -225,10 +313,11 @@ function Layers({
       {/* Мелкие страны рисуем кружком, пока не виден контур, территории с особым статусом всегда ромбом */}
       {spots.map(({ entry: e, at, size }) => {
         if (e.zone || (!e.territory_of && isLarge(size))) return null;
-        const r = (e.territory_of ? 3.8 : 3.2) * (e === selected ? 1.5 : 1) * dot * px;
-        const look = { fill: categories[e.category].color, stroke: "var(--mark)", strokeWidth: 0.9 * px };
+        const r = (e.territory_of ? 3.8 : 3.2) * (e === selected ? 1.5 : 1) * dot;
+        const look = { fill: categories[e.category].color, stroke: "var(--mark)", strokeWidth: 0.9 };
         return (
           <Marker key={e.country} coordinates={at} opacity={fade(e)}>
+            <g className="fixed">
             {e.recognition ? (
               <>
                 <circle r={r * 1.45} {...look} fill={SEA} />
@@ -240,27 +329,30 @@ function Layers({
               <circle r={r} {...look} />
             )}
             <circle
-              r={9 * px}
+              r={9}
               className="land"
               data-spot={e.country}
               {...events(e, `${e.name}: ${categories[e.category].label}`)}
-              tabIndex={shapes.has(e) ? -1 : 0}
+              tabIndex={shapes.has(e.country) ? -1 : 0}
             />
+            </g>
           </Marker>
         );
       })}
 
       {pin && (
         <Marker coordinates={pin}>
-          <circle r={14 * px} fill="none" stroke="var(--panel)" strokeWidth={6 * px} />
-          <circle r={14 * px} fill="none" stroke={INK} strokeWidth={2 * px} />
+          <g className="fixed" fill="none">
+            <circle r={14} stroke="var(--panel)" strokeWidth={6} />
+            <circle r={14} stroke={INK} strokeWidth={2} />
+          </g>
         </Marker>
       )}
 
-      <g pointerEvents="none" aria-hidden>
+      <g className="labels" pointerEvents="none" aria-hidden>
         {labels.map(({ entry: e, at, dx, dy }) => (
           <Marker key={e.country} coordinates={at} opacity={fade(e)}>
-            <text x={dx * px} y={dy * px} fontSize={15 * px} strokeWidth={4 * px} className="label">
+            <text x={dx} y={dy} className="fixed label">
               {e.name}
             </text>
           </Marker>
@@ -268,4 +360,4 @@ function Layers({
       </g>
     </>
   );
-}
+});

@@ -4,7 +4,8 @@ export type Category =
   | "visa_consulate"
   | "visa_strict"
   | "refused"
-  | "none";
+  | "none"
+  | "home";
 
 export interface Perk {
   text: string;
@@ -12,7 +13,8 @@ export interface Perk {
   status: string;
 }
 
-export interface VisaEntry {
+/** Место на карте, общее для всех паспортов */
+export interface Place {
   kind: "country" | "territory";
   country: string;
   name: string;
@@ -20,7 +22,6 @@ export interface VisaEntry {
   iso_numeric: string | null;
   atlas_name: string | null;
   geo_source: string | null;
-  category: Category;
   disputed?: boolean;
   /** Государство, которое не признают (none) или признают не все (partial) */
   recognition?: "none" | "partial" | "disputed";
@@ -28,19 +29,37 @@ export interface VisaEntry {
   zone?: boolean;
   /** Страна, которой принадлежит территория с особым статусом */
   territory_of?: string;
-  /** Выдают ли россиянам обычные туристические визы */
-  tourist_visa?: "issued" | "not_issued";
   /** Координаты, если своего контура нет */
   point?: [number, number];
+  /** Номер узора, его раздаёт scripts/patterns.mjs */
+  pattern: number;
+}
+
+/** Правило въезда для одного паспорта */
+export interface Rule {
+  country: string;
+  category: Category;
   requirement: string;
+  /** Выдают ли россиянам обычные туристические визы */
+  tourist_visa?: "issued" | "not_issued";
   stay: string | null;
   explanation: string | null;
   perks?: Perk[];
   sources: { title: string; url: string }[];
   checked: string;
   status: string;
-  /** Номер узора, его раздаёт scripts/patterns.mjs */
-  pattern: number;
+}
+
+export type VisaEntry = Place & Rule;
+
+export interface Passport {
+  id: string;
+  /** Поле country своей страны в places.json */
+  country: string;
+  name: string;
+  title: string;
+  cover: string;
+  cover_text: string;
 }
 
 export interface CategoryInfo {
@@ -55,12 +74,27 @@ export interface CategoryInfo {
   verdict: string;
 }
 
-export interface VisaData {
-  _meta: {
-    retrieved_at: string;
-    categories: Record<Category, CategoryInfo>;
-  };
-  entries: VisaEntry[];
+export type Categories = Record<Category, CategoryInfo>;
+
+/** public/data/index.json */
+export interface MapIndex {
+  categories: Categories;
+  places: Place[];
+  passports: Passport[];
+}
+
+/** public/data/visa-<id>.json */
+export interface VisaRules {
+  _meta: { retrieved_at: string; source: string };
+  entries: Rule[];
+}
+
+export function joinRules(places: Place[], rules: Rule[]): VisaEntry[] {
+  const byCountry = new Map(rules.map((r) => [r.country, r]));
+  return places.flatMap((p) => {
+    const rule = byCountry.get(p.country);
+    return rule ? [{ ...p, ...rule }] : [];
+  });
 }
 
 /** Общий контур России и Украины без границы между ними */

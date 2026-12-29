@@ -7,6 +7,8 @@ const BARCODE =
   "M0 0h3v44H0zM6 0h1v44H6zM10 0h4v44h-4zM17 0h2v44h-2zM22 0h1v44h-1zM26 0h5v44h-5zM34 0h1v44h-1zM38 0h3v44h-3zM44 0h2v44h-2zM50 0h1v44h-1zM54 0h4v44h-4zM61 0h1v44h-1zM65 0h2v44h-2zM70 0h5v44h-5zM78 0h1v44h-1zM82 0h3v44h-3zM88 0h1v44h-1zM92 0h4v44h-4zM99 0h2v44h-2zM104 0h1v44h-1zM108 0h3v44h-3zM114 0h2v44h-2zM118 0h2v44h-2z";
 
 interface Props {
+  /** Страна паспорта: откуда выписан билет */
+  from: string;
   selected: Selected;
   entries: VisaEntry[];
   category: CategoryInfo | null;
@@ -14,22 +16,22 @@ interface Props {
   onClose: () => void;
 }
 
-/** Билет «Россия → страна» под картой */
-export default function Ticket({ selected, entries, category, onFind, onClose }: Props) {
+/** Билет «паспорт → страна» поверх карты */
+export default function Ticket({ from, selected, entries, category, onFind, onClose }: Props) {
   const entry = selected && selected !== "zone" ? selected : null;
   const quick = QUICK.flatMap((n) => entries.find((e) => e.name === n) ?? []);
   return (
-    <section className="ticket" aria-live="polite" aria-label="Правила въезда">
+    <section className={selected ? "ticket" : "ticket blank"} aria-live="polite" aria-label="Правила въезда">
       <div className="ticketMain">
         {selected && (
           <button type="button" className="close" onClick={onClose} aria-label="Закрыть билет">×</button>
         )}
-        {entry && <Rules entry={entry} />}
+        {entry && <Rules entry={entry} from={from} />}
         {selected === "zone" && (
           <>
             <h2>Россия и Украина</h2>
-            <p>Зона войны, границы не показаны. Россия: страна вашего гражданства, виза не нужна.</p>
-            <div>
+            <p>Зона войны, границы не показаны. Выберите, куда хотите въехать.</p>
+            <div className="zoneRows">
               {entries.filter((e) => e.zone).map((e) => (
                 <button key={e.country} type="button" className="row" onClick={() => onFind(e)}>
                   <span><b>{e.name}.</b> {e.requirement}</span>
@@ -40,8 +42,10 @@ export default function Ticket({ selected, entries, category, onFind, onClose }:
         )}
         {!selected && (
           <>
-            <h2>Россия → куда?</h2>
-            <p>Нажмите на страну, и здесь появится её билет.</p>
+            <div>
+              <h2>{from} → куда?</h2>
+              <p>Нажмите на страну, и здесь появится её билет.</p>
+            </div>
             <div className="quick">
               {quick.map((e) => (
                 <button key={e.country} type="button" onClick={() => onFind(e)}>{e.name}</button>
@@ -52,10 +56,14 @@ export default function Ticket({ selected, entries, category, onFind, onClose }:
       </div>
       {entry && category && (
         <Stub
-          color={entry.zone ? ZONE_COLOR : category.color}
-          ink={entry.zone ? "#FFFFFF" : category.ink}
-          label={entry.zone ? "Зона войны" : category.label}
-          verdict={entry.disputed ? "Спорная территория" : entry.zone ? "Границы не показаны" : category.verdict}
+          {...(entry.zone && entry.category !== "home"
+            ? {
+                color: ZONE_COLOR,
+                ink: "#FFFFFF",
+                label: "Зона войны",
+                verdict: entry.disputed ? "Спорная территория" : "Границы не показаны",
+              }
+            : category)}
         />
       )}
     </section>
@@ -83,11 +91,19 @@ function Fact({ name, children }: { name: string; children: ReactNode }) {
   );
 }
 
-function Rules({ entry: e }: { entry: VisaEntry }) {
+function Rules({ entry: e, from }: { entry: VisaEntry; from: string }) {
+  if (e.category === "home") {
+    return (
+      <>
+        <h2>{e.name}</h2>
+        <p>{e.explanation}</p>
+      </>
+    );
+  }
   return (
     <>
       <div className="route">
-        <span>Россия</span>
+        <span>{from}</span>
         <svg aria-hidden width="54" height="16" viewBox="0 0 54 16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
           <path d="M1 8h50M44 2l7 6l-7 6" />
         </svg>
@@ -114,7 +130,7 @@ function Rules({ entry: e }: { entry: VisaEntry }) {
       )}
       {e.perks && (
         <div>
-          <b>Льготы для россиян</b>
+          <b>Льготы</b>
           <ul>
             {e.perks.map((p) => (
               <li key={p.text}>

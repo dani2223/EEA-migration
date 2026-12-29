@@ -4,21 +4,55 @@ import { test } from "node:test";
 import { DISPUTED_PATTERN, assignPatterns, borders } from "./patterns.mjs";
 
 const read = (p) => JSON.parse(readFileSync(new URL("../../data/" + p, import.meta.url), "utf8"));
-const { _meta, entries } = read("visa/ru-tourist.json");
+const places = read("places.json");
+const categories = read("categories.json");
+const passports = read("passports.json");
+const rulesOf = (file) => {
+  const byCountry = new Map(read("visa/" + file).entries.map((e) => [e.country, e]));
+  return places.map((p) => ({ ...p, ...byCountry.get(p.country) }));
+};
+// Общие проверки идут по всем паспортам, проверки содержания по паспорту РФ
+const all = passports.map((p) => ({ ...p, entries: rulesOf(p.file) }));
+const entries = all.find((p) => p.id === "ru").entries;
 const topology = read("geo/countries-50m.json");
 const shapes = topology.objects.countries.geometries;
 const deFacto = read("geo/de-facto-osm.geojson").features;
 const get = (country) => entries.find((e) => e.country === country);
 
-test("у каждой записи есть русское имя, режим, категория и источник", () => {
-  for (const e of entries) {
-    assert.match(e.name, /[А-Яа-яЁё]/, e.country);
-    assert.match(e.requirement, /[А-Яа-яЁё]/, e.country);
-    assert.ok(_meta.categories[e.category], `${e.country}: ${e.category}`);
-    assert.ok(e.sources.length > 0 && e.sources.every((s) => s.url.startsWith("https://")), e.country);
-    assert.equal(new Set(e.sources.map((x) => x.url)).size, e.sources.length, e.country);
-    assert.match(e.checked, /^\d{4}-\d\d-\d\d$/, e.country);
-  }
+for (const { title, file, country, entries } of all) {
+  test(`${title} паспорт: правила есть для каждого места и ни для чего лишнего`, () => {
+    const listed = read("visa/" + file).entries.map((e) => e.country);
+    assert.deepEqual([...listed].sort(), places.map((p) => p.country).sort());
+  });
+
+  test(`${title} паспорт: у записей есть русское имя, режим, категория и источник`, () => {
+    for (const e of entries) {
+      assert.match(e.name, /[А-Яа-яЁё]/, e.country);
+      assert.match(e.requirement, /[А-Яа-яЁё]/, e.country);
+      assert.ok(categories[e.category], `${e.country}: ${e.category}`);
+      assert.match(e.checked, /^\d{4}-\d\d-\d\d$/, e.country);
+      if (e.category === "home") continue;
+      assert.ok(e.sources.length > 0 && e.sources.every((s) => s.url.startsWith("https://")), e.country);
+      assert.equal(new Set(e.sources.map((x) => x.url)).size, e.sources.length, e.country);
+    }
+  });
+
+  test(`${title} паспорт: своя страна одна`, () => {
+    assert.deepEqual(entries.filter((e) => e.category === "home").map((e) => e.country), [country]);
+  });
+
+  test(`${title} паспорт: строгие категории объяснены, срок от года тёмно-зелёный`, () => {
+    for (const e of entries) {
+      if (["visa_strict", "refused"].includes(e.category)) assert.ok(e.explanation, e.country);
+      if (e.stay === "1 год") assert.equal(e.category, "free_movement", e.country);
+    }
+  });
+}
+
+test("исландцы свободно передвигаются по ЕЭЗ и Швейцарии", () => {
+  const free = new Set(all.find((p) => p.id === "is").entries.filter((e) => e.category === "free_movement").map((e) => e.country));
+  const eea = "Austria Belgium Bulgaria Croatia Cyprus Czech Republic|Denmark Estonia Finland France Germany Greece Hungary Ireland Italy Latvia Liechtenstein Lithuania Luxembourg Malta Netherlands Norway Poland Portugal Romania Slovakia Slovenia Spain Sweden Switzerland";
+  for (const c of eea.replace("Czech Republic|", "Czech_Republic ").split(" ")) assert.ok(free.has(c.replace("_", " ")), c);
 });
 
 test("коды и имена не повторяются", () => {
@@ -39,7 +73,7 @@ test("Россия, Украина и Крым входят в один конт
   const names = shapes.map((g) => g.properties.name);
   assert.ok(names.includes("Russia and Ukraine"));
   for (const n of ["Russia", "Ukraine", "Crimea"]) assert.ok(!names.includes(n), n);
-  assert.deepEqual(entries.filter((e) => e.zone).map((e) => e.country), ["Ukraine", "Crimea"]);
+  assert.deepEqual(entries.filter((e) => e.zone).map((e) => e.country), ["Russia", "Ukraine", "Crimea"]);
 });
 
 test("спорные территории отмечены, Израиль нет", () => {
@@ -48,12 +82,6 @@ test("спорные территории отмечены, Израиль не�
   const names = new Set([...shapes, ...deFacto].map((g) => g.properties.name));
   for (const e of marked) assert.ok(names.has(e.atlas_name ?? e.country), e.country);
   assert.equal(get("Israel").recognition, undefined);
-});
-
-test("красный и тёмно-красный всегда объяснены", () => {
-  for (const e of entries.filter((x) => ["visa_strict", "refused"].includes(x.category))) {
-    assert.ok(e.explanation, e.country);
-  }
 });
 
 test("страны, куда попадают только через Шенген, не мягче Шенгена", () => {
@@ -83,7 +111,7 @@ test("кто не выдаёт туристические визы, тот тё�
 });
 
 test("у соседних стран разные узоры, кольца только у спорных территорий", () => {
-  const patterns = assignPatterns(topology, entries);
+  const patterns = assignPatterns(topology, places);
   const { near } = borders(topology, entries);
   let pairs = 0;
   near.forEach((list, i) => {
@@ -102,7 +130,7 @@ test("текст на цвете категории читается", () => {
     const [r, g, b] = [1, 3, 5].map((k) => parseInt(hex.slice(k, k + 2), 16) / 255).map((v) => (v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
     return 0.2126 * r + 0.7152 * g + 0.0722 * b;
   };
-  for (const [id, c] of Object.entries(_meta.categories)) {
+  for (const [id, c] of Object.entries(categories)) {
     for (const pair of [[c.color, c.ink], [c.color_dark, c.ink_dark]]) {
       const [a, b] = pair.map(light).sort((x, y) => y - x);
       assert.ok((a + 0.05) / (b + 0.05) >= 4.5, `${id}: ${pair}`);

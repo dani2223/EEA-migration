@@ -1,0 +1,4063 @@
+{
+ "_meta": {
+  "retrieved_at": "2026-12-29",
+  "citizenship": "IS",
+  "purpose": "tourism, ordinary passport, entry visas only",
+  "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens",
+  "note": "Собрано скриптом из таблицы Википедии, устаревшие строки (Беларусь, Южная Корея, Россия) уточнены отдельно. Правила цветов те же, что у РФ."
+ },
+ "entries": [
+  {
+   "country": "Afghanistan",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "30 дней",
+   "explanation": "С электронной визой прилетают через аэропорт Кабула.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Albania",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Algeria",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Andorra",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Angola",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": "Не больше 3 въездов за календарный год.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Antigua and Barbuda",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Argentina",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Armenia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "180 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Australia",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение eVisitor",
+   "requirement_source": "eVisitor",
+   "stay": "90 дней",
+   "explanation": "До 90 дней за одну поездку, разрешение действует 12 месяцев.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Austria",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Azerbaijan",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Bahamas",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "8 месяцев",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Bahrain",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "14 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Bangladesh",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии",
+   "requirement_source": "Visa on arrival",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Barbados",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Belarus",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "до 90 дней в году",
+   "explanation": "Безвиз временный. МИД Беларуси включает Исландию в список, по сообщениям СМИ, в ноябре 2026 года режим продлили до 31.12.2027. Из Беларуси в Россию по этому режиму проехать нельзя.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    },
+    {
+     "title": "МИД Беларуси",
+     "url": "https://mfa.gov.by/en/visa/freemove/europe/"
+    },
+    {
+     "title": "VisasNews",
+     "url": "https://visasnews.com/en/belarus-extends-visa-free-travel-for-38-european-countries-through-2027/"
+    }
+   ],
+   "status": "Список сверен с МИД Беларуси, продление до 2027 года по СМИ",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Belgium",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Belize",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Benin",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "30 дней",
+   "explanation": "Нужен международный сертификат о прививках.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Bhutan",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": "Туристический сбор 100 долларов в день с человека.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Bolivia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Bosnia and Herzegovina",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение 180.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Botswana",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Brazil",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Brunei",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Bulgaria",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Burkina Faso",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "1 месяц",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Burundi",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии",
+   "requirement_source": "Visa on arrival",
+   "stay": "1 месяц",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Cambodia",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Cape Verde",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Cameroon",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Canada",
+   "category": "visa_free",
+   "requirement": "Виза не нужна, для самолёта нужно разрешение eTA",
+   "requirement_source": "eTA / Visa not required",
+   "stay": "6 месяцев",
+   "explanation": "Разрешение eTA нужно, если прилетаете самолётом.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Central African Republic",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Chad",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Chile",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "China",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": "Безвиз действует с 08.11.2024 по 31.12.2028.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Colombia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Comoros",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии",
+   "requirement_source": "Visa on arrival",
+   "stay": "45 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Republic of the Congo",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Democratic Republic of the Congo",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "7 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Costa Rica",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Côte d'Ivoire",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "3 месяца",
+   "explanation": "С электронной визой прилетают через аэропорт Порт-Буэ.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Croatia",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Cuba",
+   "category": "visa_free",
+   "requirement": "Нужна туристическая карта",
+   "requirement_source": "Tourist card required",
+   "stay": "90 дней",
+   "explanation": "Срок можно продлить за плату.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Cyprus",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Czech Republic",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Denmark",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Djibouti",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Dominica",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Dominican Republic",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": "Срок можно продлить до 120 дней за плату.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Ecuador",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Egypt",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "El Salvador",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Equatorial Guinea",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": "Прилёт через аэропорт Малабо, сбор 75 долларов.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Eritrea",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Estonia",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Eswatini",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Ethiopia",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "до 90 дней",
+   "explanation": "С электронной визой прилетают через аэропорт Аддис-Абебы.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Fiji",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "4 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Finland",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "France",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Gabon",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "90 дней",
+   "explanation": "С электронной визой прилетают через аэропорт Либревиля.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Gambia",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Georgia",
+   "category": "free_movement",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "1 год",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Germany",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Ghana",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Greece",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Grenada",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Guatemala",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Guinea",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Guinea-Bissau",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии",
+   "requirement_source": "Visa on arrival",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Guyana",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Haiti",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Honduras",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Hungary",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Iceland",
+   "category": "home",
+   "requirement": "Виза не нужна",
+   "stay": null,
+   "explanation": "Это страна вашего гражданства.",
+   "sources": [],
+   "checked": "2026-12-29",
+   "status": ""
+  },
+  {
+   "country": "India",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Indonesia",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии, можно оформить онлайн",
+   "requirement_source": "e-VOA / Visa on arrival",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Iran",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Iraq",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Ireland",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Israel",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение на въезд",
+   "requirement_source": "Electronic Travel Authorization",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Italy",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Jamaica",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Japan",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Jordan",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Kazakhstan",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Kenya",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение на въезд",
+   "requirement_source": "Electronic Travel Authorisation",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Kiribati",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней за календарный год.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "North Korea",
+   "category": "refused",
+   "requirement": "Нужна виза, только с организованным туром",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Поездки только с государственным гидом, из Пхеньяна без него выезжать нельзя.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "South Korea",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "Обычно нужно электронное разрешение K-ETA, временно его не требуют до 31.12.2026. Продлили ли отмену на 2027 год, не проверено.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    },
+    {
+     "title": "EY, продление отмены K-ETA",
+     "url": "https://globaltaxnews.ey.com/news/2026-0101-korea-extends-temporary-electronic-travel-authorization-exemption-until-31-december-2026"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Kuwait",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Kyrgyzstan",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "60 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Laos",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Latvia",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Lebanon",
+   "category": "visa_free",
+   "requirement": "Бесплатная виза по прибытии",
+   "requirement_source": "Free visa on arrival",
+   "stay": "1 месяц",
+   "explanation": "Бесплатно при прилёте, если в паспорте нет израильской визы или штампа, есть адрес и телефон в Ливане и обратный билет. Срок можно продлить ещё на 2 месяца.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Lesotho",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "14 дней",
+   "explanation": "Есть и электронная виза на 44 дня.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Liberia",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Libya",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Liechtenstein",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Lithuania",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Luxembourg",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Madagascar",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa/Visa on arrival",
+   "stay": "60 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Malawi",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Malaysia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Maldives",
+   "category": "visa_free",
+   "requirement": "Бесплатная виза по прибытии",
+   "requirement_source": "Free visa on arrival",
+   "stay": "30 дней",
+   "explanation": "Срок можно продлить.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Mali",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Malta",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Marshall Islands",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии",
+   "requirement_source": "Visa on arrival",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Mauritania",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": "Оформляется в аэропорту Нуакшота.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Mauritius",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "180 дней",
+   "explanation": "180 дней за календарный год.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Mexico",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "180 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Micronesia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение 180.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Moldova",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение 180.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Monaco",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Mongolia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": "Безвиз временный, действует до декабря 2026 года. Перед поездкой уточните, продлён ли он.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Montenegro",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Morocco",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Mozambique",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Myanmar",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "28 дней",
+   "explanation": "С электронной визой въезжают через Янгон, Нейпьидо, Мандалай и несколько сухопутных переходов.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Namibia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "3 месяца",
+   "explanation": "3 месяца за календарный год.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Nauru",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Nepal",
+   "category": "visa_free",
+   "requirement": "Виза онлайн или по прибытии",
+   "requirement_source": "Online Visa / Visa on arrival",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Netherlands",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "New Zealand",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение на въезд",
+   "requirement_source": "Electronic Travel Authority",
+   "stay": "3 месяца",
+   "explanation": "Вместе с разрешением платят туристический сбор.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Nicaragua",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Niger",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Nigeria",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "North Macedonia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Norway",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Oman",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required / eVisa",
+   "stay": "14 дней без визы, 30 дней с электронной",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Pakistan",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "90 дней",
+   "explanation": "Бесплатно.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Palau",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение 180.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Panama",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Papua New Guinea",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение Easy Visitor Permit",
+   "requirement_source": "Easy Visitor Permit",
+   "stay": "60 дней",
+   "explanation": "Оформляется в аэропортах Порт-Морсби, Алотау, Маунт-Хаген и Рабаул.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Paraguay",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Peru",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение 180.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Philippines",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Poland",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Portugal",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Qatar",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Romania",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Rwanda",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Saint Kitts and Nevis",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение на въезд",
+   "requirement_source": "Electronic Travel Authorisation",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Saint Lucia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "6 недель",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Saint Vincent and the Grenadines",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Samoa",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение 180.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "San Marino",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "São Tomé and Príncipe",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "15 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Saudi Arabia",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Senegal",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии",
+   "requirement_source": "Visa on arrival",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Serbia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение 180.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Seychelles",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Sierra Leone",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "1 месяц",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Singapore",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Slovakia",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Slovenia",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Solomon Islands",
+   "category": "visa_free",
+   "requirement": "Бесплатное разрешение по прибытии",
+   "requirement_source": "Free Visitor's permit on arrival",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение 180.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Somalia",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "South Africa",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "South Sudan",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": "Распечатанное разрешение нужно иметь с собой.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Spain",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Sri Lanka",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "60 дней с электронной, 30 дней по прибытии",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Sudan",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Suriname",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Sweden",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Switzerland",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Syria",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Tajikistan",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": "Без визы только через аэропорт Душанбе. С электронной визой на 60 дней через любой переход.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Tanzania",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Thailand",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "60 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Timor-Leste",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение 180.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Togo",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "15 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Tonga",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение 180.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Trinidad and Tobago",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение 180.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Tunisia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Turkey",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Turkmenistan",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Tuvalu",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение 180.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Uganda",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Russia",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "30 дней",
+   "explanation": "Одна поездка. Виза действует 120 дней с выдачи. В источнике ещё указаны старые 16 дней, срок увеличили 23.08.2025.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    },
+    {
+     "title": "Википедия, визовая политика России",
+     "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Russia"
+    },
+    {
+     "title": "VisasNews",
+     "url": "https://visasnews.com/en/russia-extends-validity-of-electronic-visa/"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Ukraine",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение 180. Правила указаны без учёта военного положения, перед поездкой уточните.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "United Arab Emirates",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение 180.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "United Kingdom",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение на въезд",
+   "requirement_source": "Electronic Travel Authorisation",
+   "stay": "6 месяцев",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "United States",
+   "category": "visa_free",
+   "requirement": "Виза не нужна, нужно разрешение ESTA",
+   "requirement_source": "Visa Waiver Program",
+   "stay": "90 дней",
+   "explanation": "Въезд по программе безвизовых поездок. Разрешение ESTA оформляют онлайн до поездки.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Uruguay",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Uzbekistan",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Vanuatu",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Vatican City",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Venezuela",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Vietnam",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "90 дней",
+   "explanation": "На остров Фукуок пускают на 30 дней.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Yemen",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Zambia",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "90 дней",
+   "explanation": "Есть общая виза с Зимбабве.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Zimbabwe",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "30 дней",
+   "explanation": "Есть общая виза с Замбией.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Abkhazia",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "stay": null,
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Kosovo",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "90 дней",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Northern Cyprus",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "3 месяца",
+   "explanation": "Нужен паспорт, внутренней карты мало.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Palestine",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": null,
+   "explanation": "В сектор Газа нельзя попасть морем.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Sahrawi Arab Democratic Republic",
+   "category": "none",
+   "requirement": "Режим не определён",
+   "stay": null,
+   "explanation": "Визовый режим на этой территории не определён.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Somaliland",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии",
+   "stay": "30 дней",
+   "explanation": "Виза стоит 30 долларов, оплата по прибытии.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "South Ossetia",
+   "category": "visa_consulate",
+   "requirement": "Виза не нужна, но нужна многократная виза России",
+   "stay": null,
+   "explanation": "Попасть можно через Россию: нужна её многократная виза и уведомление за три дня.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Taiwan",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "90 дней",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Transnistria",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": null,
+   "explanation": "Если остаётесь дольше 24 часов, нужна регистрация.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Hong Kong",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "90 дней",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Macao",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "90 дней",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Faeroe Is.",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "stay": null,
+   "explanation": "Действуют договорённости северных стран: исландцы живут и работают здесь как граждане Дании.",
+   "status": "Отдельной строки в источнике нет, правило выведено по стране-хозяйке",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Greenland",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "stay": null,
+   "explanation": "Действуют договорённости северных стран: исландцы живут и работают здесь как граждане Дании.",
+   "status": "Отдельной строки в источнике нет, правило выведено по стране-хозяйке",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Fr. Polynesia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": null,
+   "explanation": "Свободное передвижение действует только в регионах Франции, сюда едут как турист. Срок в источнике не указан.",
+   "status": "Отдельной строки в источнике нет, правило выведено по стране-хозяйке",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "New Caledonia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": null,
+   "explanation": "Свободное передвижение действует только в регионах Франции, сюда едут как турист. Срок в источнике не указан.",
+   "status": "Отдельной строки в источнике нет, правило выведено по стране-хозяйке",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "St-Barthélemy",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": null,
+   "explanation": "Свободное передвижение действует только в регионах Франции, сюда едут как турист. Срок в источнике не указан.",
+   "status": "Отдельной строки в источнике нет, правило выведено по стране-хозяйке",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "St-Martin",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "stay": null,
+   "explanation": "Входит в состав ЕС как часть Франции, поэтому считаем как регионы Франции.",
+   "status": "Отдельной строки в источнике нет, правило выведено по стране-хозяйке",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "St. Pierre and Miquelon",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": null,
+   "explanation": "Свободное передвижение действует только в регионах Франции, сюда едут как турист. Срок в источнике не указан.",
+   "status": "Отдельной строки в источнике нет, правило выведено по стране-хозяйке",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Wallis and Futuna Is.",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": null,
+   "explanation": "Свободное передвижение действует только в регионах Франции, сюда едут как турист. Срок в источнике не указан.",
+   "status": "Отдельной строки в источнике нет, правило выведено по стране-хозяйке",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Aruba",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "30 дней",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Curaçao",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "3 месяца",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Sint Maarten",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "3 месяца",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Cook Is.",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "31 день",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Niue",
+   "category": "visa_free",
+   "requirement": "Бесплатная виза по прибытии",
+   "stay": "30 дней",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Anguilla",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "3 месяца",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Bermuda",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": null,
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "British Virgin Is.",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": null,
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Cayman Is.",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "6 месяцев",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Falkland Is.",
+   "category": "visa_free",
+   "requirement": "Разрешение ставят в паспорт по прибытии",
+   "stay": "1 месяц",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Montserrat",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "6 месяцев",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Pitcairn Is.",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "14 дней",
+   "explanation": "Сбор за высадку 35 долларов.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Saint Helena",
+   "category": "visa_free",
+   "requirement": "Разрешение по прибытии",
+   "stay": "до 90 дней",
+   "explanation": "Сбор от 12 до 25 фунтов в зависимости от срока.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Turks and Caicos Is.",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "90 дней",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "S. Geo. and the Is.",
+   "category": "refused",
+   "requirement": "Нужно специальное разрешение",
+   "stay": null,
+   "explanation": "Разрешение оформляют до поездки: 110 фунтов на 72 часа, 160 фунтов на месяц.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Br. Indian Ocean Ter.",
+   "category": "refused",
+   "requirement": "Нужно специальное разрешение",
+   "stay": null,
+   "explanation": "Нужно специальное разрешение, обычных туристических поездок нет.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Fr. S. Antarctic Lands",
+   "category": "refused",
+   "requirement": "Нужно специальное разрешение",
+   "stay": null,
+   "explanation": "Нужно специальное разрешение, обычных туристических поездок нет.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Heard I. and McDonald Is.",
+   "category": "refused",
+   "requirement": "Нужно специальное разрешение",
+   "stay": null,
+   "explanation": "Нужно специальное разрешение, обычных туристических поездок нет.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Guernsey",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение на въезд",
+   "stay": "6 месяцев",
+   "explanation": "Ориентируемся на правила Великобритании.",
+   "status": "Отдельной строки в источнике нет, правило выведено по стране-хозяйке",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Jersey",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение на въезд",
+   "stay": "6 месяцев",
+   "explanation": "Ориентируемся на правила Великобритании.",
+   "status": "Отдельной строки в источнике нет, правило выведено по стране-хозяйке",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Isle of Man",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение на въезд",
+   "stay": "6 месяцев",
+   "explanation": "Ориентируемся на правила Великобритании.",
+   "status": "Отдельной строки в источнике нет, правило выведено по стране-хозяйке",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Norfolk Island",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение eVisitor",
+   "stay": "90 дней",
+   "explanation": "Действуют правила Австралии.",
+   "status": "Отдельной строки в источнике нет, правило выведено по стране-хозяйке",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Åland",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "stay": null,
+   "explanation": "Часть Финляндии.",
+   "status": "Отдельной строки в источнике нет, правило выведено по стране-хозяйке",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "American Samoa",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение на въезд",
+   "stay": "30 дней",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Guam",
+   "category": "visa_free",
+   "requirement": "Виза не нужна, нужно разрешение ESTA",
+   "stay": "90 дней",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "N. Mariana Is.",
+   "category": "visa_free",
+   "requirement": "Виза не нужна, нужно разрешение ESTA",
+   "stay": "90 дней",
+   "explanation": "Действуют правила США.",
+   "status": "Отдельной строки в источнике нет, правило выведено по стране-хозяйке",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Puerto Rico",
+   "category": "visa_free",
+   "requirement": "Виза не нужна, нужно разрешение ESTA",
+   "stay": "90 дней",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "U.S. Virgin Is.",
+   "category": "visa_free",
+   "requirement": "Виза не нужна, нужно разрешение ESTA",
+   "stay": "90 дней",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Indian Ocean Ter.",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение eVisitor",
+   "stay": "90 дней",
+   "explanation": "Действуют правила Австралии.",
+   "status": "Отдельной строки в источнике нет, правило выведено по стране-хозяйке",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Siachen Glacier",
+   "category": "none",
+   "requirement": "Режим не определён",
+   "stay": null,
+   "explanation": "Спорная зона между Индией и Пакистаном, в источнике её нет.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Crimea",
+   "category": "refused",
+   "requirement": "Въезд иностранцам закрыт",
+   "stay": null,
+   "explanation": "С 2014 года полуостров контролирует Россия, международно он признан частью Украины. Украина разрешает въезд только с материка по специальному разрешению, а во время военного положения только с украинскими документами. Въезд со стороны России она считает незаконным.",
+   "status": "По сообщениям МИД Украины и СМИ",
+   "sources": [
+    {
+     "title": "МИД Украины о поездках в Крым",
+     "url": "https://mfa.gov.ua/en/news/1580-shhodo-pojizdok-na-teritoriju-avtonomnoji-respubliki-krim-ta-msevastopoly"
+    },
+    {
+     "title": "Громадське",
+     "url": "https://hromadske.ua/en/posts/foreign-journalists-banned-from-entering-occupied-crimea-and-donbas-under-martial-law"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "French Guiana",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "stay": null,
+   "explanation": "Относится к регионам Франции, где действует свободное передвижение.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Guadeloupe",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "stay": null,
+   "explanation": "Относится к регионам Франции, где действует свободное передвижение.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Martinique",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "stay": null,
+   "explanation": "Относится к регионам Франции, где действует свободное передвижение.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Mayotte",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "stay": null,
+   "explanation": "Относится к регионам Франции, где действует свободное передвижение.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Réunion",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "stay": null,
+   "explanation": "Относится к регионам Франции, где действует свободное передвижение.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Caribbean Netherlands",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "3 месяца",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Svalbard",
+   "category": "free_movement",
+   "requirement": "Виза не нужна",
+   "stay": "Не ограничен",
+   "explanation": "По Договору о Шпицбергене визу не спрашивают ни у кого. Через Норвегию исландцы едут свободно.",
+   "status": "Отдельной строки в источнике нет, правило выведено по стране-хозяйке",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Jan Mayen",
+   "category": "refused",
+   "requirement": "Нужно специальное разрешение",
+   "stay": null,
+   "explanation": "Разрешение выдаёт полиция Норвегии, обычных туристических поездок нет.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Gibraltar",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": null,
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Tokelau",
+   "category": "refused",
+   "requirement": "Нужно разрешение на въезд",
+   "stay": null,
+   "explanation": "Нужно отдельное разрешение, подробностей в источнике нет.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Ascension Island",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "stay": "3 месяца",
+   "explanation": null,
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  },
+  {
+   "country": "Tristan da Cunha",
+   "category": "refused",
+   "requirement": "Нужно специальное разрешение",
+   "stay": null,
+   "explanation": "Высадка только с разрешения местных властей, сбор 15–30 фунтов.",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан Исландии",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Icelandic_citizens"
+    }
+   ],
+   "checked": "2026-12-29"
+  }
+ ]
+}

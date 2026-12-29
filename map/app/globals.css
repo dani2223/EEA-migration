@@ -2,7 +2,7 @@
   color-scheme: light;
   --sea: #dde3e8; --ink: #1a2027; --muted: #4c5661; --hover: #cdd6dd; --line: #c3ccd4;
   --panel: #fff; --panel-hover: #edf1f4; --link: #0b4f86; --link-hover: #07355b; --focus: #1c6fa3;
-  --mark: #1a2027; --zone: #1a2027; --zone-figure: #323c47; --shadow: rgba(22, 33, 43, 0.18);
+  --edge: rgba(26, 32, 39, 0.09); --mark: #1a2027; --zone: #1a2027; --zone-figure: #323c47; --shadow: rgba(22, 33, 43, 0.18);
   --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
 }
@@ -11,7 +11,7 @@
   --sea: #27313c; --ink: #eef2f5; --muted: #b3bec8; --hover: #384552; --line: #566472;
   --panel: #1b232c; --panel-hover: #2b3641; --link: #8cc6f2; --link-hover: #c0e0fa; --focus: #6bb8f0;
   /* Зона темнее моря, иначе на тёмном фоне она потеряется */
-  --mark: #0f151b; --zone: #090c10; --zone-figure: #252e38; --shadow: rgba(0, 0, 0, 0.4);
+  --edge: rgba(0, 0, 0, 0.24); --mark: #0f151b; --zone: #090c10; --zone-figure: #252e38; --shadow: rgba(0, 0, 0, 0.4);
 }
 * { box-sizing: border-box; }
 body { margin: 0; font: 16px/1.5 var(--sans); color: var(--ink); background: var(--sea); }
@@ -23,30 +23,94 @@ a:hover { color: var(--link-hover); }
 .muted { color: var(--muted); font-size: 14px; }
 .status { padding: 2rem; text-align: center; }
 
-.app {
-  min-height: 100vh; max-width: 1920px; margin: 0 auto; padding: 28px clamp(14px, 3vw, 44px) 32px;
-  display: flex; flex-direction: column; gap: 20px;
-}
-.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px; }
-h1 { font: 600 clamp(22px, 2.5vw, 34px)/1.15 var(--mono); }
+.hidden { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
 
-.theme {
-  display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 4px;
-  border: 0; border-radius: 8px; background: transparent; font-weight: 600;
-}
-.track { width: 48px; height: 28px; padding: 4px; border: 2px solid var(--ink); border-radius: 14px; }
-.knob { display: block; width: 16px; height: 16px; border-radius: 50%; background: var(--ink); transition: transform 0.15s; }
-.theme[aria-checked="true"] .knob { transform: translateX(20px); }
+/* Широкий экран: всё помещается без прокрутки, карта доходит до правого края */
+.app { display: grid; grid-template-columns: 304px minmax(0, 1fr); height: 100dvh; min-height: 520px; }
+.side { display: flex; flex-direction: column; gap: 14px; padding: 18px 16px; overflow-y: auto; }
+.who { display: grid; gap: 10px; }
+h1 { font: 600 22px/1.2 var(--mono); }
 
-.search { position: relative; flex: 0 1 340px; margin-left: auto; }
+.passports { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0; padding: 0; border: 0; }
+.passport {
+  position: relative; display: grid; justify-items: center; gap: 6px; padding: 10px 6px 8px; cursor: pointer;
+  background: var(--panel); border-radius: 12px; font-size: 15px; font-weight: 600; line-height: 1.3;
+}
+.passport:hover { background: var(--panel-hover); }
+.passport input { position: absolute; opacity: 0; }
+.passport:has(:checked) { outline: 3px solid var(--ink); }
+.passport:has(:focus-visible) { outline: 3px solid var(--focus); outline-offset: 2px; }
+.cover { font-family: var(--sans); filter: drop-shadow(0 2px 4px var(--shadow)); transition: transform 0.2s; }
+.passport:has(:checked) .cover { transform: translateY(-2px) rotate(-3deg); }
+
+.chips { display: grid; gap: 6px; }
+.chip {
+  display: flex; align-items: center; gap: 11px; min-height: 50px; padding: 0 12px 0 0; overflow: hidden;
+  border: 0; border-radius: 8px; background: var(--panel); text-align: left; line-height: 1.25;
+}
+.chip:hover { background: var(--panel-hover); }
+.chip:disabled { opacity: 0.55; cursor: default; }
+.chip[aria-pressed="true"] { outline: 3px solid var(--ink); outline-offset: 0; }
+.bar { width: 12px; align-self: stretch; flex: none; }
+.chipText { flex: 1; padding: 5px 0; }
+.chipText b { font-weight: 600; }
+.chipText small { display: block; font-size: 13px; color: var(--muted); }
+.count { font: 600 16px var(--mono); }
+
+.about { font-size: 14px; }
+.about summary { display: flex; align-items: center; min-height: 44px; font-weight: 600; cursor: pointer; }
+.about summary::after { content: "+"; margin-left: auto; padding-right: 12px; font: 600 18px var(--mono); }
+.about[open] summary::after { content: "−"; }
+.about p { margin-top: 8px; }
+.signs { display: grid; gap: 6px; padding: 0; list-style: none; }
+.signs li { display: flex; align-items: center; gap: 8px; }
+.sign { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.square { width: 14px; height: 14px; flex: none; border-radius: 3px; outline: 1px solid var(--line); }
+
+.stage { position: relative; min-width: 0; overflow: hidden; }
+.canvas { position: absolute; inset: 0; }
+/* Лёгкое затемнение по краям, чтобы панели читались поверх карты */
+.canvas::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    linear-gradient(var(--edge), transparent 90px),
+    linear-gradient(to top, var(--edge), transparent 100px),
+    linear-gradient(to right, var(--edge), transparent 50px),
+    linear-gradient(to left, var(--edge), transparent 50px);
+}
+.map { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; overflow: hidden; cursor: grab; }
+.map:active { cursor: grabbing; }
+.land { fill: transparent; cursor: pointer; outline: none; }
+.land:focus-visible { stroke: var(--focus); stroke-width: 3; vector-effect: non-scaling-stroke; }
+.outline { fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linejoin: round; vector-effect: non-scaling-stroke; pointer-events: none; }
+/* Значки и подписи не растут вместе с картой, --px ставит WorldMap */
+.fixed { transform: scale(var(--px, 1)); }
+.label { font: 600 15px var(--sans); text-anchor: middle; fill: var(--ink); stroke: var(--panel); stroke-width: 4; stroke-linejoin: round; paint-order: stroke; }
+/* В полёте узоров нет: их рисование тормозит кадры. После остановки они проявляются уже нужного размера */
+.base { fill-opacity: var(--o); transition: fill-opacity 0.2s; }
+.figures, .labels { animation: appear 0.25s; }
+@keyframes appear { from { opacity: 0; } }
+.moving .base { fill-opacity: calc(0.45 + var(--o) * 0.55); }
+.moving :is(.figures, .labels) { display: none; }
+
+.tip {
+  position: absolute; z-index: 2; display: grid; gap: 2px; width: max-content; max-width: 230px; padding: 9px 13px;
+  font-size: 14px; background: var(--panel); border-radius: 12px; box-shadow: 0 6px 22px var(--shadow); pointer-events: none;
+}
+.tip b { font-size: 15px; font-weight: 600; }
+.tip > span { display: flex; align-items: center; gap: 7px; color: var(--muted); }
+
+.top { position: absolute; z-index: 3; top: 14px; left: 16px; right: 16px; display: flex; justify-content: space-between; gap: 10px; pointer-events: none; }
+.top > *, .controls > *, .ticket { pointer-events: auto; }
+.search { position: relative; flex: 0 1 340px; }
 .search input {
-  width: 100%; height: 48px; padding: 0 16px; font: inherit; color: inherit;
+  width: 100%; height: 46px; padding: 0 16px; font: inherit; color: inherit;
   background: var(--panel); border: 2px solid var(--ink); border-radius: 8px; appearance: none;
 }
 .search input::placeholder { color: var(--muted); opacity: 1; }
 .results {
-  position: absolute; z-index: 10; top: 54px; left: 0; right: 0; padding: 6px; list-style: none;
-  background: var(--panel); border: 2px solid var(--ink); border-radius: 8px;
+  position: absolute; z-index: 10; top: 52px; left: 0; right: 0; padding: 6px; list-style: none;
+  max-height: 60vh; overflow-y: auto; background: var(--panel); border: 2px solid var(--ink); border-radius: 8px;
 }
 .row {
   display: flex; align-items: center; gap: 11px; width: 100%; min-height: 44px; padding: 8px 10px;
@@ -55,101 +119,80 @@ h1 { font: 600 clamp(22px, 2.5vw, 34px)/1.15 var(--mono); }
 .row:hover { background: var(--panel-hover); }
 .dot { width: 12px; height: 12px; flex: none; border-radius: 50%; }
 .empty { padding: 10px; }
-
-.layout {
-  display: grid; gap: 20px 24px; align-items: start;
-  grid-template: "chips map" auto "ticket ticket" auto / 236px minmax(0, 1fr);
+.theme {
+  display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 12px;
+  border: 0; border-radius: 8px; background: var(--panel); font-weight: 600;
 }
-.chips { grid-area: chips; display: grid; gap: 8px; }
-.chip {
-  display: flex; align-items: center; gap: 12px; min-height: 62px; padding: 0 12px 0 0; overflow: hidden;
-  border: 0; border-radius: 8px; background: var(--panel); text-align: left; line-height: 1.3;
-}
-.chip[aria-pressed="true"] { outline: 3px solid var(--ink); outline-offset: 0; }
-.bar { width: 14px; align-self: stretch; flex: none; }
-.chipText { flex: 1; padding: 9px 0; }
-.chipText b { font-weight: 600; }
-.chipText small { display: block; font-size: 14px; color: var(--muted); }
-.count { font: 600 16px var(--mono); }
+.track { width: 48px; height: 28px; padding: 4px; border: 2px solid var(--ink); border-radius: 14px; }
+.knob { display: block; width: 16px; height: 16px; border-radius: 50%; background: var(--ink); transition: transform 0.15s; }
+.theme[aria-checked="true"] .knob { transform: translateX(20px); }
 
-.mapArea { grid-area: map; min-width: 0; position: relative; }
-.canvas { position: relative; aspect-ratio: 1000 / 450; }
-.map { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; overflow: hidden; }
-.land { fill: transparent; cursor: pointer; outline: none; }
-.land:focus-visible { stroke: var(--focus); stroke-width: 3; vector-effect: non-scaling-stroke; }
-.outline { fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linejoin: round; vector-effect: non-scaling-stroke; pointer-events: none; }
-.label { font-family: var(--sans); font-weight: 600; text-anchor: middle; fill: var(--ink); stroke: var(--panel); stroke-linejoin: round; paint-order: stroke; }
-.tip {
-  position: absolute; z-index: 5; display: grid; gap: 2px; width: max-content; max-width: 230px; padding: 9px 13px;
-  font-size: 14px; background: var(--panel); border-radius: 12px; box-shadow: 0 6px 22px var(--shadow); pointer-events: none;
-}
-.tip b { font-size: 15px; font-weight: 600; }
-.tip > span { display: flex; align-items: center; gap: 7px; color: var(--muted); }
-.skip { position: absolute; z-index: 6; left: 0; top: 0; padding: 10px 14px; background: var(--panel); border-radius: 8px; }
-.skip:not(:focus) { clip-path: inset(50%); width: 1px; height: 1px; padding: 0; overflow: hidden; }
-
-.controls { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 6px; }
-.regions { display: flex; flex-wrap: wrap; gap: 4px; }
+.dock { position: absolute; z-index: 1; left: 16px; right: 16px; bottom: 26px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; pointer-events: none; }
+.controls { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.regions, .zoom { display: flex; gap: 2px; background: var(--panel); border-radius: 8px; }
 .regions button { min-height: 44px; padding: 0 13px; border: 0; border-radius: 8px; background: transparent; font-weight: 600; white-space: nowrap; }
-.regions button:hover { background: var(--hover); }
+.regions button:hover { background: var(--panel-hover); }
 .regions button[aria-pressed="true"] { background: var(--ink); color: var(--sea); }
-.zoom { display: flex; flex: none; background: var(--panel); border-radius: 8px; }
+.zoom { flex: none; }
 .zoom button { width: 44px; height: 44px; border: 0; border-radius: 8px; background: transparent; font-size: 22px; line-height: 1; }
 .zoom button:hover { background: var(--panel-hover); }
+.credit { position: absolute; right: 16px; bottom: 4px; font-size: 12px; color: var(--muted); }
 
-.ticket { grid-area: ticket; display: flex; filter: drop-shadow(0 8px 18px var(--shadow)); }
+.ticket { display: flex; max-height: min(40vh, 320px); filter: drop-shadow(0 8px 18px var(--shadow)); }
 .ticketMain {
-  position: relative; flex: 1; min-width: 0; padding: 22px 60px 24px 28px; background: var(--panel); border-radius: 18px;
-  display: flex; flex-direction: column; gap: 14px;
+  position: relative; flex: 1; min-width: 0; padding: 16px 56px 16px 22px; overflow-y: auto; background: var(--panel);
+  border-radius: 16px; display: flex; flex-direction: column; gap: 9px; line-height: 1.45;
 }
-.ticketMain > p, .ticketMain li { max-width: 95ch; }
+.ticketMain > p, .ticketMain li { max-width: 100ch; }
 .ticketMain ul { padding-left: 18px; }
-h2 { font-size: clamp(28px, 3vw, 38px); line-height: 1.1; font-weight: 700; overflow-wrap: break-word; }
-.route { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; }
-.route > span { font-size: clamp(22px, 2.4vw, 30px); font-weight: 600; color: var(--muted); }
+.blank .ticketMain { flex-flow: row wrap; align-items: center; justify-content: space-between; gap: 10px 24px; padding: 12px 20px; }
+.blank h2 { font-size: 22px; }
+h2 { font-size: 28px; line-height: 1.15; font-weight: 700; overflow-wrap: break-word; }
+.route { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; }
+.route > span { font-size: 22px; font-weight: 600; color: var(--muted); }
 .route h2 { min-width: 0; }
-dl { display: flex; flex-wrap: wrap; gap: 12px 44px; }
+dl { display: flex; flex-wrap: wrap; gap: 8px 40px; }
 dt { font-size: 13px; letter-spacing: 0.06em; color: var(--muted); }
-dd { font: 600 18px/1.35 var(--mono); }
+dd { font: 600 17px/1.3 var(--mono); }
 .stub {
-  flex: 0 0 250px; padding: 24px; border-radius: 18px; border-left: 3px dashed var(--sea);
-  display: flex; flex-direction: column; justify-content: space-between; gap: 16px; line-height: 1.4;
+  flex: 0 0 220px; padding: 18px 20px; border-radius: 16px; border-left: 3px dashed var(--sea);
+  display: flex; flex-direction: column; justify-content: space-between; gap: 10px; line-height: 1.35;
 }
-.stub strong { font: 600 25px/1.2 var(--mono); }
-.close { position: absolute; top: 10px; right: 10px; width: 44px; height: 44px; border: 0; border-radius: 8px; background: transparent; font-size: 26px; line-height: 1; }
+.stub strong { font: 600 22px/1.2 var(--mono); }
+.stub svg { height: 32px; }
+.close { position: absolute; top: 8px; right: 8px; width: 44px; height: 44px; border: 0; border-radius: 8px; background: transparent; font-size: 26px; line-height: 1; }
 .close:hover { background: var(--panel-hover); }
-.quick { display: flex; flex-wrap: wrap; gap: 8px; }
+.quick, .zoneRows { display: flex; flex-wrap: wrap; gap: 8px; }
+.zoneRows .row { width: auto; border: 2px solid var(--line); }
 .quick button { min-height: 44px; padding: 0 14px; border: 2px solid var(--line); border-radius: 8px; background: transparent; font-weight: 600; }
 .quick button:hover { background: var(--panel-hover); }
 
-footer { display: grid; gap: 8px; font-size: 14px; }
-footer p { max-width: 110ch; }
-.signs { display: flex; flex-wrap: wrap; gap: 6px 20px; padding: 0; list-style: none; }
-.signs li { display: inline-flex; align-items: center; gap: 8px; }
-.sign { fill: none; stroke: var(--ink); stroke-width: 1.5; }
-.square { width: 14px; height: 14px; border-radius: 3px; outline: 1px solid var(--line); }
-
-@media (max-width: 1000px) {
-  .layout { grid-template: "map" auto "ticket" auto "chips" auto / minmax(0, 1fr); }
-  .chips { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
-}
-@media (max-width: 700px) {
-  .app { padding-top: 18px; gap: 14px; }
-  .top > :first-child { flex: 1 1 200px; }
+/* Узкий экран: паспорт, карта, билет и категории идут друг за другом */
+@media (max-width: 900px) {
+  .app { display: flex; flex-direction: column; height: auto; gap: 14px; padding: 16px 14px 24px; }
+  .side { display: contents; }
+  .stage { order: 1; margin: 0 -14px; overflow: visible; }
+  .chips { order: 2; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .about { order: 3; }
+  .passport { grid-template-columns: auto 1fr; justify-items: start; align-items: center; gap: 12px; }
+  .cover { width: 36px; height: 50px; }
+  .canvas { position: relative; height: clamp(300px, 80vw, 480px); }
   .themeText { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
-  .search { flex: 1 1 100%; order: 1; }
-  .layout { gap: 14px; }
-  /* Карта во всю ширину и выше, чтобы страны было легче нажимать */
-  .canvas { aspect-ratio: 3 / 2; margin: 0 -14px; }
-  .regions { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 3px; margin: -3px; }
+  .top { left: 14px; right: 14px; top: 10px; }
+  .search { flex: 1; }
+  .dock { position: static; padding: 8px 14px 0; }
+  .regions { min-width: 0; overflow-x: auto; scrollbar-width: none; }
+  .credit { position: static; padding: 6px 14px 0; }
+  .ticket { max-height: none; }
+}
+@media (max-width: 600px) {
   .tip { display: none; }
   .ticket { flex-direction: column; }
-  .ticketMain { padding: 18px 18px 20px; }
+  .ticketMain { padding: 16px 18px; }
   .ticketMain h2 { padding-right: 34px; }
-  .stub { flex: none; border-left: 0; border-top: 3px dashed var(--sea); padding: 18px; gap: 8px; }
+  .stub { flex: none; border-left: 0; border-top: 3px dashed var(--sea); padding: 14px 18px; gap: 4px; }
   .stub svg { display: none; }
-  .chips { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .knob { transition: none; }
+  * { transition: none !important; animation: none !important; }
 }

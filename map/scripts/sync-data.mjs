@@ -1,16 +1,22 @@
-// Копирует данные из ../data в public/data и раздаёт странам узоры. Править нужно только ../data.
-import { cpSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+// Собирает данные карты из ../data в public/data и раздаёт странам узоры. Править нужно только ../data.
+import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { assignPatterns } from "./patterns.mjs";
 
 const from = fileURLToPath(new URL("../../data/", import.meta.url));
 const to = fileURLToPath(new URL("../public/data/", import.meta.url));
 const read = (p) => JSON.parse(readFileSync(from + p, "utf8"));
+const write = (p, data) => writeFileSync(to + p, JSON.stringify(data));
 
+rmSync(to, { recursive: true, force: true });
 mkdirSync(to + "geo", { recursive: true });
 for (const f of ["countries-50m.json", "de-facto-osm.geojson"]) cpSync(from + "geo/" + f, to + "geo/" + f);
 
-const visa = read("visa/ru-tourist.json");
-const patterns = assignPatterns(read("geo/countries-50m.json"), visa.entries);
-visa.entries.forEach((e, i) => (e.pattern = patterns[i]));
-writeFileSync(to + "visa.json", JSON.stringify(visa));
+const places = read("places.json");
+const patterns = assignPatterns(read("geo/countries-50m.json"), places);
+places.forEach((p, i) => (p.pattern = patterns[i]));
+
+const passports = read("passports.json");
+write("index.json", { categories: read("categories.json"), places, passports: passports.map(({ file, ...p }) => p) });
+// Правила каждого паспорта в своём файле: браузер скачивает только выбранный
+for (const { id, file } of passports) write(`visa-${id}.json`, read("visa/" + file));
