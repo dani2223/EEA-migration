@@ -146,7 +146,9 @@ function Layers({
         .filter((geo) => String(geo.id) !== ANTARCTICA_ID && geo.svgPath)
         .map((geo) => {
           const zone = geo.properties?.name === ZONE_NAME;
-          return { geo, zone, entry: zone ? null : lookup(geo) };
+          // В обоих файлах rsmKey начинается с geo-0, поэтому добавляем источник
+          const key = (deFacto.includes(geo) ? "osm-" : "atlas-") + geo.rsmKey;
+          return { key, geo, zone, entry: zone ? null : lookup(geo) };
         })
         .sort((a, b) => layer(a) - layer(b)),
     [world, deFacto, lookup],
@@ -189,14 +191,14 @@ function Layers({
   return (
     <>
       <PatternDefs categories={categories} scale={px * (zoom < 2.2 ? 0.8 : 1.15)} />
-      {lands.map(({ geo, zone, entry }) => {
+      {lands.map(({ key, geo, zone, entry }) => {
         const d = geo.svgPath!;
         const active = zone ? selected === "zone" : entry !== null && entry === selected;
         const category = entry?.category ?? "none";
         const { color } = categories[category];
         const name = zone ? "Россия и Украина, зона войны" : `${entry?.name ?? geo.properties?.name}: ${categories[category].label}`;
         return (
-          <g key={geo.rsmKey}>
+          <g key={key}>
             {/* Спорную территорию отделяет от соседей просвет */}
             {entry?.recognition && <path d={d} fill={SEA} stroke={SEA} strokeWidth={gap} strokeLinejoin="round" />}
             {!entry?.recognition && active && <path d={d} fill={SEA} />}
@@ -214,9 +216,9 @@ function Layers({
         );
       })}
 
-      {lands.map(({ geo, zone, entry }) =>
+      {lands.map(({ key, geo, zone, entry }) =>
         (zone ? selected === "zone" : entry && entry === selected) ? (
-          <path key={geo.rsmKey} d={geo.svgPath!} className="outline" />
+          <path key={key} d={geo.svgPath!} className="outline" />
         ) : null,
       )}
 
