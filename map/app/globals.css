@@ -86,12 +86,11 @@ h1 { font: 600 20px/1.2 var(--mono); letter-spacing: -0.02em; }
 /* Значки и подписи не растут вместе с картой, --px ставит WorldMap */
 .fixed { transform: scale(var(--px, 1)); }
 .label { font: 600 15px var(--sans); text-anchor: middle; fill: var(--ink); stroke: var(--panel); stroke-width: 4; stroke-linejoin: round; paint-order: stroke; }
-/* В полёте узоров нет: их рисование тормозит кадры. После остановки они проявляются уже нужного размера */
-.base { fill-opacity: var(--o); transition: fill-opacity 0.2s; }
-.figures, .labels { animation: appear 0.25s; }
+.appear { animation: appear 0.3s; }
 @keyframes appear { from { opacity: 0; } }
-.moving .base { fill-opacity: calc(0.45 + var(--o) * 0.55); }
-.moving :is(.figures, .labels) { display: none; }
+/* В полёте подписи прячем: места для них считаются после остановки */
+.labels { transition: opacity 0.2s; }
+.moving .labels { opacity: 0; }
 
 .tip {
   position: absolute; z-index: 2; display: grid; gap: 2px; width: max-content; max-width: 230px; padding: 9px 13px;
@@ -194,5 +193,5 @@ dd { font: 600 17px/1.3 var(--mono); }
   .stub svg { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; animation: none !important; }
+  * { transition: none !important; animation-duration: 0.01ms !important; }
 }

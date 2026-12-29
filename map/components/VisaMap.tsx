@@ -27,7 +27,9 @@ const NO_SHAPE: Record<string, Spot> = {
   Crimea: { at: [34.2, 45.3], zoom: 8 },
 };
 // Крайние точки суши без Антарктиды
-const [NORTH, SOUTH] = [project([0, 84])![1], project([0, -56])![1]];
+const [NORTH, SOUTH] = [project([11, 84])![1], project([11, -56])![1]];
+// От Таити до Самоа, левее и правее только вода
+const [WEST, EAST] = [-335, 395];
 
 interface Size {
   w: number;
@@ -43,7 +45,7 @@ function frame(x: number, y: number, zoom: number, { w, top, bottom }: Size): Vi
 }
 function worldView(size: Size): View {
   const free = (size.h - size.top - size.bottom) * (WIDTH / size.w);
-  return frame(0, (NORTH + SOUTH) / 2, Math.min(1, free / (SOUTH - NORTH)), size);
+  return frame((WEST + EAST) / 2, (NORTH + SOUTH) / 2, Math.min(WIDTH / (EAST - WEST), free / (SOUTH - NORTH)), size);
 }
 
 async function load<T>(url: string): Promise<T> {
@@ -108,7 +110,7 @@ export default function VisaMap() {
     const watch = new ResizeObserver(([{ contentRect: r }]) => {
       // На широком экране поиск и билет лежат поверх карты, на узком билет под ней
       const over = getComputedStyle(el).position === "absolute";
-      setSize({ w: r.width, h: r.height, top: over ? 28 : 58, bottom: over ? 170 : 8 });
+      setSize({ w: r.width, h: r.height, top: over ? 18 : 50, bottom: over ? 140 : 4 });
     });
     watch.observe(el);
     return () => watch.disconnect();

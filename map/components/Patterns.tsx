@@ -37,22 +37,23 @@ const FIGURES: { width: number; height: number; draw: (color: string) => ReactEl
   { width: 8, height: 8, draw: (c) => <circle cx={4} cy={4} r={2.5} stroke={c} strokeWidth={1.5} fill="none" /> },
 ];
 
-export const patternUrl = (category: Category, pattern: number) => `url(#fig-${category}-${pattern})`;
-export const ZONE_PATTERN = "url(#fig-zone)";
+// id различает два слоя с узорами разного размера
+export const patternUrl = (id: string, category: Category, pattern: number) => `url(#${id}-${category}-${pattern})`;
+export const zoneUrl = (id: string) => `url(#${id}-zone)`;
 
 /** scale держит размер фигур на экране одинаковым при любом приближении */
-export function PatternDefs({ categories, scale }: { categories: Record<Category, CategoryInfo>; scale: number }) {
+export function PatternDefs({ id: prefix, categories, scale }: { id: string; categories: Record<Category, CategoryInfo>; scale: number }) {
   const common = { patternUnits: "userSpaceOnUse", patternTransform: `scale(${scale})` } as const;
   return (
     <defs>
       {Object.entries(categories).flatMap(([id, { color }]) =>
         FIGURES.map((f, n) => (
-          <pattern key={id + n} id={`fig-${id}-${n}`} width={f.width} height={f.height} {...common}>
+          <pattern key={id + n} id={`${prefix}-${id}-${n}`} width={f.width} height={f.height} {...common}>
             {f.draw(color)}
           </pattern>
         )),
       )}
-      <pattern id="fig-zone" width={14} height={14} {...common}>
+      <pattern id={`${prefix}-zone`} width={14} height={14} {...common}>
         <path d="M3.5 0.8L6.2 3.5L3.5 6.2L0.8 3.5ZM10.5 7.8L13.2 10.5L10.5 13.2L7.8 10.5Z" fill="var(--zone-figure)" />
       </pattern>
     </defs>

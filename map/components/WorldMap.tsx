@@ -1,13 +1,14 @@
 "use client";
 
 import { geoArea, geoBounds, geoCentroid, geoNaturalEarth1, geoPath } from "d3-geo";
+import { geoStitch } from "d3-geo-projection";
 import { interpolateZoom } from "d3-interpolate";
 import { select, type Selection } from "d3-selection";
 import { zoom as d3zoom, zoomIdentity, type ZoomBehavior } from "d3-zoom";
 import type { Feature, Geometry, Polygon } from "geojson";
-import { memo, useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent, type MouseEvent } from "react";
+import { memo, useEffect, useId, useMemo, useRef, useState, type KeyboardEvent, type MouseEvent } from "react";
 import { ComposableMap, Marker, useGeographies } from "react-simple-maps";
-import { BASE_OPACITY, PatternDefs, ZONE_PATTERN, patternUrl } from "@/components/Patterns";
+import { BASE_OPACITY, PatternDefs, patternUrl, zoneUrl } from "@/components/Patterns";
 import {
   ANTARCTICA_ID,
   ZONE_COLOR,
@@ -46,11 +47,15 @@ function largest(geo: Feature<Geometry>): Feature<Geometry> {
     .reduce((a, b) => (geoArea(b) > geoArea(a) ? b : a));
 }
 
+// Данные разрезаны по 180-му меридиану, сшиваем их обратно
+const stitch = (shapes: Feature<Geometry>[]) => shapes.map((s) => geoStitch(s));
+
 // Порядок слоёв: зона, страны, спорные территории. Верхние перекрывают нижние своим просветом
 const layer = (l: { zone: boolean; entry: VisaEntry | null }) => (l.zone ? 0 : l.entry?.recognition ? 2 : 1);
 
 // Размер контура на карте мира в единицах viewBox
-export const project = geoNaturalEarth1().scale(145).translate([0, 0]);
+// Поворот на 11° ставит край карты в Берингов пролив, чтобы Чукотка не отрывалась от материка
+export const project = geoNaturalEarth1().rotate([-11, 0]).scale(145).translate([0, 0]);
 const worldPath = geoPath(project);
 function sizeOf(shape: Feature<Geometry>): number {
   const [[x0, y0], [x1, y1]] = worldPath.bounds(shape);
@@ -219,7 +224,7 @@ export default memo(WorldMap);
 const Layers = memo(function Layers({
   entries, categories, lookup, shapes, pixels, zoom, selected, filter, pin, onSelect, onHover,
 }: LayerProps & { zoom: number }) {
-  const { geographies: world } = useGeographies({ geography: FILES[0] });
+  const { geographies: world } = useGeographies({ geography: FILES[0], parseGeographies: stitch });
   const { geographies: deFacto } = useGeographies({ geography: FILES[1] });
   const px = WIDTH / pixels / zoom; // один пиксель экрана в единицах карты
 
@@ -268,41 +273,35 @@ const Layers = memo(function Layers({
   });
 
   const isLarge = (size: number) => size / px > 6;
+  const scale = px * (zoom < 2.2 ? 0.8 : 1.15);
+  /** Размер узоров прежнего слоя, пока новый проявляется */
+  const [before, setBefore] = useState(scale);
   const labels = placeLabels(spots, px, selected);
   const gap = 2 * Math.min(3, 1 + zoom * 0.35); // половина уходит под саму территорию
   const dot = pixels < 600 && zoom < 2 ? 0.75 : 1; // на телефоне карта мира мелкая
   return (
     <>
-      <PatternDefs categories={categories} scale={px * (zoom < 2.2 ? 0.8 : 1.15)} />
-      {lands.map(({ key, geo, zone, entry }) => {
-        const d = geo.svgPath!;
-        const active = zone ? selected === "zone" : entry !== null && entry === selected;
-        const category = entry?.category ?? "none";
-        const { color } = categories[category];
-        const name = zone ? "Россия и Украина, зона войны" : `${entry?.name ?? geo.properties?.name}: ${categories[category].label}`;
-        return (
-          <g key={key}>
-            {/* Спорную территорию отделяет от соседей просвет */}
-            {entry?.recognition && <path d={d} fill={SEA} stroke={SEA} strokeWidth={gap} strokeLinejoin="round" vectorEffect="non-scaling-stroke" />}
-            {!entry?.recognition && active && <path d={d} fill={SEA} />}
-            <g opacity={zone && filter ? FADED : zone ? 1 : fade(entry)}>
-              <path
-                d={d}
-                className="base"
-                fill={zone ? ZONE_COLOR : color}
-                style={{ "--o": zone ? 1 : active || category === "home" ? 0.66 : BASE_OPACITY[entry?.pattern ?? 0] } as CSSProperties}
-              />
-              <path d={d} className="figures" fill={zone ? ZONE_PATTERN : patternUrl(category, entry?.pattern ?? 0)} />
-            </g>
-            <path
-              d={d}
-              className="land"
-              data-name={zone ? ZONE_NAME : entry?.country}
-              {...events(zone ? "zone" : entry, name)}
-            />
-          </g>
-        );
-      })}
+      {/* Новый слой проявляется поверх прежнего, поэтому узоры меняют размер без мигания */}
+      {(before === scale ? [scale] : [before, scale]).map((value, i) => (
+        <g key={value} className={i ? "appear" : undefined} onAnimationEnd={() => setBefore(scale)}>
+          <Paint lands={lands} categories={categories} selected={selected} filter={filter} gap={gap} scale={value} />
+        </g>
+      ))}
+
+      {lands.map(({ key, geo, zone, entry }) => (
+        <path
+          key={key}
+          d={geo.svgPath!}
+          className="land"
+          data-name={zone ? ZONE_NAME : entry?.country}
+          {...events(
+            zone ? "zone" : entry,
+            zone
+              ? "Россия и Украина, зона войны"
+              : `${entry?.name ?? geo.properties?.name}: ${categories[entry?.category ?? "none"].label}`,
+          )}
+        />
+      ))}
 
       {lands.map(({ key, geo, zone, entry }) =>
         (zone ? selected === "zone" : entry && entry === selected) ? (
@@ -358,6 +357,51 @@ const Layers = memo(function Layers({
           </Marker>
         ))}
       </g>
+    </>
+  );
+});
+
+interface Land {
+  key: string;
+  geo: Feature<Geometry> & { svgPath: string | null };
+  zone: boolean;
+  entry: VisaEntry | null;
+}
+
+/** Заливка всех стран с узором заданного размера */
+const Paint = memo(function Paint({ lands, categories, selected, filter, gap, scale }: {
+  lands: Land[];
+  categories: Categories;
+  selected: Selected;
+  filter: Category | null;
+  gap: number;
+  scale: number;
+}) {
+  const id = useId();
+  return (
+    <>
+      <PatternDefs id={id} categories={categories} scale={scale} />
+      {lands.map(({ key, geo, zone, entry }) => {
+        const d = geo.svgPath!;
+        const active = zone ? selected === "zone" : entry !== null && entry === selected;
+        const category = entry?.category ?? "none";
+        const pattern = entry?.pattern ?? 0;
+        const opacity = zone ? 1 : active || category === "home" ? 0.66 : BASE_OPACITY[pattern];
+        return (
+          <g key={key}>
+            {/* Непрозрачная подложка закрывает прежний слой. У спорной территории она шире и отделяет её от соседей */}
+            <path
+              d={d}
+              fill={SEA}
+              {...(entry?.recognition && { stroke: SEA, strokeWidth: gap, strokeLinejoin: "round", vectorEffect: "non-scaling-stroke" })}
+            />
+            <g opacity={filter && entry?.category !== filter ? FADED : undefined}>
+              <path d={d} fill={zone ? ZONE_COLOR : categories[category].color} fillOpacity={opacity} />
+              <path d={d} fill={zone ? zoneUrl(id) : patternUrl(id, category, pattern)} />
+            </g>
+          </g>
+        );
+      })}
     </>
   );
 });
