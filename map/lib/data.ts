@@ -23,7 +23,7 @@ export interface VisaEntry {
   category: Category;
   disputed?: boolean;
   /** Государство, которое не признают (none) или признают не все (partial) */
-  recognition?: "none" | "partial";
+  recognition?: "none" | "partial" | "disputed";
   /** Входит в чёрную зону без своего контура */
   zone?: boolean;
   /** Страна, которой принадлежит территория с особым статусом */
@@ -47,6 +47,9 @@ export interface CategoryInfo {
   color: string;
   /** Цвет текста на фоне color */
   ink: string;
+  /** Те же цвета для тёмной темы */
+  color_dark: string;
+  ink_dark: string;
   label: string;
   sub: string;
   verdict: string;
@@ -62,7 +65,7 @@ export interface VisaData {
 
 /** Общий контур России и Украины без границы между ними */
 export const ZONE_NAME = "Russia and Ukraine";
-export const ZONE_COLOR = "#1A2027";
+export const ZONE_COLOR = "var(--zone)"; // задан в globals.css для обеих тем
 export const ANTARCTICA_ID = "010";
 
 export interface GeoLike {

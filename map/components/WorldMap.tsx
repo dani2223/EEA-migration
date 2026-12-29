@@ -25,8 +25,8 @@ export type Shapes = Map<VisaEntry, Feature<Geometry>>;
 
 export const WIDTH = 800;
 export const MAX_ZOOM = 140;
-const SEA = "#DDE3E8";
-const INK = "#1A2027";
+const SEA = "var(--sea)";
+const INK = "var(--ink)";
 const FADED = 0.16;
 const FILES = ["data/geo/countries-50m.json", "data/geo/de-facto-osm.geojson"];
 // Вблизи название ставим рядом с узкой страной, а не поверх неё
@@ -40,6 +40,9 @@ function largest(geo: Feature<Geometry>): Feature<Geometry> {
     .map((coordinates): Feature<Polygon> => ({ type: "Feature", properties: {}, geometry: { type: "Polygon", coordinates } }))
     .reduce((a, b) => (geoArea(b) > geoArea(a) ? b : a));
 }
+
+// Порядок слоёв: зона, страны, спорные территории. Верхние перекрывают нижние своим просветом
+const layer = (l: { zone: boolean; entry: VisaEntry | null }) => (l.zone ? 0 : l.entry?.recognition ? 2 : 1);
 
 // Размер контура на карте мира в единицах viewBox
 const project = geoNaturalEarth1().scale(145);
@@ -137,7 +140,6 @@ function Layers({
   const { geographies: deFacto } = useGeographies({ geography: FILES[1] });
   const px = WIDTH / pixels / zoom; // один пиксель экрана в единицах карты
 
-  // Чёрная зона внизу, спорные территории сверху
   const lands = useMemo(
     () =>
       [...world, ...deFacto]
@@ -146,7 +148,7 @@ function Layers({
           const zone = geo.properties?.name === ZONE_NAME;
           return { geo, zone, entry: zone ? null : lookup(geo) };
         })
-        .sort((a, b) => Number(b.zone) - Number(a.zone)),
+        .sort((a, b) => layer(a) - layer(b)),
     [world, deFacto, lookup],
   );
 
@@ -182,6 +184,7 @@ function Layers({
 
   const isLarge = (size: number) => size / px > 6;
   const labels = placeLabels(spots, px, selected);
+  const gap = 2 * px * Math.min(3, 1 + zoom * 0.35); // половина уходит под саму территорию
   const dot = pixels < 600 && zoom < 2 ? 0.75 : 1; // на телефоне карта мира мелкая
   return (
     <>
@@ -194,7 +197,9 @@ function Layers({
         const name = zone ? "Россия и Украина, зона войны" : `${entry?.name ?? geo.properties?.name}: ${categories[category].label}`;
         return (
           <g key={geo.rsmKey}>
-            {(entry?.recognition || active) && <path d={d} fill={SEA} />}
+            {/* Спорную территорию отделяет от соседей просвет */}
+            {entry?.recognition && <path d={d} fill={SEA} stroke={SEA} strokeWidth={gap} strokeLinejoin="round" />}
+            {!entry?.recognition && active && <path d={d} fill={SEA} />}
             <g opacity={zone && filter ? FADED : zone ? 1 : fade(entry)}>
               <path d={d} fill={zone ? ZONE_COLOR : color} fillOpacity={zone ? 1 : active ? 0.66 : BASE_OPACITY[entry?.pattern ?? 0]} />
               <path d={d} fill={zone ? ZONE_PATTERN : patternUrl(category, entry?.pattern ?? 0)} />
@@ -219,10 +224,19 @@ function Layers({
       {spots.map(({ entry: e, at, size }) => {
         if (e.zone || (!e.territory_of && isLarge(size))) return null;
         const r = (e.territory_of ? 3.8 : 3.2) * (e === selected ? 1.5 : 1) * dot * px;
-        const look = { fill: categories[e.category].color, stroke: INK, strokeWidth: 0.9 * px };
+        const look = { fill: categories[e.category].color, stroke: "var(--mark)", strokeWidth: 0.9 * px };
         return (
           <Marker key={e.country} coordinates={at} opacity={fade(e)}>
-            {e.territory_of ? <path d={`M0 ${-r}L${r} 0L0 ${r}L${-r} 0Z`} {...look} /> : <circle r={r} {...look} />}
+            {e.recognition ? (
+              <>
+                <circle r={r * 1.45} {...look} fill={SEA} />
+                <circle r={r * 0.85} fill="none" stroke={look.fill} strokeWidth={r * 0.55} />
+              </>
+            ) : e.territory_of ? (
+              <path d={`M0 ${-r}L${r} 0L0 ${r}L${-r} 0Z`} {...look} />
+            ) : (
+              <circle r={r} {...look} />
+            )}
             <circle
               r={9 * px}
               className="land"
@@ -236,7 +250,7 @@ function Layers({
 
       {pin && (
         <Marker coordinates={pin}>
-          <circle r={14 * px} fill="none" stroke="#FFFFFF" strokeWidth={6 * px} />
+          <circle r={14 * px} fill="none" stroke="var(--panel)" strokeWidth={6 * px} />
           <circle r={14 * px} fill="none" stroke={INK} strokeWidth={2 * px} />
         </Marker>
       )}

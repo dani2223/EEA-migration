@@ -2,7 +2,7 @@ import type { ReactElement } from "react";
 import type { Category, CategoryInfo } from "@/lib/data";
 
 /** Плотность подложки под узором: соседи отличаются ещё и тоном. Порядок как в scripts/patterns.mjs */
-export const BASE_OPACITY = [0.1, 0.5, 0.3, 0.06, 0.62, 0];
+export const BASE_OPACITY = [0.1, 0.5, 0.3, 0.06, 0.62, 0.22];
 
 const FIGURES: { width: number; height: number; draw: (color: string) => ReactElement }[] = [
   {
@@ -53,7 +53,7 @@ export function PatternDefs({ categories, scale }: { categories: Record<Category
         )),
       )}
       <pattern id="fig-zone" width={14} height={14} {...common}>
-        <path d="M3.5 0.8L6.2 3.5L3.5 6.2L0.8 3.5ZM10.5 7.8L13.2 10.5L10.5 13.2L7.8 10.5Z" fill="#323C47" />
+        <path d="M3.5 0.8L6.2 3.5L3.5 6.2L0.8 3.5ZM10.5 7.8L13.2 10.5L10.5 13.2L7.8 10.5Z" fill="var(--zone-figure)" />
       </pattern>
     </defs>
   );

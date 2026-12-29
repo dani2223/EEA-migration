@@ -32,6 +32,7 @@ export default function VisaMap() {
   const [query, setQuery] = useState("");
   const [view, setView] = useState<View>(HOME);
   const [size, setSize] = useState({ w: 0, h: 0 });
+  const [dark, setDark] = useState(false);
   const shapes = useRef<Shapes>(new Map());
   const box = useRef<HTMLDivElement>(null);
 
@@ -53,6 +54,26 @@ export default function VisaMap() {
     return () => watch.disconnect();
   }, [data]);
 
+  // Тему до первой отрисовки ставит скрипт в layout.tsx
+  useEffect(() => setDark(document.documentElement.dataset.theme === "dark"), []);
+  const switchTheme = () => {
+    const next = dark ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    try {
+      localStorage.setItem("theme", next);
+    } catch {
+      // Хранилище может быть запрещено, тогда тема не запомнится
+    }
+    setDark(!dark);
+  };
+
+  const cats = useMemo(() => {
+    if (!data) return null;
+    const all = Object.entries(data._meta.categories);
+    return Object.fromEntries(
+      all.map(([id, c]) => [id, dark ? { ...c, color: c.color_dark, ink: c.ink_dark } : c]),
+    ) as VisaData["_meta"]["categories"];
+  }, [data, dark]);
   const lookup = useMemo(() => (data ? buildLookup(data.entries) : null), [data]);
   const matches = useMemo(() => (data ? search(data.entries, query) : []), [data, query]);
   const select = useCallback((s: Selected) => {
@@ -71,9 +92,8 @@ export default function VisaMap() {
   }, [select]);
 
   if (failed) return <div className="status">Не удалось загрузить данные о визах</div>;
-  if (!data || !lookup) return <div className="status">Загрузка карты…</div>;
+  if (!data || !lookup || !cats) return <div className="status">Загрузка карты…</div>;
 
-  const cats = data._meta.categories;
   const find = (e: VisaEntry) => {
     const shape = shapes.current.get(e);
     const point = NO_SHAPE[e.country] ?? (e.point && { center: e.point, zoom: 8 });
@@ -129,6 +149,13 @@ export default function VisaMap() {
             </ul>
           )}
         </form>
+        <button type="button" role="switch" aria-checked={dark} className="theme" onClick={switchTheme}>
+          <svg aria-hidden width="18" height="18" viewBox="0 0 18 18" fill="currentColor">
+            <path d="M7 1.5A7.8 7.8 0 1 0 16.5 11A6.6 6.6 0 0 1 7 1.5Z" />
+          </svg>
+          <span className="themeText">Тёмная тема</span>
+          <span className="track"><span className="knob" /></span>
+        </button>
       </header>
 
       <main className="layout">
@@ -218,7 +245,7 @@ export default function VisaMap() {
             <svg aria-hidden width="32" height="14">
               {[5, 16, 27].map((x) => <circle key={x} cx={x} cy="7" r="3.2" className="sign" />)}
             </svg>
-            Спорная территория, узор из колец
+            Спорная территория, кольца и просвет вокруг
           </li>
           <li><span className="square" style={{ background: ZONE_COLOR }} />Зона войны, границы не показаны</li>
           <li><span className="square" style={{ background: cats.none.color }} />{cats.none.label}</li>

@@ -42,9 +42,9 @@ test("Россия, Украина и Крым входят в один конт
   assert.deepEqual(entries.filter((e) => e.zone).map((e) => e.country), ["Ukraine", "Crimea"]);
 });
 
-test("непризнанные государства отмечены, Израиль нет", () => {
+test("спорные территории отмечены, Израиль нет", () => {
   const marked = entries.filter((e) => e.recognition);
-  assert.equal(marked.length, 9);
+  assert.equal(marked.length, 10);
   const names = new Set([...shapes, ...deFacto].map((g) => g.properties.name));
   for (const e of marked) assert.ok(names.has(e.atlas_name ?? e.country), e.country);
   assert.equal(get("Israel").recognition, undefined);
@@ -103,7 +103,9 @@ test("текст на цвете категории читается", () => {
     return 0.2126 * r + 0.7152 * g + 0.0722 * b;
   };
   for (const [id, c] of Object.entries(_meta.categories)) {
-    const [a, b] = [light(c.color), light(c.ink)].sort((x, y) => y - x);
-    assert.ok((a + 0.05) / (b + 0.05) >= 4.5, id);
+    for (const pair of [[c.color, c.ink], [c.color_dark, c.ink_dark]]) {
+      const [a, b] = pair.map(light).sort((x, y) => y - x);
+      assert.ok((a + 0.05) / (b + 0.05) >= 4.5, `${id}: ${pair}`);
+    }
   }
 });
