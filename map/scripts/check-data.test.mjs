@@ -1,10 +1,12 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
+import { DISPUTED_PATTERN, assignPatterns, borders } from "./patterns.mjs";
 
 const read = (p) => JSON.parse(readFileSync(new URL("../../data/" + p, import.meta.url), "utf8"));
 const { _meta, entries } = read("visa/ru-tourist.json");
-const shapes = read("geo/countries-50m.json").objects.countries.geometries;
+const topology = read("geo/countries-50m.json");
+const shapes = topology.objects.countries.geometries;
 const deFacto = read("geo/de-facto-osm.geojson").features;
 const get = (country) => entries.find((e) => e.country === country);
 
@@ -40,7 +42,7 @@ test("Россия, Украина и Крым входят в один конт
   assert.deepEqual(entries.filter((e) => e.zone).map((e) => e.country), ["Ukraine", "Crimea"]);
 });
 
-test("пунктир есть у непризнанных государств и нет у Израиля", () => {
+test("непризнанные государства отмечены, Израиль нет", () => {
   const marked = entries.filter((e) => e.recognition);
   assert.equal(marked.length, 9);
   const names = new Set([...shapes, ...deFacto].map((g) => g.properties.name));
@@ -77,5 +79,31 @@ test("у каждой записи есть место на карте", () => {
 test("кто не выдаёт туристические визы, тот тёмно-красный", () => {
   for (const e of entries.filter((x) => x.tourist_visa)) {
     assert.equal(e.category, e.tourist_visa === "issued" ? "visa_strict" : "refused", e.country);
+  }
+});
+
+test("у соседних стран разные узоры, кольца только у спорных территорий", () => {
+  const patterns = assignPatterns(topology, entries);
+  const { near } = borders(topology, entries);
+  let pairs = 0;
+  near.forEach((list, i) => {
+    for (const j of list) {
+      if (j < i) continue;
+      pairs++;
+      assert.notEqual(patterns[i], patterns[j], `${entries[i].name} и ${entries[j].name}`);
+    }
+  });
+  assert.ok(pairs > 250, `мало соседей: ${pairs}`);
+  entries.forEach((e, i) => assert.equal(patterns[i] === DISPUTED_PATTERN, Boolean(e.recognition), e.name));
+});
+
+test("текст на цвете категории читается", () => {
+  const light = (hex) => {
+    const [r, g, b] = [1, 3, 5].map((k) => parseInt(hex.slice(k, k + 2), 16) / 255).map((v) => (v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  };
+  for (const [id, c] of Object.entries(_meta.categories)) {
+    const [a, b] = [light(c.color), light(c.ink)].sort((x, y) => y - x);
+    assert.ok((a + 0.05) / (b + 0.05) >= 4.5, id);
   }
 });

@@ -39,19 +39,30 @@ export interface VisaEntry {
   sources: { title: string; url: string }[];
   checked: string;
   status: string;
+  /** Номер узора, его раздаёт scripts/patterns.mjs */
+  pattern: number;
+}
+
+export interface CategoryInfo {
+  color: string;
+  /** Цвет текста на фоне color */
+  ink: string;
+  label: string;
+  sub: string;
+  verdict: string;
 }
 
 export interface VisaData {
   _meta: {
     retrieved_at: string;
-    categories: Record<Category, { color: string; label: string }>;
+    categories: Record<Category, CategoryInfo>;
   };
   entries: VisaEntry[];
 }
 
 /** Общий контур России и Украины без границы между ними */
 export const ZONE_NAME = "Russia and Ukraine";
-export const ZONE_COLOR = "#000000";
+export const ZONE_COLOR = "#1A2027";
 export const ANTARCTICA_ID = "010";
 
 export interface GeoLike {
