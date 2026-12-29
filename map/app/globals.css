@@ -29,7 +29,8 @@ a:hover { color: var(--link-hover); }
 .app { display: grid; grid-template-columns: 304px minmax(0, 1fr); height: 100dvh; min-height: 520px; }
 .side { display: flex; flex-direction: column; gap: 14px; padding: 18px 16px; overflow-y: auto; }
 .who { display: grid; gap: 10px; }
-h1 { font: 600 22px/1.2 var(--mono); }
+.title { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: -8px 0 -6px; }
+h1 { font: 600 20px/1.2 var(--mono); letter-spacing: -0.02em; }
 
 .passports { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0; padding: 0; border: 0; }
 .passport {
@@ -69,11 +70,10 @@ h1 { font: 600 22px/1.2 var(--mono); }
 
 .stage { position: relative; min-width: 0; overflow: hidden; }
 .canvas { position: absolute; inset: 0; }
-/* Лёгкое затемнение по краям, чтобы панели читались поверх карты */
+/* Лёгкое затемнение по бокам и снизу. Сверху его нет, чтобы карта не обрывалась полосой */
 .canvas::after {
   content: ""; position: absolute; inset: 0; pointer-events: none;
   background:
-    linear-gradient(var(--edge), transparent 90px),
     linear-gradient(to top, var(--edge), transparent 100px),
     linear-gradient(to right, var(--edge), transparent 50px),
     linear-gradient(to left, var(--edge), transparent 50px);
@@ -102,15 +102,15 @@ h1 { font: 600 22px/1.2 var(--mono); }
 
 .top { position: absolute; z-index: 3; top: 14px; left: 16px; right: 16px; display: flex; justify-content: space-between; gap: 10px; pointer-events: none; }
 .top > *, .controls > *, .ticket { pointer-events: auto; }
-.search { position: relative; flex: 0 1 340px; }
+.search { position: relative; flex: 0 1 230px; }
 .search input {
-  width: 100%; height: 46px; padding: 0 16px; font: inherit; color: inherit;
-  background: var(--panel); border: 2px solid var(--ink); border-radius: 8px; appearance: none;
+  width: 100%; height: 40px; padding: 0 14px; font: inherit; color: inherit;
+  background: var(--panel); border: 0; border-radius: 8px; box-shadow: 0 3px 12px var(--shadow); appearance: none;
 }
 .search input::placeholder { color: var(--muted); opacity: 1; }
 .results {
-  position: absolute; z-index: 10; top: 52px; left: 0; right: 0; padding: 6px; list-style: none;
-  max-height: 60vh; overflow-y: auto; background: var(--panel); border: 2px solid var(--ink); border-radius: 8px;
+  position: absolute; z-index: 10; top: 46px; left: 0; width: max(100%, 280px); padding: 6px; list-style: none;
+  max-height: 60vh; overflow-y: auto; background: var(--panel); border-radius: 8px; box-shadow: 0 6px 22px var(--shadow);
 }
 .row {
   display: flex; align-items: center; gap: 11px; width: 100%; min-height: 44px; padding: 8px 10px;
@@ -120,12 +120,12 @@ h1 { font: 600 22px/1.2 var(--mono); }
 .dot { width: 12px; height: 12px; flex: none; border-radius: 50%; }
 .empty { padding: 10px; }
 .theme {
-  display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 12px;
-  border: 0; border-radius: 8px; background: var(--panel); font-weight: 600;
+  display: flex; align-items: center; gap: 6px; flex: none; min-width: 44px; min-height: 44px; padding: 0;
+  border: 0; border-radius: 8px; background: transparent;
 }
-.track { width: 48px; height: 28px; padding: 4px; border: 2px solid var(--ink); border-radius: 14px; }
-.knob { display: block; width: 16px; height: 16px; border-radius: 50%; background: var(--ink); transition: transform 0.15s; }
-.theme[aria-checked="true"] .knob { transform: translateX(20px); }
+.track { width: 34px; height: 20px; padding: 3px; border: 2px solid var(--ink); border-radius: 10px; }
+.knob { display: block; width: 10px; height: 10px; border-radius: 50%; background: var(--ink); transition: transform 0.15s; }
+.theme[aria-checked="true"] .knob { transform: translateX(14px); }
 
 .dock { position: absolute; z-index: 1; left: 16px; right: 16px; bottom: 26px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; pointer-events: none; }
 .controls { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
@@ -177,9 +177,9 @@ dd { font: 600 17px/1.3 var(--mono); }
   .passport { grid-template-columns: auto 1fr; justify-items: start; align-items: center; gap: 12px; }
   .cover { width: 36px; height: 50px; }
   .canvas { position: relative; height: clamp(300px, 80vw, 480px); }
-  .themeText { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
-  .top { left: 14px; right: 14px; top: 10px; }
-  .search { flex: 1; }
+  .canvas::after { display: none; }
+  .top { left: 14px; right: 14px; top: 4px; }
+  .search input { height: 44px; }
   .dock { position: static; padding: 8px 14px 0; }
   .regions { min-width: 0; overflow-x: auto; scrollbar-width: none; }
   .credit { position: static; padding: 6px 14px 0; }

@@ -108,7 +108,7 @@ export default function VisaMap() {
     const watch = new ResizeObserver(([{ contentRect: r }]) => {
       // На широком экране поиск и билет лежат поверх карты, на узком билет под ней
       const over = getComputedStyle(el).position === "absolute";
-      setSize({ w: r.width, h: r.height, top: 72, bottom: over ? 170 : 8 });
+      setSize({ w: r.width, h: r.height, top: over ? 28 : 58, bottom: over ? 170 : 8 });
     });
     watch.observe(el);
     return () => watch.disconnect();
@@ -197,7 +197,15 @@ export default function VisaMap() {
     <div className="app">
       <aside className="side">
         <div className="who">
-          <h1>Вылет с паспортом</h1>
+          <div className="title">
+            <h1>Вылет с паспортом</h1>
+            <button type="button" role="switch" aria-checked={dark} aria-label="Тёмная тема" title="Тёмная тема" className="theme" onClick={switchTheme}>
+              <svg aria-hidden width="14" height="14" viewBox="0 0 18 18" fill="currentColor">
+                <path d="M7 1.5A7.8 7.8 0 1 0 16.5 11A6.6 6.6 0 0 1 7 1.5Z" />
+              </svg>
+              <span className="track"><span className="knob" /></span>
+            </button>
+          </div>
           <PassportPicker passports={index.passports} value={passportId} onChange={setPassportId} />
           <p className="muted">Туризм. Данные на {ruDate(current._meta.retrieved_at)}</p>
         </div>
@@ -321,13 +329,6 @@ export default function VisaMap() {
               </ul>
             )}
           </form>
-          <button type="button" role="switch" aria-checked={dark} className="theme" onClick={switchTheme}>
-            <svg aria-hidden width="18" height="18" viewBox="0 0 18 18" fill="currentColor">
-              <path d="M7 1.5A7.8 7.8 0 1 0 16.5 11A6.6 6.6 0 0 1 7 1.5Z" />
-            </svg>
-            <span className="themeText">Тёмная тема</span>
-            <span className="track"><span className="knob" /></span>
-          </button>
         </div>
 
         <div className="dock" ref={dock}>
