@@ -45,9 +45,16 @@ export interface Rule {
   stay: string | null;
   explanation: string | null;
   perks?: Perk[];
-  sources: { title: string; url: string }[];
+  /** Примечание из источника на языке оригинала */
+  note?: string;
+  sources: Source[];
   checked: string;
   status: string;
+}
+
+export interface Source {
+  title: string;
+  url: string;
 }
 
 export type VisaEntry = Place & Rule;
@@ -57,9 +64,11 @@ export interface Passport {
   /** Поле country своей страны в places.json */
   country: string;
   name: string;
-  title: string;
+  /** Упрощённая обложка: цвет и подпись */
   cover: string;
   cover_text: string;
+  /** Другие названия страны для поиска */
+  aliases?: string[];
 }
 
 export interface CategoryInfo {
@@ -85,12 +94,14 @@ export interface MapIndex {
 
 /** public/data/visa-<id>.json */
 export interface VisaRules {
-  _meta: { retrieved_at: string; source: string };
-  entries: Rule[];
+  _meta: { retrieved_at: string; source: string; defaults?: Defaults };
+  entries: (Omit<Rule, keyof Defaults | "stay" | "explanation"> & Partial<Rule>)[];
 }
+/** Общее для всех строк файла, чтобы не повторять в каждой */
+type Defaults = Pick<Rule, "sources" | "checked" | "status">;
 
-export function joinRules(places: Place[], rules: Rule[]): VisaEntry[] {
-  const byCountry = new Map(rules.map((r) => [r.country, r]));
+export function joinRules(places: Place[], { _meta, entries }: VisaRules): VisaEntry[] {
+  const byCountry = new Map(entries.map((r) => [r.country, { stay: null, explanation: null, ..._meta.defaults, ...r } as Rule]));
   return places.flatMap((p) => {
     const rule = byCountry.get(p.country);
     return rule ? [{ ...p, ...rule }] : [];
@@ -123,7 +134,7 @@ export function buildLookup(entries: VisaEntry[]): Lookup {
   };
 }
 
-const norm = (s: string) => s.toLowerCase().replace(/ё/g, "е").replace(/[-—\s]+/g, " ").trim();
+export const norm = (s: string) => s.toLowerCase().replace(/ё/g, "е").replace(/[-—\s]+/g, " ").trim();
 
 // Сначала названия, которые начинаются с запроса, потом остальные совпадения
 export function search(entries: VisaEntry[], query: string, limit = 8): VisaEntry[] {

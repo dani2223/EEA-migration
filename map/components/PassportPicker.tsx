@@ -1,4 +1,7 @@
-import type { Passport } from "@/lib/data";
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { norm, type Passport } from "@/lib/data";
 
 /** Упрощённая обложка: цвет, название страны и глобус вместо герба */
 function Cover({ passport: p }: { passport: Passport }) {
@@ -13,28 +16,93 @@ function Cover({ passport: p }: { passport: Passport }) {
         <rect x="20" y="52" width="10" height="5" rx="1" />
         <path d="M20 54.5h3M27 54.5h3" />
       </g>
-      <text x="25" y="13" textAnchor="middle" fontSize="6.6" fontWeight="700" fill="#E3C578">{p.cover_text}</text>
+      <text x="25" y="13" textAnchor="middle" fontSize={p.cover_text.length > 3 ? 6.6 : 8.5} fontWeight="700" fill="#E3C578">{p.cover_text}</text>
     </svg>
   );
 }
 
 interface Props {
   passports: Passport[];
-  value: string;
+  value: Passport;
   onChange: (id: string) => void;
 }
 
+/** Карточка выбранного паспорта и список остальных с поиском */
 export default function PassportPicker({ passports, value, onChange }: Props) {
+  const [open, setOpen] = useState(false);
+  const [query, setQuery] = useState("");
+  const root = useRef<HTMLDivElement>(null);
+  const toggle = useRef<HTMLButtonElement>(null);
+  const q = norm(query);
+  const list = passports.filter((p) => [p.name, p.country, p.cover_text, ...(p.aliases ?? [])].some((n) => norm(n).includes(q)));
+
+  useEffect(() => {
+    if (!open) return;
+    root.current?.querySelector('[aria-current="true"]')?.scrollIntoView({ block: "center" });
+    const away = (ev: PointerEvent) => root.current?.contains(ev.target as Node) || setOpen(false);
+    window.addEventListener("pointerdown", away);
+    return () => window.removeEventListener("pointerdown", away);
+  }, [open]);
+
+  const close = () => {
+    setOpen(false);
+    toggle.current?.focus();
+  };
+  const pick = (id: string) => {
+    onChange(id);
+    setQuery("");
+    close();
+  };
+
   return (
-    <fieldset className="passports">
-      <legend className="hidden">Ваш паспорт</legend>
-      {passports.map((p) => (
-        <label key={p.id} className="passport">
-          <input type="radio" name="passport" value={p.id} checked={p.id === value} onChange={() => onChange(p.id)} />
-          <Cover passport={p} />
-          <span>{p.title}</span>
-        </label>
-      ))}
-    </fieldset>
+    <div
+      className="passports"
+      ref={root}
+      onKeyDown={(ev) => {
+        if (ev.key !== "Escape" || !open) return;
+        ev.stopPropagation();
+        close();
+      }}
+    >
+      <button ref={toggle} type="button" className="passport" aria-expanded={open} onClick={() => setOpen(!open)}>
+        <Cover passport={value} />
+        <span className="passportName">
+          <small>Паспорт</small>
+          <b>{value.name}</b>
+        </span>
+        <span className="change">Сменить</span>
+      </button>
+      {open && (
+        <div className="passportList">
+          <form
+            onSubmit={(ev) => {
+              ev.preventDefault();
+              if (q && list[0]) pick(list[0].id);
+            }}
+          >
+            <input
+              type="search"
+              placeholder="Найти паспорт"
+              aria-label="Поиск паспорта"
+              autoComplete="off"
+              autoFocus
+              value={query}
+              onChange={(ev) => setQuery(ev.target.value)}
+            />
+          </form>
+          <ul>
+            {list.map((p) => (
+              <li key={p.id}>
+                <button type="button" className="row" aria-current={p.id === value.id} onClick={() => pick(p.id)}>
+                  <span className="mini" style={{ background: p.cover }} />
+                  {p.name}
+                </button>
+              </li>
+            ))}
+            {list.length === 0 && <li className="empty">Такого паспорта в списке нет.</li>}
+          </ul>
+        </div>
+      )}
+    </div>
   );
 }

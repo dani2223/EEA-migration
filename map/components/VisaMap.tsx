@@ -60,12 +60,19 @@ const remember = (key: string, value: string) => {
     // Хранилище может быть запрещено, тогда выбор не запомнится
   }
 };
+const recall = (key: string) => {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+};
 
 export default function VisaMap() {
   const [index, setIndex] = useState<MapIndex | null>(null);
   const [rules, setRules] = useState<Record<string, VisaRules>>({});
   const [failed, setFailed] = useState(false);
-  const [passportId, setPassportId] = useState("ru");
+  const [passportId, setPassportId] = useState<string | null>(null);
   // Выбранное место храним по имени, чтобы оно осталось после смены паспорта
   const [picked, setPicked] = useState<string | null>(null);
   const [filter, setFilter] = useState<Category | null>(null);
@@ -83,13 +90,20 @@ export default function VisaMap() {
   const tapY = useRef<number | null>(null);
 
   useEffect(() => {
-    load<MapIndex>("data/index.json").then(setIndex, () => setFailed(true));
+    load<MapIndex>("data/index.json").then(
+      (all) => {
+        const saved = recall("passport");
+        setPassportId(all.passports.some((p) => p.id === saved) ? saved! : "ru");
+        setIndex(all);
+      },
+      () => setFailed(true),
+    );
     // Тему до первой отрисовки ставит скрипт в layout.tsx
     setDark(document.documentElement.dataset.theme === "dark");
   }, []);
 
   useEffect(() => {
-    if (rules[passportId]) return;
+    if (!passportId || rules[passportId]) return;
     load<VisaRules>(`data/visa-${passportId}.json`).then(
       (r) => setRules((all) => ({ ...all, [passportId]: r })),
       () => setFailed(true),
@@ -97,11 +111,11 @@ export default function VisaMap() {
   }, [passportId, rules]);
 
   // Пока грузятся правила нового паспорта, на экране остаётся прежний
-  const shown = useRef(passportId);
-  if (rules[passportId]) shown.current = passportId;
-  const current = rules[shown.current];
+  const shown = useRef<string>("");
+  if (passportId && rules[passportId]) shown.current = passportId;
+  const current = rules[shown.current] as VisaRules | undefined;
   const passport = index?.passports.find((p) => p.id === shown.current);
-  const entries = useMemo(() => (index && current ? joinRules(index.places, current.entries) : null), [index, current]);
+  const entries = useMemo(() => (index && current ? joinRules(index.places, current) : null), [index, current]);
   const ready = entries !== null;
 
   useEffect(() => {
@@ -163,7 +177,7 @@ export default function VisaMap() {
   }, [picked]);
 
   if (failed) return <div className="status">Не удалось загрузить данные о визах</div>;
-  if (!entries || !lookup || !cats || !index || !passport) return <div className="status">Загрузка карты…</div>;
+  if (!entries || !lookup || !cats || !index || !current || !passport) return <div className="status">Загрузка карты…</div>;
 
   const flyTo = ({ at, zoom }: Spot, name: string | null, bottom = size!.bottom) => {
     const [x, y] = project(at)!;
@@ -187,6 +201,10 @@ export default function VisaMap() {
     setView({ ...camera, zoom: Math.min(MAX_ZOOM, Math.max(world.zoom, camera.zoom * k)) });
     setRegion(null);
   };
+  const choose = (id: string) => {
+    setPassportId(id);
+    remember("passport", id);
+  };
   const switchTheme = () => {
     const next = dark ? "light" : "dark";
     document.documentElement.dataset.theme = next;
@@ -208,7 +226,7 @@ export default function VisaMap() {
               <span className="track"><span className="knob" /></span>
             </button>
           </div>
-          <PassportPicker passports={index.passports} value={passportId} onChange={setPassportId} />
+          <PassportPicker passports={index.passports} value={passport} onChange={choose} />
           <p className="muted">Туризм. Данные на {ruDate(current._meta.retrieved_at)}</p>
         </div>
 

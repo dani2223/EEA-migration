@@ -19,7 +19,7 @@ interface Props {
 /** Билет «паспорт → страна» поверх карты */
 export default function Ticket({ from, selected, entries, category, onFind, onClose }: Props) {
   const entry = selected && selected !== "zone" ? selected : null;
-  const quick = QUICK.flatMap((n) => entries.find((e) => e.name === n) ?? []);
+  const quick = QUICK.flatMap((n) => entries.find((e) => e.name === n && e.category !== "home") ?? []);
   return (
     <section className={selected ? "ticket" : "ticket blank"} aria-live="polite" aria-label="Правила въезда">
       <div className="ticketMain">
@@ -141,6 +141,12 @@ function Rules({ entry: e, from }: { entry: VisaEntry; from: string }) {
         </div>
       )}
       {e.explanation && <p>{e.explanation}</p>}
+      {e.note && (
+        <details className="note">
+          <summary>Примечание Википедии на английском</summary>
+          <p lang="en">{e.note}</p>
+        </details>
+      )}
       <p className="muted">
         Источники:{" "}
         {e.sources.map((s, i) => (

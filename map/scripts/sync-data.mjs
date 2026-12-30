@@ -17,6 +17,6 @@ const patterns = assignPatterns(read("geo/countries-50m.json"), places);
 places.forEach((p, i) => (p.pattern = patterns[i]));
 
 const passports = read("passports.json");
-write("index.json", { categories: read("categories.json"), places, passports: passports.map(({ file, ...p }) => p) });
+write("index.json", { categories: read("categories.json"), places, passports: passports.map(({ file, page, ...p }) => ({ ...p, aliases: places.find((x) => x.country === p.country)?.aliases })) });
 // Правила каждого паспорта в своём файле: браузер скачивает только выбранный
-for (const { id, file } of passports) write(`visa-${id}.json`, read("visa/" + file));
+for (const { id, file = `wiki/${id}.json` } of passports) write(`visa-${id}.json`, read("visa/" + file));
