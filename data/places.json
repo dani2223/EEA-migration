@@ -1,0 +1,2231 @@
+[
+ {
+  "kind": "country",
+  "country": "Afghanistan",
+  "name": "Афганистан",
+  "iso_numeric": "004",
+  "atlas_name": "Afghanistan",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Albania",
+  "name": "Албания",
+  "iso_numeric": "008",
+  "atlas_name": "Albania",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Algeria",
+  "name": "Алжир",
+  "iso_numeric": "012",
+  "atlas_name": "Algeria",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Andorra",
+  "name": "Андорра",
+  "iso_numeric": "020",
+  "atlas_name": "Andorra",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Angola",
+  "name": "Ангола",
+  "iso_numeric": "024",
+  "atlas_name": "Angola",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Antigua and Barbuda",
+  "name": "Антигуа и Барбуда",
+  "iso_numeric": "028",
+  "atlas_name": "Antigua and Barb.",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Argentina",
+  "name": "Аргентина",
+  "iso_numeric": "032",
+  "atlas_name": "Argentina",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Armenia",
+  "name": "Армения",
+  "iso_numeric": "051",
+  "atlas_name": "Armenia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Australia",
+  "name": "Австралия",
+  "iso_numeric": "036",
+  "atlas_name": "Australia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Austria",
+  "name": "Австрия",
+  "iso_numeric": "040",
+  "atlas_name": "Austria",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Azerbaijan",
+  "name": "Азербайджан",
+  "iso_numeric": "031",
+  "atlas_name": "Azerbaijan",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Bahamas",
+  "name": "Багамы",
+  "aliases": [
+   "Багамские острова"
+  ],
+  "iso_numeric": "044",
+  "atlas_name": "Bahamas",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Bahrain",
+  "name": "Бахрейн",
+  "iso_numeric": "048",
+  "atlas_name": "Bahrain",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Bangladesh",
+  "name": "Бангладеш",
+  "iso_numeric": "050",
+  "atlas_name": "Bangladesh",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Barbados",
+  "name": "Барбадос",
+  "iso_numeric": "052",
+  "atlas_name": "Barbados",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Belarus",
+  "name": "Беларусь",
+  "aliases": [
+   "Белоруссия"
+  ],
+  "iso_numeric": "112",
+  "atlas_name": "Belarus",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Belgium",
+  "name": "Бельгия",
+  "iso_numeric": "056",
+  "atlas_name": "Belgium",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Belize",
+  "name": "Белиз",
+  "iso_numeric": "084",
+  "atlas_name": "Belize",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Benin",
+  "name": "Бенин",
+  "iso_numeric": "204",
+  "atlas_name": "Benin",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Bhutan",
+  "name": "Бутан",
+  "iso_numeric": "064",
+  "atlas_name": "Bhutan",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Bolivia",
+  "name": "Боливия",
+  "iso_numeric": "068",
+  "atlas_name": "Bolivia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Bosnia and Herzegovina",
+  "name": "Босния и Герцеговина",
+  "iso_numeric": "070",
+  "atlas_name": "Bosnia and Herz.",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Botswana",
+  "name": "Ботсвана",
+  "iso_numeric": "072",
+  "atlas_name": "Botswana",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Brazil",
+  "name": "Бразилия",
+  "iso_numeric": "076",
+  "atlas_name": "Brazil",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Brunei",
+  "name": "Бруней",
+  "iso_numeric": "096",
+  "atlas_name": "Brunei",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Bulgaria",
+  "name": "Болгария",
+  "iso_numeric": "100",
+  "atlas_name": "Bulgaria",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Burkina Faso",
+  "name": "Буркина-Фасо",
+  "iso_numeric": "854",
+  "atlas_name": "Burkina Faso",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Burundi",
+  "name": "Бурунди",
+  "iso_numeric": "108",
+  "atlas_name": "Burundi",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Cambodia",
+  "name": "Камбоджа",
+  "iso_numeric": "116",
+  "atlas_name": "Cambodia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Cape Verde",
+  "name": "Кабо-Верде",
+  "iso_numeric": "132",
+  "atlas_name": "Cabo Verde",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Cameroon",
+  "name": "Камерун",
+  "iso_numeric": "120",
+  "atlas_name": "Cameroon",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Canada",
+  "name": "Канада",
+  "iso_numeric": "124",
+  "atlas_name": "Canada",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Central African Republic",
+  "name": "Центральноафриканская Республика (ЦАР)",
+  "iso_numeric": "140",
+  "atlas_name": "Central African Rep.",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Chad",
+  "name": "Чад",
+  "iso_numeric": "148",
+  "atlas_name": "Chad",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Chile",
+  "name": "Чили",
+  "iso_numeric": "152",
+  "atlas_name": "Chile",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "China",
+  "name": "Китай",
+  "aliases": [
+   "КНР"
+  ],
+  "iso_numeric": "156",
+  "atlas_name": "China",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Colombia",
+  "name": "Колумбия",
+  "iso_numeric": "170",
+  "atlas_name": "Colombia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Comoros",
+  "name": "Коморы",
+  "iso_numeric": "174",
+  "atlas_name": "Comoros",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Republic of the Congo",
+  "name": "Республика Конго",
+  "iso_numeric": "178",
+  "atlas_name": "Congo",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Democratic Republic of the Congo",
+  "name": "Демократическая Республика Конго",
+  "iso_numeric": "180",
+  "atlas_name": "Dem. Rep. Congo",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Costa Rica",
+  "name": "Коста-Рика",
+  "iso_numeric": "188",
+  "atlas_name": "Costa Rica",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Côte d'Ivoire",
+  "name": "Кот-д’Ивуар",
+  "iso_numeric": "384",
+  "atlas_name": "Côte d'Ivoire",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Croatia",
+  "name": "Хорватия",
+  "iso_numeric": "191",
+  "atlas_name": "Croatia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Cuba",
+  "name": "Куба",
+  "iso_numeric": "192",
+  "atlas_name": "Cuba",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Cyprus",
+  "name": "Кипр",
+  "iso_numeric": "196",
+  "atlas_name": "Cyprus",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Czech Republic",
+  "name": "Чехия",
+  "aliases": [
+   "Czechia"
+  ],
+  "iso_numeric": "203",
+  "atlas_name": "Czechia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Denmark",
+  "name": "Дания",
+  "iso_numeric": "208",
+  "atlas_name": "Denmark",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Djibouti",
+  "name": "Джибути",
+  "iso_numeric": "262",
+  "atlas_name": "Djibouti",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Dominica",
+  "name": "Доминика",
+  "iso_numeric": "212",
+  "atlas_name": "Dominica",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Dominican Republic",
+  "name": "Доминиканская Республика",
+  "iso_numeric": "214",
+  "atlas_name": "Dominican Rep.",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Ecuador",
+  "name": "Эквадор",
+  "iso_numeric": "218",
+  "atlas_name": "Ecuador",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Egypt",
+  "name": "Египет",
+  "iso_numeric": "818",
+  "atlas_name": "Egypt",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "El Salvador",
+  "name": "Сальвадор",
+  "iso_numeric": "222",
+  "atlas_name": "El Salvador",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Equatorial Guinea",
+  "name": "Экваториальная Гвинея",
+  "iso_numeric": "226",
+  "atlas_name": "Eq. Guinea",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Eritrea",
+  "name": "Эритрея",
+  "iso_numeric": "232",
+  "atlas_name": "Eritrea",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Estonia",
+  "name": "Эстония",
+  "iso_numeric": "233",
+  "atlas_name": "Estonia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Eswatini",
+  "name": "Эсватини",
+  "aliases": [
+   "Свазиленд"
+  ],
+  "iso_numeric": "748",
+  "atlas_name": "eSwatini",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Ethiopia",
+  "name": "Эфиопия",
+  "iso_numeric": "231",
+  "atlas_name": "Ethiopia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Fiji",
+  "name": "Фиджи",
+  "iso_numeric": "242",
+  "atlas_name": "Fiji",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Finland",
+  "name": "Финляндия",
+  "iso_numeric": "246",
+  "atlas_name": "Finland",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "France",
+  "name": "Франция",
+  "iso_numeric": "250",
+  "atlas_name": "France",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Gabon",
+  "name": "Габон",
+  "iso_numeric": "266",
+  "atlas_name": "Gabon",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Gambia",
+  "name": "Гамбия",
+  "iso_numeric": "270",
+  "atlas_name": "Gambia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Georgia",
+  "name": "Грузия",
+  "iso_numeric": "268",
+  "atlas_name": "Georgia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Germany",
+  "name": "Германия",
+  "iso_numeric": "276",
+  "atlas_name": "Germany",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Ghana",
+  "name": "Гана",
+  "iso_numeric": "288",
+  "atlas_name": "Ghana",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Greece",
+  "name": "Греция",
+  "iso_numeric": "300",
+  "atlas_name": "Greece",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Grenada",
+  "name": "Гренада",
+  "iso_numeric": "308",
+  "atlas_name": "Grenada",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Guatemala",
+  "name": "Гватемала",
+  "iso_numeric": "320",
+  "atlas_name": "Guatemala",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Guinea",
+  "name": "Гвинея",
+  "iso_numeric": "324",
+  "atlas_name": "Guinea",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Guinea-Bissau",
+  "name": "Гвинея-Бисау",
+  "iso_numeric": "624",
+  "atlas_name": "Guinea-Bissau",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Guyana",
+  "name": "Гайана",
+  "iso_numeric": "328",
+  "atlas_name": "Guyana",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Haiti",
+  "name": "Гаити",
+  "iso_numeric": "332",
+  "atlas_name": "Haiti",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Honduras",
+  "name": "Гондурас",
+  "iso_numeric": "340",
+  "atlas_name": "Honduras",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Hungary",
+  "name": "Венгрия",
+  "iso_numeric": "348",
+  "atlas_name": "Hungary",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Iceland",
+  "name": "Исландия",
+  "iso_numeric": "352",
+  "atlas_name": "Iceland",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "India",
+  "name": "Индия",
+  "iso_numeric": "356",
+  "atlas_name": "India",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Indonesia",
+  "name": "Индонезия",
+  "aliases": [
+   "Бали"
+  ],
+  "iso_numeric": "360",
+  "atlas_name": "Indonesia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Iran",
+  "name": "Иран",
+  "iso_numeric": "364",
+  "atlas_name": "Iran",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Iraq",
+  "name": "Ирак",
+  "iso_numeric": "368",
+  "atlas_name": "Iraq",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Ireland",
+  "name": "Ирландия",
+  "iso_numeric": "372",
+  "atlas_name": "Ireland",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Israel",
+  "name": "Израиль",
+  "iso_numeric": "376",
+  "atlas_name": "Israel",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Italy",
+  "name": "Италия",
+  "iso_numeric": "380",
+  "atlas_name": "Italy",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Jamaica",
+  "name": "Ямайка",
+  "iso_numeric": "388",
+  "atlas_name": "Jamaica",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Japan",
+  "name": "Япония",
+  "iso_numeric": "392",
+  "atlas_name": "Japan",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Jordan",
+  "name": "Иордания",
+  "iso_numeric": "400",
+  "atlas_name": "Jordan",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Kazakhstan",
+  "name": "Казахстан",
+  "iso_numeric": "398",
+  "atlas_name": "Kazakhstan",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Kenya",
+  "name": "Кения",
+  "iso_numeric": "404",
+  "atlas_name": "Kenya",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Kiribati",
+  "name": "Кирибати",
+  "iso_numeric": "296",
+  "atlas_name": "Kiribati",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "North Korea",
+  "name": "Северная Корея (КНДР)",
+  "aliases": [
+   "Корея"
+  ],
+  "iso_numeric": "408",
+  "atlas_name": "North Korea",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "South Korea",
+  "name": "Южная Корея",
+  "aliases": [
+   "Республика Корея",
+   "Корея"
+  ],
+  "iso_numeric": "410",
+  "atlas_name": "South Korea",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Kuwait",
+  "name": "Кувейт",
+  "iso_numeric": "414",
+  "atlas_name": "Kuwait",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Kyrgyzstan",
+  "name": "Киргизия",
+  "aliases": [
+   "Кыргызстан"
+  ],
+  "iso_numeric": "417",
+  "atlas_name": "Kyrgyzstan",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Laos",
+  "name": "Лаос",
+  "iso_numeric": "418",
+  "atlas_name": "Laos",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Latvia",
+  "name": "Латвия",
+  "iso_numeric": "428",
+  "atlas_name": "Latvia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Lebanon",
+  "name": "Ливан",
+  "iso_numeric": "422",
+  "atlas_name": "Lebanon",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Lesotho",
+  "name": "Лесото",
+  "iso_numeric": "426",
+  "atlas_name": "Lesotho",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Liberia",
+  "name": "Либерия",
+  "iso_numeric": "430",
+  "atlas_name": "Liberia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Libya",
+  "name": "Ливия",
+  "iso_numeric": "434",
+  "atlas_name": "Libya",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Liechtenstein",
+  "name": "Лихтенштейн",
+  "iso_numeric": "438",
+  "atlas_name": "Liechtenstein",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Lithuania",
+  "name": "Литва",
+  "iso_numeric": "440",
+  "atlas_name": "Lithuania",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Luxembourg",
+  "name": "Люксембург",
+  "iso_numeric": "442",
+  "atlas_name": "Luxembourg",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Madagascar",
+  "name": "Мадагаскар",
+  "iso_numeric": "450",
+  "atlas_name": "Madagascar",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Malawi",
+  "name": "Малави",
+  "iso_numeric": "454",
+  "atlas_name": "Malawi",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Malaysia",
+  "name": "Малайзия",
+  "iso_numeric": "458",
+  "atlas_name": "Malaysia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Maldives",
+  "name": "Мальдивы",
+  "aliases": [
+   "Мальдивские острова"
+  ],
+  "iso_numeric": "462",
+  "atlas_name": "Maldives",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Mali",
+  "name": "Мали",
+  "iso_numeric": "466",
+  "atlas_name": "Mali",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Malta",
+  "name": "Мальта",
+  "iso_numeric": "470",
+  "atlas_name": "Malta",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Marshall Islands",
+  "name": "Маршалловы Острова",
+  "iso_numeric": "584",
+  "atlas_name": "Marshall Is.",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Mauritania",
+  "name": "Мавритания",
+  "iso_numeric": "478",
+  "atlas_name": "Mauritania",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Mauritius",
+  "name": "Маврикий",
+  "iso_numeric": "480",
+  "atlas_name": "Mauritius",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Mexico",
+  "name": "Мексика",
+  "iso_numeric": "484",
+  "atlas_name": "Mexico",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Micronesia",
+  "name": "Микронезия",
+  "iso_numeric": "583",
+  "atlas_name": "Micronesia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Moldova",
+  "name": "Молдова",
+  "aliases": [
+   "Молдавия"
+  ],
+  "iso_numeric": "498",
+  "atlas_name": "Moldova",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Monaco",
+  "name": "Монако",
+  "iso_numeric": "492",
+  "atlas_name": "Monaco",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Mongolia",
+  "name": "Монголия",
+  "iso_numeric": "496",
+  "atlas_name": "Mongolia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Montenegro",
+  "name": "Черногория",
+  "iso_numeric": "499",
+  "atlas_name": "Montenegro",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Morocco",
+  "name": "Марокко",
+  "iso_numeric": "504",
+  "atlas_name": "Morocco",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Mozambique",
+  "name": "Мозамбик",
+  "iso_numeric": "508",
+  "atlas_name": "Mozambique",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Myanmar",
+  "name": "Мьянма",
+  "aliases": [
+   "Бирма"
+  ],
+  "iso_numeric": "104",
+  "atlas_name": "Myanmar",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Namibia",
+  "name": "Намибия",
+  "iso_numeric": "516",
+  "atlas_name": "Namibia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Nauru",
+  "name": "Науру",
+  "iso_numeric": "520",
+  "atlas_name": "Nauru",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Nepal",
+  "name": "Непал",
+  "iso_numeric": "524",
+  "atlas_name": "Nepal",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Netherlands",
+  "name": "Нидерланды",
+  "aliases": [
+   "Голландия"
+  ],
+  "iso_numeric": "528",
+  "atlas_name": "Netherlands",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "New Zealand",
+  "name": "Новая Зеландия",
+  "iso_numeric": "554",
+  "atlas_name": "New Zealand",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Nicaragua",
+  "name": "Никарагуа",
+  "iso_numeric": "558",
+  "atlas_name": "Nicaragua",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Niger",
+  "name": "Нигер",
+  "iso_numeric": "562",
+  "atlas_name": "Niger",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Nigeria",
+  "name": "Нигерия",
+  "iso_numeric": "566",
+  "atlas_name": "Nigeria",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "North Macedonia",
+  "name": "Северная Македония",
+  "iso_numeric": "807",
+  "atlas_name": "Macedonia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Norway",
+  "name": "Норвегия",
+  "iso_numeric": "578",
+  "atlas_name": "Norway",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Oman",
+  "name": "Оман",
+  "iso_numeric": "512",
+  "atlas_name": "Oman",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Pakistan",
+  "name": "Пакистан",
+  "iso_numeric": "586",
+  "atlas_name": "Pakistan",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Palau",
+  "name": "Палау",
+  "iso_numeric": "585",
+  "atlas_name": "Palau",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Panama",
+  "name": "Панама",
+  "iso_numeric": "591",
+  "atlas_name": "Panama",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Papua New Guinea",
+  "name": "Папуа — Новая Гвинея",
+  "iso_numeric": "598",
+  "atlas_name": "Papua New Guinea",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Paraguay",
+  "name": "Парагвай",
+  "iso_numeric": "600",
+  "atlas_name": "Paraguay",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Peru",
+  "name": "Перу",
+  "iso_numeric": "604",
+  "atlas_name": "Peru",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Philippines",
+  "name": "Филиппины",
+  "iso_numeric": "608",
+  "atlas_name": "Philippines",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Poland",
+  "name": "Польша",
+  "iso_numeric": "616",
+  "atlas_name": "Poland",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Portugal",
+  "name": "Португалия",
+  "iso_numeric": "620",
+  "atlas_name": "Portugal",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Qatar",
+  "name": "Катар",
+  "iso_numeric": "634",
+  "atlas_name": "Qatar",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Romania",
+  "name": "Румыния",
+  "iso_numeric": "642",
+  "atlas_name": "Romania",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Rwanda",
+  "name": "Руанда",
+  "iso_numeric": "646",
+  "atlas_name": "Rwanda",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Saint Kitts and Nevis",
+  "name": "Сент-Китс и Невис",
+  "iso_numeric": "659",
+  "atlas_name": "St. Kitts and Nevis",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Saint Lucia",
+  "name": "Сент-Люсия",
+  "iso_numeric": "662",
+  "atlas_name": "Saint Lucia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Saint Vincent and the Grenadines",
+  "name": "Сент-Винсент и Гренадины",
+  "iso_numeric": "670",
+  "atlas_name": "St. Vin. and Gren.",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Samoa",
+  "name": "Самоа",
+  "iso_numeric": "882",
+  "atlas_name": "Samoa",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "San Marino",
+  "name": "Сан-Марино",
+  "iso_numeric": "674",
+  "atlas_name": "San Marino",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "São Tomé and Príncipe",
+  "name": "Сан-Томе и Принсипи",
+  "iso_numeric": "678",
+  "atlas_name": "São Tomé and Principe",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Saudi Arabia",
+  "name": "Саудовская Аравия",
+  "iso_numeric": "682",
+  "atlas_name": "Saudi Arabia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Senegal",
+  "name": "Сенегал",
+  "iso_numeric": "686",
+  "atlas_name": "Senegal",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Serbia",
+  "name": "Сербия",
+  "iso_numeric": "688",
+  "atlas_name": "Serbia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Seychelles",
+  "name": "Сейшельские Острова",
+  "aliases": [
+   "Сейшелы"
+  ],
+  "iso_numeric": "690",
+  "atlas_name": "Seychelles",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Sierra Leone",
+  "name": "Сьерра-Леоне",
+  "iso_numeric": "694",
+  "atlas_name": "Sierra Leone",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Singapore",
+  "name": "Сингапур",
+  "iso_numeric": "702",
+  "atlas_name": "Singapore",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Slovakia",
+  "name": "Словакия",
+  "iso_numeric": "703",
+  "atlas_name": "Slovakia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Slovenia",
+  "name": "Словения",
+  "iso_numeric": "705",
+  "atlas_name": "Slovenia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Solomon Islands",
+  "name": "Соломоновы Острова",
+  "iso_numeric": "090",
+  "atlas_name": "Solomon Is.",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Somalia",
+  "name": "Сомали",
+  "iso_numeric": "706",
+  "atlas_name": "Somalia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "South Africa",
+  "name": "ЮАР",
+  "aliases": [
+   "Южная Африка"
+  ],
+  "iso_numeric": "710",
+  "atlas_name": "South Africa",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "South Sudan",
+  "name": "Южный Судан",
+  "iso_numeric": "728",
+  "atlas_name": "S. Sudan",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Spain",
+  "name": "Испания",
+  "iso_numeric": "724",
+  "atlas_name": "Spain",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Sri Lanka",
+  "name": "Шри-Ланка",
+  "aliases": [
+   "Цейлон"
+  ],
+  "iso_numeric": "144",
+  "atlas_name": "Sri Lanka",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Sudan",
+  "name": "Судан",
+  "iso_numeric": "729",
+  "atlas_name": "Sudan",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Suriname",
+  "name": "Суринам",
+  "iso_numeric": "740",
+  "atlas_name": "Suriname",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Sweden",
+  "name": "Швеция",
+  "iso_numeric": "752",
+  "atlas_name": "Sweden",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Switzerland",
+  "name": "Швейцария",
+  "iso_numeric": "756",
+  "atlas_name": "Switzerland",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Syria",
+  "name": "Сирия",
+  "iso_numeric": "760",
+  "atlas_name": "Syria",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Tajikistan",
+  "name": "Таджикистан",
+  "iso_numeric": "762",
+  "atlas_name": "Tajikistan",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Tanzania",
+  "name": "Танзания",
+  "iso_numeric": "834",
+  "atlas_name": "Tanzania",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Thailand",
+  "name": "Таиланд",
+  "iso_numeric": "764",
+  "atlas_name": "Thailand",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Timor-Leste",
+  "name": "Восточный Тимор",
+  "aliases": [
+   "Тимор-Лесте"
+  ],
+  "iso_numeric": "626",
+  "atlas_name": "Timor-Leste",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Togo",
+  "name": "Того",
+  "iso_numeric": "768",
+  "atlas_name": "Togo",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Tonga",
+  "name": "Тонга",
+  "iso_numeric": "776",
+  "atlas_name": "Tonga",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Trinidad and Tobago",
+  "name": "Тринидад и Тобаго",
+  "iso_numeric": "780",
+  "atlas_name": "Trinidad and Tobago",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Tunisia",
+  "name": "Тунис",
+  "iso_numeric": "788",
+  "atlas_name": "Tunisia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Turkey",
+  "name": "Турция",
+  "iso_numeric": "792",
+  "atlas_name": "Turkey",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Turkmenistan",
+  "name": "Туркменистан",
+  "aliases": [
+   "Туркмения"
+  ],
+  "iso_numeric": "795",
+  "atlas_name": "Turkmenistan",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Tuvalu",
+  "name": "Тувалу",
+  "iso_numeric": "798",
+  "atlas_name": null,
+  "geo_source": null,
+  "point": [
+   179.2,
+   -8.52
+  ]
+ },
+ {
+  "kind": "country",
+  "country": "Uganda",
+  "name": "Уганда",
+  "iso_numeric": "800",
+  "atlas_name": "Uganda",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Russia",
+  "name": "Россия",
+  "aliases": [
+   "РФ",
+   "Российская Федерация"
+  ],
+  "iso_numeric": "643",
+  "atlas_name": null,
+  "geo_source": null,
+  "zone": true
+ },
+ {
+  "kind": "country",
+  "country": "Ukraine",
+  "name": "Украина",
+  "iso_numeric": "804",
+  "atlas_name": null,
+  "geo_source": null,
+  "zone": true
+ },
+ {
+  "kind": "country",
+  "country": "United Arab Emirates",
+  "name": "ОАЭ",
+  "aliases": [
+   "Эмираты",
+   "Дубай"
+  ],
+  "iso_numeric": "784",
+  "atlas_name": "United Arab Emirates",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "United Kingdom",
+  "name": "Великобритания",
+  "aliases": [
+   "Англия",
+   "Британия",
+   "Шотландия"
+  ],
+  "iso_numeric": "826",
+  "atlas_name": "United Kingdom",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "United States",
+  "name": "США",
+  "aliases": [
+   "Америка",
+   "Соединённые Штаты"
+  ],
+  "iso_numeric": "840",
+  "atlas_name": "United States of America",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Uruguay",
+  "name": "Уругвай",
+  "iso_numeric": "858",
+  "atlas_name": "Uruguay",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Uzbekistan",
+  "name": "Узбекистан",
+  "iso_numeric": "860",
+  "atlas_name": "Uzbekistan",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Vanuatu",
+  "name": "Вануату",
+  "iso_numeric": "548",
+  "atlas_name": "Vanuatu",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Vatican City",
+  "name": "Ватикан",
+  "iso_numeric": "336",
+  "atlas_name": "Vatican",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Venezuela",
+  "name": "Венесуэла",
+  "iso_numeric": "862",
+  "atlas_name": "Venezuela",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Vietnam",
+  "name": "Вьетнам",
+  "iso_numeric": "704",
+  "atlas_name": "Vietnam",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Yemen",
+  "name": "Йемен",
+  "iso_numeric": "887",
+  "atlas_name": "Yemen",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Zambia",
+  "name": "Замбия",
+  "iso_numeric": "894",
+  "atlas_name": "Zambia",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "country",
+  "country": "Zimbabwe",
+  "name": "Зимбабве",
+  "iso_numeric": "716",
+  "atlas_name": "Zimbabwe",
+  "geo_source": "world-atlas"
+ },
+ {
+  "kind": "territory",
+  "country": "Abkhazia",
+  "name": "Абхазия",
+  "iso_numeric": null,
+  "atlas_name": null,
+  "geo_source": "osm-de-facto",
+  "recognition": "partial"
+ },
+ {
+  "kind": "territory",
+  "country": "Kosovo",
+  "name": "Косово",
+  "iso_numeric": null,
+  "atlas_name": "Kosovo",
+  "geo_source": "world-atlas",
+  "recognition": "partial"
+ },
+ {
+  "kind": "territory",
+  "country": "Northern Cyprus",
+  "name": "Северный Кипр",
+  "iso_numeric": null,
+  "atlas_name": "N. Cyprus",
+  "geo_source": "world-atlas",
+  "recognition": "partial"
+ },
+ {
+  "kind": "territory",
+  "country": "Palestine",
+  "name": "Палестина",
+  "iso_numeric": "275",
+  "atlas_name": "Palestine",
+  "geo_source": "world-atlas",
+  "recognition": "partial"
+ },
+ {
+  "kind": "territory",
+  "country": "Sahrawi Arab Democratic Republic",
+  "name": "Западная Сахара (САДР)",
+  "iso_numeric": "732",
+  "atlas_name": "W. Sahara",
+  "geo_source": "world-atlas",
+  "recognition": "partial"
+ },
+ {
+  "kind": "territory",
+  "country": "Somaliland",
+  "name": "Сомалиленд",
+  "iso_numeric": null,
+  "atlas_name": "Somaliland",
+  "geo_source": "world-atlas",
+  "recognition": "partial"
+ },
+ {
+  "kind": "territory",
+  "country": "South Ossetia",
+  "name": "Южная Осетия",
+  "iso_numeric": null,
+  "atlas_name": null,
+  "geo_source": "osm-de-facto",
+  "recognition": "partial"
+ },
+ {
+  "kind": "territory",
+  "country": "Taiwan",
+  "name": "Тайвань",
+  "iso_numeric": "158",
+  "atlas_name": "Taiwan",
+  "geo_source": "world-atlas",
+  "recognition": "partial"
+ },
+ {
+  "kind": "territory",
+  "country": "Transnistria",
+  "name": "Приднестровье",
+  "iso_numeric": null,
+  "atlas_name": null,
+  "geo_source": "osm-de-facto",
+  "recognition": "none"
+ },
+ {
+  "kind": "territory",
+  "country": "Hong Kong",
+  "name": "Гонконг",
+  "iso_numeric": "344",
+  "atlas_name": "Hong Kong",
+  "geo_source": "world-atlas",
+  "territory_of": "Китай"
+ },
+ {
+  "kind": "territory",
+  "country": "Macao",
+  "name": "Макао",
+  "iso_numeric": "446",
+  "atlas_name": "Macao",
+  "geo_source": "world-atlas",
+  "territory_of": "Китай"
+ },
+ {
+  "kind": "territory",
+  "country": "Faeroe Is.",
+  "name": "Фарерские острова",
+  "iso_numeric": "234",
+  "atlas_name": "Faeroe Is.",
+  "geo_source": "world-atlas",
+  "territory_of": "Дания"
+ },
+ {
+  "kind": "territory",
+  "country": "Greenland",
+  "name": "Гренландия",
+  "iso_numeric": "304",
+  "atlas_name": "Greenland",
+  "geo_source": "world-atlas",
+  "territory_of": "Дания"
+ },
+ {
+  "kind": "territory",
+  "country": "Fr. Polynesia",
+  "name": "Французская Полинезия",
+  "iso_numeric": "258",
+  "atlas_name": "Fr. Polynesia",
+  "geo_source": "world-atlas",
+  "territory_of": "Франция"
+ },
+ {
+  "kind": "territory",
+  "country": "New Caledonia",
+  "name": "Новая Каледония",
+  "iso_numeric": "540",
+  "atlas_name": "New Caledonia",
+  "geo_source": "world-atlas",
+  "territory_of": "Франция"
+ },
+ {
+  "kind": "territory",
+  "country": "St-Barthélemy",
+  "name": "Сен-Бартелеми",
+  "iso_numeric": "652",
+  "atlas_name": "St-Barthélemy",
+  "geo_source": "world-atlas",
+  "territory_of": "Франция"
+ },
+ {
+  "kind": "territory",
+  "country": "St-Martin",
+  "name": "Сен-Мартен (Франция)",
+  "iso_numeric": "663",
+  "atlas_name": "St-Martin",
+  "geo_source": "world-atlas",
+  "territory_of": "Франция"
+ },
+ {
+  "kind": "territory",
+  "country": "St. Pierre and Miquelon",
+  "name": "Сен-Пьер и Микелон",
+  "iso_numeric": "666",
+  "atlas_name": "St. Pierre and Miquelon",
+  "geo_source": "world-atlas",
+  "territory_of": "Франция"
+ },
+ {
+  "kind": "territory",
+  "country": "Wallis and Futuna Is.",
+  "name": "Уоллис и Футуна",
+  "iso_numeric": "876",
+  "atlas_name": "Wallis and Futuna Is.",
+  "geo_source": "world-atlas",
+  "territory_of": "Франция"
+ },
+ {
+  "kind": "territory",
+  "country": "Aruba",
+  "name": "Аруба",
+  "iso_numeric": "533",
+  "atlas_name": "Aruba",
+  "geo_source": "world-atlas",
+  "territory_of": "Нидерланды"
+ },
+ {
+  "kind": "territory",
+  "country": "Curaçao",
+  "name": "Кюрасао",
+  "iso_numeric": "531",
+  "atlas_name": "Curaçao",
+  "geo_source": "world-atlas",
+  "territory_of": "Нидерланды"
+ },
+ {
+  "kind": "territory",
+  "country": "Sint Maarten",
+  "name": "Синт-Мартен (Нидерланды)",
+  "iso_numeric": "534",
+  "atlas_name": "Sint Maarten",
+  "geo_source": "world-atlas",
+  "territory_of": "Нидерланды"
+ },
+ {
+  "kind": "territory",
+  "country": "Cook Is.",
+  "name": "Острова Кука",
+  "iso_numeric": "184",
+  "atlas_name": "Cook Is.",
+  "geo_source": "world-atlas",
+  "territory_of": "Новая Зеландия"
+ },
+ {
+  "kind": "territory",
+  "country": "Niue",
+  "name": "Ниуэ",
+  "iso_numeric": "570",
+  "atlas_name": "Niue",
+  "geo_source": "world-atlas",
+  "territory_of": "Новая Зеландия"
+ },
+ {
+  "kind": "territory",
+  "country": "Anguilla",
+  "name": "Ангилья",
+  "iso_numeric": "660",
+  "atlas_name": "Anguilla",
+  "geo_source": "world-atlas",
+  "territory_of": "Великобритания"
+ },
+ {
+  "kind": "territory",
+  "country": "Bermuda",
+  "name": "Бермуды",
+  "iso_numeric": "060",
+  "atlas_name": "Bermuda",
+  "geo_source": "world-atlas",
+  "territory_of": "Великобритания"
+ },
+ {
+  "kind": "territory",
+  "country": "British Virgin Is.",
+  "name": "Британские Виргинские острова",
+  "iso_numeric": "092",
+  "atlas_name": "British Virgin Is.",
+  "geo_source": "world-atlas",
+  "territory_of": "Великобритания"
+ },
+ {
+  "kind": "territory",
+  "country": "Cayman Is.",
+  "name": "Каймановы острова",
+  "iso_numeric": "136",
+  "atlas_name": "Cayman Is.",
+  "geo_source": "world-atlas",
+  "territory_of": "Великобритания"
+ },
+ {
+  "kind": "territory",
+  "country": "Falkland Is.",
+  "name": "Фолклендские острова",
+  "iso_numeric": "238",
+  "atlas_name": "Falkland Is.",
+  "geo_source": "world-atlas",
+  "territory_of": "Великобритания"
+ },
+ {
+  "kind": "territory",
+  "country": "Montserrat",
+  "name": "Монтсеррат",
+  "iso_numeric": "500",
+  "atlas_name": "Montserrat",
+  "geo_source": "world-atlas",
+  "territory_of": "Великобритания"
+ },
+ {
+  "kind": "territory",
+  "country": "Pitcairn Is.",
+  "name": "Питкэрн",
+  "iso_numeric": "612",
+  "atlas_name": "Pitcairn Is.",
+  "geo_source": "world-atlas",
+  "territory_of": "Великобритания"
+ },
+ {
+  "kind": "territory",
+  "country": "Saint Helena",
+  "name": "Остров Святой Елены",
+  "iso_numeric": "654",
+  "atlas_name": "Saint Helena",
+  "geo_source": "world-atlas",
+  "territory_of": "Великобритания"
+ },
+ {
+  "kind": "territory",
+  "country": "Turks and Caicos Is.",
+  "name": "Теркс и Кайкос",
+  "iso_numeric": "796",
+  "atlas_name": "Turks and Caicos Is.",
+  "geo_source": "world-atlas",
+  "territory_of": "Великобритания"
+ },
+ {
+  "kind": "territory",
+  "country": "S. Geo. and the Is.",
+  "name": "Южная Георгия и Южные Сандвичевы острова",
+  "iso_numeric": "239",
+  "atlas_name": "S. Geo. and the Is.",
+  "geo_source": "world-atlas",
+  "territory_of": "Великобритания"
+ },
+ {
+  "kind": "territory",
+  "country": "Br. Indian Ocean Ter.",
+  "name": "Британская территория в Индийском океане",
+  "iso_numeric": "086",
+  "atlas_name": "Br. Indian Ocean Ter.",
+  "geo_source": "world-atlas",
+  "territory_of": "Великобритания"
+ },
+ {
+  "kind": "territory",
+  "country": "Fr. S. Antarctic Lands",
+  "name": "Французские Южные территории",
+  "iso_numeric": "260",
+  "atlas_name": "Fr. S. Antarctic Lands",
+  "geo_source": "world-atlas",
+  "territory_of": "Франция"
+ },
+ {
+  "kind": "territory",
+  "country": "Heard I. and McDonald Is.",
+  "name": "Острова Херд и Макдональд",
+  "iso_numeric": "334",
+  "atlas_name": "Heard I. and McDonald Is.",
+  "geo_source": "world-atlas",
+  "territory_of": "Австралия"
+ },
+ {
+  "kind": "territory",
+  "country": "Guernsey",
+  "name": "Гернси",
+  "iso_numeric": "831",
+  "atlas_name": "Guernsey",
+  "geo_source": "world-atlas",
+  "territory_of": "Великобритания"
+ },
+ {
+  "kind": "territory",
+  "country": "Jersey",
+  "name": "Джерси",
+  "iso_numeric": "832",
+  "atlas_name": "Jersey",
+  "geo_source": "world-atlas",
+  "territory_of": "Великобритания"
+ },
+ {
+  "kind": "territory",
+  "country": "Isle of Man",
+  "name": "Остров Мэн",
+  "iso_numeric": "833",
+  "atlas_name": "Isle of Man",
+  "geo_source": "world-atlas",
+  "territory_of": "Великобритания"
+ },
+ {
+  "kind": "territory",
+  "country": "Norfolk Island",
+  "name": "Остров Норфолк",
+  "iso_numeric": "574",
+  "atlas_name": "Norfolk Island",
+  "geo_source": "world-atlas",
+  "territory_of": "Австралия"
+ },
+ {
+  "kind": "territory",
+  "country": "Åland",
+  "name": "Аландские острова",
+  "iso_numeric": "248",
+  "atlas_name": "Åland",
+  "geo_source": "world-atlas",
+  "territory_of": "Финляндия"
+ },
+ {
+  "kind": "territory",
+  "country": "American Samoa",
+  "name": "Американское Самоа",
+  "iso_numeric": "016",
+  "atlas_name": "American Samoa",
+  "geo_source": "world-atlas",
+  "territory_of": "США"
+ },
+ {
+  "kind": "territory",
+  "country": "Guam",
+  "name": "Гуам",
+  "iso_numeric": "316",
+  "atlas_name": "Guam",
+  "geo_source": "world-atlas",
+  "territory_of": "США"
+ },
+ {
+  "kind": "territory",
+  "country": "N. Mariana Is.",
+  "name": "Северные Марианские острова",
+  "iso_numeric": "580",
+  "atlas_name": "N. Mariana Is.",
+  "geo_source": "world-atlas",
+  "territory_of": "США"
+ },
+ {
+  "kind": "territory",
+  "country": "Puerto Rico",
+  "name": "Пуэрто-Рико",
+  "iso_numeric": "630",
+  "atlas_name": "Puerto Rico",
+  "geo_source": "world-atlas",
+  "territory_of": "США"
+ },
+ {
+  "kind": "territory",
+  "country": "U.S. Virgin Is.",
+  "name": "Виргинские острова США",
+  "iso_numeric": "850",
+  "atlas_name": "U.S. Virgin Is.",
+  "geo_source": "world-atlas",
+  "territory_of": "США"
+ },
+ {
+  "kind": "territory",
+  "country": "Indian Ocean Ter.",
+  "name": "Остров Рождества и Кокосовые острова",
+  "iso_numeric": null,
+  "atlas_name": "Indian Ocean Ter.",
+  "geo_source": "world-atlas",
+  "territory_of": "Австралия"
+ },
+ {
+  "kind": "territory",
+  "country": "Siachen Glacier",
+  "name": "Ледник Сиачен",
+  "iso_numeric": null,
+  "atlas_name": "Siachen Glacier",
+  "geo_source": "world-atlas",
+  "recognition": "disputed"
+ },
+ {
+  "kind": "territory",
+  "country": "Crimea",
+  "name": "Крым",
+  "aliases": [
+   "Севастополь",
+   "Симферополь"
+  ],
+  "iso_numeric": null,
+  "atlas_name": null,
+  "geo_source": null,
+  "zone": true,
+  "disputed": true
+ },
+ {
+  "kind": "territory",
+  "country": "French Guiana",
+  "name": "Французская Гвиана",
+  "aliases": [
+   "Гвиана"
+  ],
+  "iso_numeric": "254",
+  "atlas_name": "French Guiana",
+  "geo_source": "world-atlas",
+  "territory_of": "Франция"
+ },
+ {
+  "kind": "territory",
+  "country": "Guadeloupe",
+  "name": "Гваделупа",
+  "iso_numeric": "312",
+  "atlas_name": "Guadeloupe",
+  "geo_source": "world-atlas",
+  "territory_of": "Франция"
+ },
+ {
+  "kind": "territory",
+  "country": "Martinique",
+  "name": "Мартиника",
+  "iso_numeric": "474",
+  "atlas_name": "Martinique",
+  "geo_source": "world-atlas",
+  "territory_of": "Франция"
+ },
+ {
+  "kind": "territory",
+  "country": "Mayotte",
+  "name": "Майотта",
+  "iso_numeric": "175",
+  "atlas_name": "Mayotte",
+  "geo_source": "world-atlas",
+  "territory_of": "Франция"
+ },
+ {
+  "kind": "territory",
+  "country": "Réunion",
+  "name": "Реюньон",
+  "aliases": [
+   "Reunion"
+  ],
+  "iso_numeric": "638",
+  "atlas_name": "Réunion",
+  "geo_source": "world-atlas",
+  "territory_of": "Франция"
+ },
+ {
+  "kind": "territory",
+  "country": "Caribbean Netherlands",
+  "name": "Карибские Нидерланды (Бонайре, Саба, Синт-Эстатиус)",
+  "aliases": [
+   "Бонэйр",
+   "Бонайре",
+   "Bonaire",
+   "Saba"
+  ],
+  "iso_numeric": "535",
+  "atlas_name": "Caribbean Netherlands",
+  "geo_source": "world-atlas",
+  "territory_of": "Нидерланды"
+ },
+ {
+  "kind": "territory",
+  "country": "Svalbard",
+  "name": "Шпицберген",
+  "aliases": [
+   "Свальбард",
+   "Баренцбург",
+   "Лонгйир"
+  ],
+  "iso_numeric": "744",
+  "atlas_name": "Svalbard",
+  "geo_source": "world-atlas",
+  "territory_of": "Норвегия"
+ },
+ {
+  "kind": "territory",
+  "country": "Jan Mayen",
+  "name": "Ян-Майен",
+  "iso_numeric": null,
+  "atlas_name": "Jan Mayen",
+  "geo_source": "world-atlas",
+  "territory_of": "Норвегия"
+ },
+ {
+  "kind": "territory",
+  "country": "Gibraltar",
+  "name": "Гибралтар",
+  "iso_numeric": "292",
+  "atlas_name": null,
+  "geo_source": null,
+  "territory_of": "Великобритания",
+  "point": [
+   -5.35,
+   36.14
+  ]
+ },
+ {
+  "kind": "territory",
+  "country": "Tokelau",
+  "name": "Токелау",
+  "iso_numeric": "772",
+  "atlas_name": null,
+  "geo_source": null,
+  "territory_of": "Новая Зеландия",
+  "point": [
+   -171.83,
+   -9.2
+  ]
+ },
+ {
+  "kind": "territory",
+  "country": "Ascension Island",
+  "name": "Остров Вознесения",
+  "aliases": [
+   "Асеншен"
+  ],
+  "iso_numeric": null,
+  "atlas_name": null,
+  "geo_source": null,
+  "territory_of": "Великобритания",
+  "point": [
+   -14.36,
+   -7.95
+  ]
+ },
+ {
+  "kind": "territory",
+  "country": "Tristan da Cunha",
+  "name": "Тристан-да-Кунья",
+  "iso_numeric": null,
+  "atlas_name": null,
+  "geo_source": null,
+  "territory_of": "Великобритания",
+  "point": [
+   -12.28,
+   -37.11
+  ]
+ }
+]

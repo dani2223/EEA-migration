@@ -1,0 +1,225 @@
+{
+ "as_of": "2026-12-28",
+ "question": "Разбери мой кейс.",
+ "refused": [
+  "AM DE startup migration",
+  "AM ES blue_card migration",
+  "AM ES tourism",
+  "RS DE startup migration"
+ ],
+ "cases": [
+  {
+   "id": "R0",
+   "answers": {
+    "citizenship": "RU",
+    "filing_country": "AM",
+    "destination": "ES",
+    "purpose": "migration",
+    "path": "startup",
+    "status": "permit",
+    "location": "home",
+    "project": "idea",
+    "family": "family",
+    "members": [
+     "spouse"
+    ],
+    "passport": "biometric",
+    "military": "no",
+    "lived": "one",
+    "sex": "male",
+    "age": 41,
+    "savings_eur": 91000,
+    "background": "degree",
+    "money_place": "filing"
+   }
+  },
+  {
+   "id": "R1",
+   "answers": {
+    "purpose": "tourism",
+    "citizenship": "RU",
+    "filing_country": "RU",
+    "destination": "DE",
+    "visa": "valid",
+    "visa_issuer": "other",
+    "visa_year": 2025,
+    "visa_days": 295,
+    "trip_in_days": 32,
+    "trip_length": 28,
+    "occupation": "none",
+    "budget_eur": 5000,
+    "family": "alone",
+    "passport": "biometric",
+    "sex": "male",
+    "age": 26,
+    "military": "served"
+   }
+  },
+  {
+   "id": "R2",
+   "answers": {
+    "purpose": "migration",
+    "citizenship": "RU",
+    "filing_country": "AM",
+    "destination": "DE",
+    "status": "permit",
+    "path": "blue_card",
+    "location": "home_visa",
+    "days_left": 8,
+    "job": "none",
+    "profession": "other",
+    "degree": "none",
+    "lived": "two",
+    "savings_eur": 118000,
+    "money_place": "eu",
+    "family": "alone",
+    "passport": "biometric",
+    "sex": "female",
+    "age": 43,
+    "military": "served"
+   }
+  },
+  {
+   "id": "R3",
+   "answers": {
+    "purpose": "tourism",
+    "citizenship": "RU",
+    "filing_country": "RS",
+    "destination": "ES",
+    "status": "none",
+    "visa": "valid",
+    "visa_issuer": "other",
+    "visa_year": 2024,
+    "visa_days": 249,
+    "trip_in_days": 78,
+    "trip_length": 11,
+    "occupation": "student",
+    "budget_eur": 1000,
+    "family": "family",
+    "members": [
+     "child",
+     "parent",
+     "partner"
+    ],
+    "passport": "biometric",
+    "sex": "male",
+    "age": 36,
+    "military": "no"
+   }
+  },
+  {
+   "id": "R4",
+   "answers": {
+    "purpose": "migration",
+    "citizenship": "RU",
+    "filing_country": "RS",
+    "destination": "ES",
+    "status": "none",
+    "path": "startup",
+    "location": "home",
+    "project": "ordinary",
+    "background": "experience",
+    "lived": "two",
+    "savings_eur": 72000,
+    "money_place": "other",
+    "family": "alone",
+    "passport": "old",
+    "sex": "female",
+    "age": 34,
+    "military": "served"
+   }
+  },
+  {
+   "id": "R5",
+   "answers": {
+    "purpose": "migration",
+    "citizenship": "RU",
+    "filing_country": "RS",
+    "destination": "DE",
+    "status": "none",
+    "path": "blue_card",
+    "location": "home",
+    "job": "none",
+    "profession": "it",
+    "degree": "unchecked",
+    "lived": "two",
+    "savings_eur": 105000,
+    "money_place": "eu",
+    "family": "alone",
+    "passport": "old",
+    "sex": "male",
+    "age": 26,
+    "military": "no"
+   }
+  },
+  {
+   "id": "R6",
+   "answers": {
+    "purpose": "tourism",
+    "citizenship": "RU",
+    "filing_country": "RU",
+    "destination": "DE",
+    "visa": "none",
+    "trip_in_days": 31,
+    "trip_length": 23,
+    "occupation": "none",
+    "budget_eur": 11000,
+    "family": "family",
+    "members": [
+     "adult_child",
+     "partner"
+    ],
+    "passport": "biometric",
+    "sex": "female",
+    "age": 22,
+    "military": "served"
+   }
+  },
+  {
+   "id": "R7",
+   "answers": {
+    "purpose": "tourism",
+    "citizenship": "RU",
+    "filing_country": "RU",
+    "destination": "ES",
+    "visa": "valid",
+    "visa_issuer": "other",
+    "visa_year": 2026,
+    "visa_days": 246,
+    "trip_in_days": 85,
+    "trip_length": 8,
+    "occupation": "none",
+    "budget_eur": 3000,
+    "family": "alone",
+    "passport": "biometric",
+    "sex": "female",
+    "age": 32,
+    "military": "no"
+   }
+  },
+  {
+   "id": "R8",
+   "answers": {
+    "purpose": "tourism",
+    "citizenship": "RU",
+    "filing_country": "RS",
+    "destination": "DE",
+    "status": "permit",
+    "visa": "none",
+    "trip_in_days": 126,
+    "trip_length": 24,
+    "occupation": "self",
+    "budget_eur": 6000,
+    "family": "family",
+    "members": [
+     "child",
+     "other"
+    ],
+    "passport": "old",
+    "sex": "female",
+    "age": 27,
+    "military": "no"
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+[
+ {
+  "id": "ru",
+  "country": "Russia",
+  "name": "Россия",
+  "title": "Российский",
+  "cover": "#7A1F2E",
+  "file": "ru-tourist.json",
+  "cover_text": "РОССИЯ"
+ },
+ {
+  "id": "is",
+  "country": "Iceland",
+  "name": "Исландия",
+  "title": "Исландский",
+  "cover": "#1F3F7A",
+  "file": "is-tourist.json",
+  "cover_text": "ÍSLAND"
+ }
+]

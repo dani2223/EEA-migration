@@ -1,0 +1,4524 @@
+{
+ "_meta": {
+  "retrieved_at": "2026-12-28",
+  "citizenship": "RU",
+  "purpose": "tourism, ordinary passport, entry visas only",
+  "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
+  "note": "Режимы по Википедии, с официальными сайтами почти не сверены. Если подходят два цвета, берём более строгий. Тёмно-зелёный: свободное передвижение или срок от года."
+ },
+ "entries": [
+  {
+   "country": "Afghanistan",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза, электронная доступна не всем",
+   "requirement_source": "Visa required / eVisa (conditional)",
+   "stay": "30 дней",
+   "explanation": "Электронная виза действует только при прилёте в Кабул, получить её могут не все. МИД РФ не советует ехать: небезопасно.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Albania",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "90 дней",
+   "explanation": "До 90 дней без визы, если есть действующая виза США, Великобритании или Шенгена.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Algeria",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Andorra",
+   "category": "visa_strict",
+   "requirement": "Виза не нужна, но добраться можно только с шенгеном",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "Сама Андорра визу не требует, но аэропорта там нет. Попасть можно только через Францию или Испанию, поэтому нужен шенген с двумя въездами. Срок: 90 дней в течение 365 дней.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Angola",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Antigua and Barbuda",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "6 месяцев",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Argentina",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Armenia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "180 дней",
+   "explanation": "180 дней в году. Можно по внутреннему паспорту.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Australia",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза, подача онлайн",
+   "requirement_source": "Online Visa required",
+   "stay": null,
+   "explanation": "Полноценная виза посетителя (subclass 600), документы подают онлайн.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Austria",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
+  },
+  {
+   "country": "Azerbaijan",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в календарном году. Людям армянского происхождения во въезде отказывают.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Bahamas",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Bahrain",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "14 дней или 1 месяц",
+   "explanation": "По прибытии визу дают до 1 месяца, её можно продлить на 2 недели. Электронная виза: на 14 дней, продлевается один раз.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Bangladesh",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии",
+   "requirement_source": "Visa on arrival",
+   "stay": "30 дней",
+   "explanation": "Продлить срок можно на месте.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Barbados",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "28 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Belarus",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Freedom of movement",
+   "stay": "без ограничения срока",
+   "explanation": "Граждане РФ имеют многие права наравне с гражданами Беларуси. Можно по внутреннему паспорту.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Belgium",
+   "category": "refused",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают. Въехать можно по действующему шенгену, который выдала другая страна.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Т—Ж, кто не выдаёт визы россиянам",
+     "url": "https://t-j.ru/news/visa-ban/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "not_issued"
+  },
+  {
+   "country": "Belize",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Benin",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Bhutan",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "90 дней",
+   "explanation": "Поездку нужно бронировать через туроператора, зарегистрированного в Бутане.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Bolivia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Bosnia and Herzegovina",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": "30 дней в течение любых 60 дней.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Botswana",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Brazil",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Brunei",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "14 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Bulgaria",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
+  },
+  {
+   "country": "Burkina Faso",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Burundi",
+   "category": "visa_free",
+   "requirement": "Виза онлайн или по прибытии",
+   "requirement_source": "Online Visa / Visa on arrival",
+   "stay": "1 месяц",
+   "explanation": "Визу по прибытии дают до 1 месяца тем, у кого есть разрешение на въезд от властей.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Cambodia",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Cape Verde",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "60 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Cameroon",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": "Заявку можно подать онлайн. Оформленную заранее визу можно получить по прилёте.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Canada",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Без визы въезжают владельцы грин-карты США.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Central African Republic",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза, электронная доступна не всем",
+   "requirement_source": "Visa required / eVisa (conditional)",
+   "stay": null,
+   "explanation": "Нужна многократная виза на 1 год. Портал электронных виз есть, но работает в тестовом режиме и визы не выдаёт.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Chad",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Chile",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "China",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": "Безвиз до 30 дней для туризма и деловых поездок действует с 15.09.2025 по 31.12.2028.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Colombia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Comoros",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии",
+   "requirement_source": "Visa on arrival",
+   "stay": "45 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Republic of the Congo",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Democratic Republic of the Congo",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "7 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Costa Rica",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Côte d'Ivoire",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "3 месяца",
+   "explanation": "С электронной визой можно прилететь только в аэропорт Абиджана (Порт-Буэ).",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Croatia",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
+  },
+  {
+   "country": "Cuba",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Cyprus",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "До 90 дней в течение 180 дней можно въехать с действующей шенгенской визой.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Czech Republic",
+   "category": "refused",
+   "requirement": "Во въезде отказывают",
+   "requirement_source": "Admission refused",
+   "stay": null,
+   "explanation": "С 25.10.2022 гражданам РФ закрыт въезд для туризма, спорта и культуры.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Denmark",
+   "category": "refused",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают. Въехать можно по действующему шенгену, который выдала другая страна.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Т—Ж, кто не выдаёт визы россиянам",
+     "url": "https://t-j.ru/news/visa-ban/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "not_issued"
+  },
+  {
+   "country": "Djibouti",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Dominica",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Dominican Republic",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "60 дней",
+   "explanation": "Срок можно продлить за плату.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Ecuador",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Egypt",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "30 дней",
+   "explanation": "Электронная виза на 30 дней, её можно продлить. Без визы до 15 дней, если прилететь в Шарм-эль-Шейх, Санта-Катарину или Табу и не покидать курорты Синая.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "El Salvador",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "180 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Equatorial Guinea",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": "С электронной визой можно прилететь только в аэропорт Малабо.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Eritrea",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Оформленную заранее визу можно получить по прилёте.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Estonia",
+   "category": "refused",
+   "requirement": "Во въезде отказывают",
+   "requirement_source": "Admission refused",
+   "stay": null,
+   "explanation": "С 19.09.2022 гражданам РФ закрыт въезд для туризма, бизнеса, спорта и культуры.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Eswatini",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": "Срок можно продлить на 30 дней.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Ethiopia",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Fiji",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "4 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Finland",
+   "category": "refused",
+   "requirement": "Во въезде отказывают",
+   "requirement_source": "Admission refused",
+   "stay": null,
+   "explanation": "С 30.09.2022 гражданам РФ закрыт въезд для туризма.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "France",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают. На заморских территориях, от Гваделупы до Полинезии, нужна отдельная виза.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
+  },
+  {
+   "country": "Gabon",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "90 дней",
+   "explanation": "С электронной визой можно прилететь только в аэропорт Либревиля.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Gambia",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Источники расходятся: часть официальных страниц Гамбии относит РФ к безвизовым странам, но соглашение 2017 года касается только служебных и дипломатических паспортов. Уточняйте в посольстве.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Georgia",
+   "category": "free_movement",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "1 год",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Germany",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают. Туристические визы официально выдают, но отказов много.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
+  },
+  {
+   "country": "Ghana",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": "Срочную визу, оформленную заранее, можно получить по прилёте.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Greece",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
+  },
+  {
+   "country": "Grenada",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Guatemala",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Guinea",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Guinea-Bissau",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии",
+   "requirement_source": "Visa on arrival",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Guyana",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Haiti",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Honduras",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Hungary",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
+  },
+  {
+   "country": "Iceland",
+   "category": "refused",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают. Посольство Исландии в Москве закрыто с 2023 года. С 01.05.2026 исландские заявления в России принимают визовые центры Финляндии, и на них распространяются финские ограничения: туризм среди допустимых причин не значится. Официальные сайты проверить не удалось. Въехать можно по действующему шенгену, который выдала другая страна.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Т—Ж, кто не выдаёт визы россиянам",
+     "url": "https://t-j.ru/news/visa-ban/"
+    },
+    {
+     "title": "Trippy, виза в Исландию",
+     "url": "https://thetrippy.travel/blog/viza-v-islandiyu"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "not_issued"
+  },
+  {
+   "country": "India",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Indonesia",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии, можно оформить онлайн",
+   "requirement_source": "e-VOA / Visa on arrival",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Iran",
+   "category": "visa_free",
+   "requirement": "Электронная виза, для организованных групп без визы",
+   "requirement_source": "Visa not required (conditional) / eVisa",
+   "stay": "15 дней или 30 дней",
+   "explanation": "Без визы до 15 дней в составе организованной группы (5–50 человек), до 14 дней на островах Киш и Кешм. Визу по прибытии дают, если подать заявку онлайн минимум за 2 дня. Не пустят с израильской визой или штампом за последние 12 месяцев и женщин без платка и закрытой одежды.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Iraq",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "30 дней",
+   "explanation": "МИД РФ не советует ехать: небезопасно.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Ireland",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Israel",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение на въезд",
+   "requirement_source": "Electronic Travel Authorization",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Italy",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
+  },
+  {
+   "country": "Jamaica",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Japan",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "perks": [
+    {
+     "text": "Визовый сбор не берут, платится только услуга визового центра.",
+     "source": "https://www.vfsglobal.com/one-pager/japan/russia/english/",
+     "status": "проверено на сайте визового центра"
+    },
+    {
+     "text": "Гарантийное письмо не нужно, если поездку оплачиваете сами.",
+     "source": "https://www.mofa.go.jp/press/release/press4e_001412.html",
+     "status": "требует проверки: сайт МИД Японии не открылся"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "Льготы сверены частично, режим по Википедии"
+  },
+  {
+   "country": "Jordan",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Kazakhstan",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение любых 180 дней. Можно по внутреннему паспорту.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Kenya",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение на въезд",
+   "requirement_source": "Electronic Travel Authorisation",
+   "stay": "90 дней",
+   "explanation": "Подходит и единая туристическая виза Восточной Африки, выданная Руандой или Угандой.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Kiribati",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "North Korea",
+   "category": "refused",
+   "requirement": "Нужна виза, только с организованным туром",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Только в составе тура через уполномоченное агентство. Самостоятельно ездить по стране нельзя.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "South Korea",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение на въезд",
+   "requirement_source": "Electronic Travel Authorization",
+   "stay": "60 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Kuwait",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": null,
+   "explanation": "Правила упростили в ноябре 2026 года.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Kyrgyzstan",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение любых 180 дней. Можно по внутреннему паспорту.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Laos",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Latvia",
+   "category": "refused",
+   "requirement": "Во въезде отказывают",
+   "requirement_source": "Admission refused",
+   "stay": null,
+   "explanation": "С 19.09.2022 гражданам РФ закрыт въезд для туризма, бизнеса, спорта и культуры.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Lebanon",
+   "category": "visa_free",
+   "requirement": "Бесплатная виза по прибытии",
+   "requirement_source": "Free visa on arrival",
+   "stay": "1 месяц",
+   "explanation": "Срок можно продлить ещё на 2 месяца. Нужны обратный билет, адрес и телефон в Ливане. С израильской визой или штампом не пустят.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Lesotho",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза, возможна подача онлайн",
+   "requirement_source": "Visa required / Online Visa",
+   "stay": null,
+   "explanation": "По отдельным сообщениям, визу можно оформить онлайн по электронной почте.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Liberia",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии с оформлением онлайн",
+   "requirement_source": "e-VOA",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Libya",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Liechtenstein",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают. Своих виз Лихтенштейн не выдаёт, обращаться нужно в консульство Швейцарии, а она турвизы россиянам выдаёт.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Русская Википедия",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
+  },
+  {
+   "country": "Lithuania",
+   "category": "refused",
+   "requirement": "Во въезде отказывают",
+   "requirement_source": "Admission refused",
+   "stay": null,
+   "explanation": "С 19.09.2022 гражданам РФ закрыт въезд для туризма, бизнеса, спорта и культуры.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Luxembourg",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
+  },
+  {
+   "country": "Madagascar",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "90 дней",
+   "explanation": "Виза на срок от 61 до 90 дней стоит 59 долларов.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Malawi",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Malaysia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "1 месяц",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Maldives",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Mali",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза, возможна подача онлайн",
+   "requirement_source": "Visa required / Online visa",
+   "stay": null,
+   "explanation": "Визу можно оформить онлайн.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Malta",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
+  },
+  {
+   "country": "Marshall Islands",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии",
+   "requirement_source": "Visa on arrival",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Mauritania",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Mauritius",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Mexico",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение (SAE)",
+   "requirement_source": "Electronic Authorization (SAE)",
+   "stay": "180 дней",
+   "explanation": "Электронное разрешение действует только при прилёте самолётом. С действующей визой Канады, Японии, США, Великобритании или Шенгена оно не нужно.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Micronesia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Moldova",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "90 дней в течение любых 180 дней.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Monaco",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Своих виз Монако не выдаёт: граница с Францией открыта, поэтому нужен шенген.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Mongolia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Montenegro",
+   "category": "visa_strict",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Безвизовый режим отменён с 01.11.2026: Черногория привела правила в соответствие с ЕС.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Правительство Черногории",
+     "url": "https://www.gov.me/en/article/montenegro-fully-aligns-its-visa-policy-with-the-european-union-citizens-of-numerous-countries-can-now-apply-for-a-montenegrin-visa"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Morocco",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Mozambique",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение на въезд",
+   "requirement_source": "Electronic Travel Authorization",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Myanmar",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Namibia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Nauru",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "14 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Nepal",
+   "category": "visa_free",
+   "requirement": "Виза онлайн или по прибытии",
+   "requirement_source": "Online Visa / Visa on arrival",
+   "stay": "90 дней",
+   "explanation": "Срок можно продлить до 150 дней.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Netherlands",
+   "category": "refused",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают. Въехать можно по действующему шенгену, который выдала другая страна.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Т—Ж, кто не выдаёт визы россиянам",
+     "url": "https://t-j.ru/news/visa-ban/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "not_issued"
+  },
+  {
+   "country": "New Zealand",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза, подача онлайн",
+   "requirement_source": "Online Visa required",
+   "stay": null,
+   "explanation": "Полноценная виза посетителя, документы подают онлайн.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Nicaragua",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Niger",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Nigeria",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "North Macedonia",
+   "category": "visa_strict",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Безвизовый режим для граждан РФ отменён в 2022 году. С многократной шенгенской визой, визой США или Великобритании пускают на срок до 15 дней.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Norway",
+   "category": "refused",
+   "requirement": "Во въезде отказывают, кроме жителей Шенгена",
+   "requirement_source": "Admission refused except for Schengen Residents",
+   "stay": null,
+   "explanation": "С 29.05.2024 гражданам РФ закрыт въезд для туризма. Исключение: те, кто постоянно живёт в странах Шенгена. На Шпицберген виза не нужна, но обычно летят через Норвегию.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Oman",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Pakistan",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Palau",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Panama",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Papua New Guinea",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Paraguay",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Peru",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "183 дня",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Philippines",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Poland",
+   "category": "refused",
+   "requirement": "Во въезде отказывают",
+   "requirement_source": "Admission refused",
+   "stay": null,
+   "explanation": "С 19.09.2022 гражданам РФ закрыт въезд для туризма, бизнеса, спорта и культуры.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Portugal",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
+  },
+  {
+   "country": "Qatar",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Romania",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
+  },
+  {
+   "country": "Rwanda",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "30 дней",
+   "explanation": "По прибытии визу дают на 30 дней. Подходит и единая туристическая виза Восточной Африки.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Saint Kitts and Nevis",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение на въезд",
+   "requirement_source": "Electronic Travel Authorisation",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Saint Lucia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "6 недель",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Saint Vincent and the Grenadines",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "3 месяца",
+   "explanation": "Срок можно продлить за плату.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Samoa",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "60 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "San Marino",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Граница с Италией открыта, поэтому нужен шенген. Соглашение об отмене виз подписано в 2021 году, но МИД РФ всё ещё указывает, что виза нужна.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "São Tomé and Príncipe",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "15 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Saudi Arabia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Senegal",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии",
+   "requirement_source": "Visa on arrival",
+   "stay": "1 месяц",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Serbia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Seychelles",
+   "category": "visa_free",
+   "requirement": "Электронная регистрация на границе",
+   "requirement_source": "Electronic Border System",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Sierra Leone",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "3 месяца или 30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Singapore",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза, возможна подача онлайн",
+   "requirement_source": "Visa required / Online Visa",
+   "stay": null,
+   "explanation": "Визу оформляют онлайн через аккредитованное агентство или принимающую сторону. Транзит до 96 часов возможен без визы.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Slovakia",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
+  },
+  {
+   "country": "Slovenia",
+   "category": "refused",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают. С 16.11.2026 визовые центры в России не принимают туристические заявления. Лента 28.12.2026 ещё называет Словению среди выдающих, источники расходятся. Въехать можно по действующему шенгену, который выдала другая страна.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Т—Ж, кто не выдаёт визы россиянам",
+     "url": "https://t-j.ru/news/visa-ban/"
+    },
+    {
+     "title": "Бизнес Online, Словения",
+     "url": "https://www.business-gazeta.ru/news/716128"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "not_issued"
+  },
+  {
+   "country": "Solomon Islands",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": "Оформленную заранее визу можно получить по прилёте.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Somalia",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "30 дней",
+   "explanation": "МИД РФ не советует ехать: небезопасно.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "South Africa",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "South Sudan",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Spain",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
+  },
+  {
+   "country": "Sri Lanka",
+   "category": "visa_free",
+   "requirement": "Электронное разрешение или виза по прибытии",
+   "requirement_source": "ETA / Visa on arrival",
+   "stay": "30 дней",
+   "explanation": "Электронное разрешение бесплатное.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Sudan",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Оформленную заранее визу можно получить по прилёте.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Suriname",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Sweden",
+   "category": "refused",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают. Въехать можно по действующему шенгену, который выдала другая страна.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Т—Ж, кто не выдаёт визы россиянам",
+     "url": "https://t-j.ru/news/visa-ban/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "not_issued"
+  },
+  {
+   "country": "Switzerland",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Шенгенская виза. С 12.09.2022 ЕС полностью приостановил льготный режим для граждан РФ: сбор и сроки выше прежних. С ноября 2025 года многократные визы, как правило, не выдают.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    },
+    {
+     "title": "Лента, туристические визы для россиян",
+     "url": "https://lenta.ru/articles/2026/12/28/visa-for-russians/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "issued"
+  },
+  {
+   "country": "Syria",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии",
+   "requirement_source": "Visa on arrival",
+   "stay": "15 дней",
+   "explanation": "МИД РФ не советует ехать: небезопасно.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Tajikistan",
+   "category": "free_movement",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "без ограничения срока",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Tanzania",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Thailand",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Timor-Leste",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии",
+   "requirement_source": "Visa on arrival",
+   "stay": "30 дней",
+   "explanation": "Визу по прибытии дают только в аэропорту и морском порту Дили. Срок можно продлить до 90 дней.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Togo",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "15 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Tonga",
+   "category": "visa_free",
+   "requirement": "Бесплатная виза по прибытии",
+   "requirement_source": "Free visa on arrival",
+   "stay": "31 день",
+   "explanation": "Срок можно продлить на 5 месяцев.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Trinidad and Tobago",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Tunisia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Turkey",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "60 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Turkmenistan",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза, электронная доступна не всем",
+   "requirement_source": "Visa required / eVisa (conditional)",
+   "stay": null,
+   "explanation": "Электронную визу оформляют только через турагентства или организаторов мероприятий.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Tuvalu",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии",
+   "requirement_source": "Visa on arrival",
+   "stay": "1 месяц",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Uganda",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": "3 месяца",
+   "explanation": "Подходит и единая туристическая виза Восточной Африки, выданная Кенией или Руандой.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Russia",
+   "category": "home",
+   "requirement": "Виза не нужна",
+   "stay": null,
+   "explanation": "Это страна вашего гражданства.",
+   "sources": [],
+   "checked": "2026-12-29",
+   "status": ""
+  },
+  {
+   "country": "Ukraine",
+   "category": "visa_strict",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "С 01.07.2022 для граждан РФ действует визовый режим. Подача через визовый центр VFS Global.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Русская Википедия",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "United Arab Emirates",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "United Kingdom",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Транзит до 24 часов возможен без визы при некоторых визах и ВНЖ других стран.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "United States",
+   "category": "visa_strict",
+   "requirement": "Нужна виза, подача в другой стране",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Туристические визы россиянам выдают, но не в России: с 2021 года посольство в Москве их не оформляет. Подать документы и пройти собеседование можно в другой стране, например в Казахстане (Астана) или Польше (Варшава).",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Русская Википедия",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Uruguay",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "3 месяца",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Uzbekistan",
+   "category": "free_movement",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "без ограничения срока",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Vanuatu",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "120 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Vatican City",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": "Граница с Италией открыта, поэтому нужен шенген.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Решение Совета ЕС 2022/1500",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022D1500"
+    },
+    {
+     "title": "Еврокомиссия, 07.11.2025",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_25_2635"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Venezuela",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Vietnam",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "45 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Yemen",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза, электронная доступна не всем",
+   "requirement_source": "Visa required / eVisa (conditional)",
+   "stay": null,
+   "explanation": "Электронную визу оформляют только через турагентства или организаторов мероприятий. МИД РФ не советует ехать: небезопасно.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Zambia",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "90 дней",
+   "explanation": "Туристам: 90 дней в год. Есть единая виза с Зимбабве.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Zimbabwe",
+   "category": "visa_free",
+   "requirement": "Электронная виза или виза по прибытии",
+   "requirement_source": "eVisa / Visa on arrival",
+   "stay": "1 месяц",
+   "explanation": "Есть единая виза с Замбией.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Abkhazia",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": "90 дней",
+   "explanation": "Можно по внутреннему паспорту.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Kosovo",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "requirement_source": "Visa required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Northern Cyprus",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Palestine",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": "В сектор Газа нельзя попасть морем.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Sahrawi Arab Democratic Republic",
+   "category": "none",
+   "requirement": "Режим не определён",
+   "requirement_source": "Visa regime undefined",
+   "stay": null,
+   "explanation": "Визовый режим на этой территории не определён.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Somaliland",
+   "category": "visa_free",
+   "requirement": "Виза по прибытии",
+   "requirement_source": "Visa on arrival",
+   "stay": "30 дней",
+   "explanation": "Виза стоит 30 долларов, оплата по прибытии.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "South Ossetia",
+   "category": "free_movement",
+   "requirement": "Свободное передвижение",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": "Можно по внутреннему паспорту.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Taiwan",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "requirement_source": "eVisa",
+   "stay": null,
+   "explanation": "Временный режим до 06.07.2027. Безвиз приостановлен в 2022 году.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Transnistria",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "requirement_source": "Visa not required",
+   "stay": null,
+   "explanation": "Если остаётесь дольше 24 часов, нужна регистрация.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Hong Kong",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "14 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Macao",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "30 дней",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Faeroe Is.",
+   "category": "refused",
+   "requirement": "Нужна виза Дании с отметкой для Фарер",
+   "stay": null,
+   "explanation": "Визу выдаёт Дания по своим правилам. Обычный шенген здесь не действует: в визе должна стоять отметка «Valid for the Faroe Islands». Туристические визы россиянам Дания не выдаёт, поэтому обычная турпоездка сейчас почти невозможна.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Миграционная служба Дании, Фареры и Гренландия",
+     "url": "https://nyidanmark.dk/en-gb/you-want-to-apply/short-stay-visa/visa-to-the-faroe-island-or-greenland"
+    },
+    {
+     "title": "Т—Ж, кто не выдаёт визы россиянам",
+     "url": "https://t-j.ru/news/visa-ban/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "not_issued"
+  },
+  {
+   "country": "Greenland",
+   "category": "refused",
+   "requirement": "Нужна виза Дании с отметкой для Гренландии",
+   "stay": null,
+   "explanation": "Визу выдаёт Дания по своим правилам. Обычный шенген здесь не действует: в визе должна стоять отметка «Valid for Greenland». Туристические визы россиянам Дания не выдаёт, поэтому обычная турпоездка сейчас почти невозможна.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Миграционная служба Дании, Фареры и Гренландия",
+     "url": "https://nyidanmark.dk/en-gb/you-want-to-apply/short-stay-visa/visa-to-the-faroe-island-or-greenland"
+    },
+    {
+     "title": "Т—Ж, кто не выдаёт визы россиянам",
+     "url": "https://t-j.ru/news/visa-ban/"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено",
+   "tourist_visa": "not_issued"
+  },
+  {
+   "country": "Fr. Polynesia",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
+   "stay": null,
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. Раньше пускали и с многократной французской визой, но, по русской Википедии, это исключение отменили.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
+    },
+    {
+     "title": "Русская Википедия",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "New Caledonia",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
+   "stay": null,
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. Раньше пускали и с многократной французской визой, но, по русской Википедии, это исключение отменили.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
+    },
+    {
+     "title": "Русская Википедия",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "St-Barthélemy",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
+   "stay": null,
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. Раньше пускали и с многократной французской визой, но, по русской Википедии, это исключение отменили.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
+    },
+    {
+     "title": "Русская Википедия",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "St-Martin",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
+   "stay": null,
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. Раньше пускали и с многократной французской визой, но, по русской Википедии, это исключение отменили.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
+    },
+    {
+     "title": "Русская Википедия",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "St. Pierre and Miquelon",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
+   "stay": null,
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. Раньше пускали и с многократной французской визой, но, по русской Википедии, это исключение отменили.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
+    },
+    {
+     "title": "Русская Википедия",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Wallis and Futuna Is.",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
+   "stay": null,
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. Раньше пускали и с многократной французской визой, но, по русской Википедии, это исключение отменили.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
+    },
+    {
+     "title": "Русская Википедия",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Aruba",
+   "category": "visa_strict",
+   "requirement": "Нужна карибская виза Нидерландов",
+   "stay": null,
+   "explanation": "Действуют визовые правила Нидерландов, нужна отдельная карибская виза. До 90 дней без визы, если есть действующая виза Шенгена, Великобритании или Ирландии.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Curaçao",
+   "category": "visa_strict",
+   "requirement": "Нужна карибская виза Нидерландов",
+   "stay": null,
+   "explanation": "Действуют визовые правила Нидерландов, нужна отдельная карибская виза. До 90 дней без визы, если есть действующая виза Шенгена, США, Великобритании или Ирландии.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Sint Maarten",
+   "category": "visa_strict",
+   "requirement": "Нужна карибская виза Нидерландов",
+   "stay": null,
+   "explanation": "Действуют визовые правила Нидерландов, нужна отдельная карибская виза. До 90 дней без визы, если есть действующая виза Шенгена, Великобритании или Ирландии.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Cook Is.",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "31 день",
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Niue",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза, подача онлайн",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Anguilla",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "stay": null,
+   "explanation": "С действующей визой Великобритании, США или Канады: 3 месяца без визы.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Bermuda",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "stay": null,
+   "explanation": "До 3 месяцев без визы с многократной визой Канады, США или Великобритании.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "British Virgin Is.",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза, возможна подача онлайн",
+   "stay": null,
+   "explanation": "Визу можно оформить онлайн по электронной почте.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Cayman Is.",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Falkland Is.",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "stay": null,
+   "explanation": "Для транзита и пассажиров круизов виза не нужна.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Montserrat",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "stay": null,
+   "explanation": null,
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Pitcairn Is.",
+   "category": "visa_free",
+   "requirement": "Виза не нужна",
+   "stay": "14 дней",
+   "explanation": "Сбор за высадку 35 долларов.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Saint Helena",
+   "category": "visa_free",
+   "requirement": "Электронная виза",
+   "stay": null,
+   "explanation": "На остров Вознесения визы гражданам РФ не выдают с 2015 года.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Turks and Caicos Is.",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "stay": null,
+   "explanation": "Без визы могут пустить с действующей визой или ВНЖ Великобритании, США или Канады.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "S. Geo. and the Is.",
+   "category": "refused",
+   "requirement": "Нужно специальное разрешение",
+   "stay": null,
+   "explanation": "Разрешение оформляют до поездки: 110 фунтов на 72 часа, 160 фунтов на месяц.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Br. Indian Ocean Ter.",
+   "category": "refused",
+   "requirement": "Нужно специальное разрешение",
+   "stay": null,
+   "explanation": "Нужно специальное разрешение, обычных туристических поездок нет.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Fr. S. Antarctic Lands",
+   "category": "refused",
+   "requirement": "Нужно специальное разрешение",
+   "stay": null,
+   "explanation": "Нужно специальное разрешение, обычных туристических поездок нет.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Heard I. and McDonald Is.",
+   "category": "refused",
+   "requirement": "Нужно специальное разрешение",
+   "stay": null,
+   "explanation": "Нужно специальное разрешение, обычных туристических поездок нет.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Guernsey",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "stay": null,
+   "explanation": "Действуют те же правила, что и в Великобритании.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Jersey",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "stay": null,
+   "explanation": "Действуют те же правила, что и в Великобритании.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Isle of Man",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза",
+   "stay": null,
+   "explanation": "Действуют те же правила, что и в Великобритании.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Norfolk Island",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза, подача онлайн",
+   "stay": null,
+   "explanation": "Действуют правила Австралии.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Åland",
+   "category": "refused",
+   "requirement": "Во въезде отказывают",
+   "stay": null,
+   "explanation": "Часть Финляндии: с 30.09.2022 гражданам РФ закрыт въезд для туризма.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "American Samoa",
+   "category": "refused",
+   "requirement": "Нужно разрешение на въезд",
+   "stay": null,
+   "explanation": "Нужно отдельное разрешение на въезд, подробностей в источнике нет.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Guam",
+   "category": "visa_strict",
+   "requirement": "Нужна виза США",
+   "stay": null,
+   "explanation": "Действуют визовые правила США: визу россиянам выдают, но подавать нужно в другой стране, например в Казахстане.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "N. Mariana Is.",
+   "category": "visa_strict",
+   "requirement": "Нужна виза США",
+   "stay": null,
+   "explanation": "Действуют визовые правила США: визу россиянам выдают, но подавать нужно в другой стране, например в Казахстане.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Puerto Rico",
+   "category": "visa_strict",
+   "requirement": "Нужна виза США",
+   "stay": null,
+   "explanation": "Действуют визовые правила США: визу россиянам выдают, но подавать нужно в другой стране, например в Казахстане.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "U.S. Virgin Is.",
+   "category": "visa_strict",
+   "requirement": "Нужна виза США",
+   "stay": null,
+   "explanation": "Действуют визовые правила США: визу россиянам выдают, но подавать нужно в другой стране, например в Казахстане.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Indian Ocean Ter.",
+   "category": "visa_consulate",
+   "requirement": "Нужна виза, подача онлайн",
+   "stay": null,
+   "explanation": "Действуют правила Австралии.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Siachen Glacier",
+   "category": "none",
+   "requirement": "Режим не определён",
+   "stay": null,
+   "explanation": "Спорная зона между Индией и Пакистаном, в источнике её нет.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Crimea",
+   "category": "visa_free",
+   "requirement": "Из России въезжают без визы",
+   "stay": null,
+   "explanation": "С 2014 года полуостров контролирует Россия, международно он признан частью Украины. Украина считает въезд со стороны России незаконным, за него предусмотрена ответственность.",
+   "sources": [
+    {
+     "title": "МИД Украины о поездках в Крым",
+     "url": "https://mfa.gov.ua/en/news/1580-shhodo-pojizdok-na-teritoriju-avtonomnoji-respubliki-krim-ta-msevastopoly"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "Правила Украины по сообщению МИД 2014 года, текущую редакцию не сверяли"
+  },
+  {
+   "country": "French Guiana",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. Раньше пускали и с многократной французской визой, но, по русской Википедии, это исключение отменили.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
+    },
+    {
+     "title": "Русская Википедия",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Guadeloupe",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. Раньше пускали и с многократной французской визой, но, по русской Википедии, это исключение отменили.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
+    },
+    {
+     "title": "Русская Википедия",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Martinique",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. Раньше пускали и с многократной французской визой, но, по русской Википедии, это исключение отменили.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
+    },
+    {
+     "title": "Русская Википедия",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Mayotte",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. Раньше пускали и с многократной французской визой, но, по русской Википедии, это исключение отменили.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
+    },
+    {
+     "title": "Русская Википедия",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Réunion",
+   "category": "visa_strict",
+   "requirement": "Нужна отдельная виза Франции",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Визу выдаёт Франция, но обычный шенген здесь не действует: нужна отдельная виза для заморских территорий. Раньше пускали и с многократной французской визой, но, по русской Википедии, это исключение отменили.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "VisaSchengen, заморские территории Франции",
+     "url": "https://vizavshengen.com/vizovye-ogranicheniya-na-poseshhenie-zamorskih-territorij-dlya-rossiyan/"
+    },
+    {
+     "title": "Русская Википедия",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B4%D0%BB%D1%8F_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Caribbean Netherlands",
+   "category": "visa_strict",
+   "requirement": "Нужна карибская виза Нидерландов",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Действуют визовые правила Нидерландов, нужна отдельная карибская виза. До 90 дней без визы, если есть действующая виза Шенгена, Великобритании или Ирландии.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Svalbard",
+   "category": "visa_free",
+   "requirement": "Виза не нужна, но важен маршрут",
+   "requirement_source": null,
+   "stay": "Не ограничен",
+   "explanation": "По Договору о Шпицбергене визу не спрашивают, архипелаг не входит в Шенген. Без визы можно попасть только напрямую, морем из Мурманска, такие рейсы редкие. Самолёты летят через материковую Норвегию: нужен шенген с двумя въездами, а туристов из РФ Норвегия не впускает.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Интерфакс, туризм на Шпицбергене",
+     "url": "https://www.interfax-russia.ru/index.php/tourism/news/arktikugol-planiruet-prinyat-na-shpicbergene-v-2026g-ne-menee-10-tys-turistov"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Jan Mayen",
+   "category": "refused",
+   "requirement": "Нужно специальное разрешение",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Разрешение выдаёт полиция Норвегии, обычных туристических поездок нет.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Gibraltar",
+   "category": "visa_strict",
+   "requirement": "Нужна шенгенская виза",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "С 15.07.2026 Гибралтар применяет шенгенские правила краткосрочных поездок. Если он основная цель, визу выдаёт Испания. Виза Великобритании не подходит.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    },
+    {
+     "title": "Правительство Гибралтара, визовые правила",
+     "url": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По открытым источникам, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Tokelau",
+   "category": "refused",
+   "requirement": "Нужно разрешение на въезд",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Нужно отдельное разрешение, подробностей в источнике нет.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Ascension Island",
+   "category": "refused",
+   "requirement": "Во въезде отказывают",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "С мая 2015 года визы гражданам РФ не выдают.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  },
+  {
+   "country": "Tristan da Cunha",
+   "category": "refused",
+   "requirement": "Нужно специальное разрешение",
+   "requirement_source": null,
+   "stay": null,
+   "explanation": "Высадка только с разрешения местных властей, сбор 15–30 фунтов.",
+   "sources": [
+    {
+     "title": "Википедия, визы для граждан РФ",
+     "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens"
+    }
+   ],
+   "checked": "2026-12-28",
+   "status": "По Википедии, с официальным сайтом не сверено"
+  }
+ ]
+}
