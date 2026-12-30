@@ -7,7 +7,7 @@ import { select } from "d3-selection";
 import { zoom as d3zoom, zoomIdentity, type ZoomBehavior } from "d3-zoom";
 import type { Feature, FeatureCollection, Geometry, Polygon } from "geojson";
 import { feature } from "topojson-client";
-import { memo, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
+import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import { BASE_OPACITY, makeTile, readPalette, type Palette } from "@/components/Patterns";
 import { ANTARCTICA_ID, ZONE_NAME, type Categories, type Category, type Lookup, type VisaEntry } from "@/lib/data";
 
@@ -209,6 +209,8 @@ function WorldMap({ height, view, minZoom, onMove, entries, categories, lookup, 
   const focus = useRef<string | null>(null);
   const hovering = useRef<Selected | undefined>(undefined);
   const fade = useRef<{ from: number; start: number } | null>(null);
+  /** Слой с новыми узорами, пока он проявляется поверх старых */
+  const layer = useRef<HTMLCanvasElement | null>(null);
   const store = useRef<Store>({ owner: null, palette: null, sets: new Map() });
   const scene = useRef<Scene | null>(null);
   // Приближение, под которое нарисованы узоры и подписи. Обновляется, когда карта остановилась
@@ -283,8 +285,7 @@ function WorldMap({ height, view, minZoom, onMove, entries, categories, lookup, 
     };
 
     // Слой с узорами. Подложка нужна только спорным территориям: там просвет вокруг них.
-    // Старый слой идёт под новым, пока тот проявляется, поэтому размер меняется без мигания
-    const paint = (scale: number, alpha: number) => {
+    const paint = (g: CanvasRenderingContext2D, scale: number) => {
       const cache = tiles(scale);
       for (const land of s.lands) {
         const { entry, zone } = land;
@@ -293,14 +294,14 @@ function WorldMap({ height, view, minZoom, onMove, entries, categories, lookup, 
         const active = zone ? s.selected === "zone" : entry !== null && entry === s.selected;
         const group = s.filter && entry?.category !== s.filter ? FADED : 1;
         if (entry?.recognition) {
-          ctx.globalAlpha = alpha;
-          ctx.fillStyle = pal.sea;
-          ctx.fill(land.path);
+          g.globalAlpha = 1;
+          g.fillStyle = pal.sea;
+          g.fill(land.path);
           // Просвет вокруг спорной территории: ширина в пикселях экрана
-          ctx.strokeStyle = pal.sea;
-          ctx.lineWidth = s.gap / (L.s * k);
-          ctx.lineJoin = "round";
-          ctx.stroke(land.path);
+          g.strokeStyle = pal.sea;
+          g.lineWidth = s.gap / (L.s * k);
+          g.lineJoin = "round";
+          g.stroke(land.path);
         }
         const opacity = zone ? 1 : active || category === "home" ? 0.66 : BASE_OPACITY[pattern];
         const key = zone ? "zone" : `${category}-${pattern}-${opacity}`;
@@ -312,18 +313,39 @@ function WorldMap({ height, view, minZoom, onMove, entries, categories, lookup, 
             : makeTile(ctx, pattern, color, opacity, color, scale);
           cache.set(key, tile);
         }
-        ctx.globalAlpha = alpha * group;
-        ctx.fillStyle = tile ?? "transparent";
-        ctx.fill(land.path);
+        g.globalAlpha = group;
+        g.fillStyle = tile ?? "transparent";
+        g.fill(land.path);
       }
     };
 
     const unit = dpr * L.s * k;
+    const toMap = (g: CanvasRenderingContext2D) =>
+      g.setTransform(unit, 0, 0, unit, dpr * (L.ox + L.s * (WIDTH / 2 - k * v.x)), dpr * (L.oy + L.s * (s.height / 2 - k * v.y)));
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.clearRect(0, 0, c.width, c.height);
-    ctx.setTransform(unit, 0, 0, unit, dpr * (L.ox + L.s * (WIDTH / 2 - k * v.x)), dpr * (L.oy + L.s * (s.height / 2 - k * v.y)));
-    if (f && t < 1) paint(f.from, 1);
-    paint(s.scale, t);
+    toMap(ctx);
+    paint(ctx, f && t < 1 ? f.from : s.scale);
+    if (f && t < 1) {
+      // Новый слой непрозрачный, с морем: накладываем его целиком, и старые узоры уходят плавно, без вспышки
+      layer.current ??= document.createElement("canvas");
+      const top = layer.current;
+      if (top.width !== bw) top.width = bw;
+      if (top.height !== bh) top.height = bh;
+      const g = top.getContext("2d");
+      if (g) {
+        g.setTransform(1, 0, 0, 1, 0, 0);
+        g.globalAlpha = 1;
+        g.fillStyle = pal.sea;
+        g.fillRect(0, 0, bw, bh);
+        toMap(g);
+        paint(g, s.scale);
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.globalAlpha = t;
+        ctx.drawImage(top, 0, 0);
+        toMap(ctx);
+      }
+    }
 
     // Обводка выбранной страны и кольцо фокуса с клавиатуры
     ctx.globalAlpha = 1;
@@ -568,7 +590,7 @@ function WorldMap({ height, view, minZoom, onMove, entries, categories, lookup, 
 
   // Новый масштаб узоров проявляется поверх старого, поэтому размер меняется без мигания
   const prevScale = useRef(scale);
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (prevScale.current !== scale) fade.current = { from: prevScale.current, start: performance.now() };
     prevScale.current = scale;
     schedule();
@@ -594,6 +616,7 @@ function WorldMap({ height, view, minZoom, onMove, entries, categories, lookup, 
 
   const onPointer = (ev: MouseEvent<SVGSVGElement>) => {
     const hit = hitAt(ev.clientX, ev.clientY);
+    ev.currentTarget.classList.toggle("over", hit !== undefined);
     if (hit !== undefined) {
       hovering.current = hit;
       onHover(hit, ev);

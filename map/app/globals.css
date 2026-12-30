@@ -80,19 +80,8 @@ h1 { font: 600 20px/1.2 var(--mono); letter-spacing: -0.02em; }
 }
 .map-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
 .map { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; overflow: hidden; cursor: grab; }
+.map.over { cursor: pointer; }
 .map:active { cursor: grabbing; }
-.land { fill: transparent; cursor: pointer; outline: none; }
-.land:focus-visible { stroke: var(--focus); stroke-width: 3; vector-effect: non-scaling-stroke; }
-.outline { fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linejoin: round; vector-effect: non-scaling-stroke; pointer-events: none; }
-/* Значки и подписи не растут вместе с картой, --px ставит WorldMap */
-.fixed { transform: scale(var(--px, 1)); }
-.label { font: 600 15px var(--sans); text-anchor: middle; fill: var(--ink); stroke: var(--panel); stroke-width: 4; stroke-linejoin: round; paint-order: stroke; }
-.appear { animation: appear 0.3s; }
-@keyframes appear { from { opacity: 0; } }
-/* В полёте подписи прячем: места для них считаются после остановки */
-.labels { transition: opacity 0.2s; }
-.moving .labels { opacity: 0; }
-
 .tip {
   position: absolute; z-index: 2; display: grid; gap: 2px; width: max-content; max-width: 230px; padding: 9px 13px;
   font-size: 14px; background: var(--panel); border-radius: 12px; box-shadow: 0 6px 22px var(--shadow); pointer-events: none;
